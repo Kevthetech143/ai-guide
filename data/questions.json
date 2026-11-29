@@ -304,12 +304,12 @@
     },
     "how_picked": "We listed coding AIs rated easy, so you can build a site without learning to program first.",
     "seo_title": "AI website builder: best picks - AI Guide",
-    "meta_description": "The best AI website builders in plain language: Lovable, Replit, Cursor and more, with free plans and official links."
+    "meta_description": "The best AI website builders in plain language: Lovable, Replit, Cursor and more, with costs and official links."
   },
   {
     "slug": "ai-that-writes-code-for-free",
     "title": "Which AI writes code for free?",
-    "intro": "GitHub Copilot and Replit have free plans that write code from your descriptions and fix errors for you. Cursor has a free plan too, with limited AI use, and it is one of the easiest ways to start.",
+    "intro": "GitHub Copilot has a free plan that writes code from your descriptions and fixes errors for you. Cursor has a free plan too, with limited AI use, and it is one of the easiest ways to start.",
     "filter": {
       "categories": [
         "code"
@@ -318,7 +318,7 @@
     },
     "how_picked": "We listed coding AIs with a free tier, so you can generate your first programs without paying.",
     "seo_title": "Free AI code writer - AI Guide",
-    "meta_description": "The best free AI coding tools in plain language: GitHub Copilot, Replit, Cursor and more, with free limits and links."
+    "meta_description": "The best free AI coding tools in plain language: GitHub Copilot, Cursor and more, with free limits and links."
   },
   {
     "slug": "ai-for-writing-emails",
@@ -635,8 +635,8 @@
       "price_from": "Free"
     },
     "how_picked": "We listed every AI whose lowest price is Free, with no paid plan needed to start.",
-    "intro": "Meta AI, Google AI Mode, DeepSeek, and Gemini Notebook are all listed with a price of Free. So are downloadable tools like Stable Diffusion, Whisper, and Llama that run on your own computer.",
-    "meta_description": "Which AI tools are completely free? Meta AI, Google AI Mode, DeepSeek, Gemini Notebook, Stable Diffusion and more, with official links.",
+    "intro": "Google AI Mode, DeepSeek, and Gemini Notebook are all listed with a price of Free. So are downloadable tools like Stable Diffusion, Whisper, and Llama that run on your own computer.",
+    "meta_description": "Which AI tools are completely free? Google AI Mode, DeepSeek, Gemini Notebook, Stable Diffusion and more, with official links.",
     "seo_title": "Completely free AI tools - AI Guide",
     "slug": "completely-free-ai-tools",
     "title": "Which AI tools are completely free?"
