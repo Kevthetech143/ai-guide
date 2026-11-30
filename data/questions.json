@@ -635,8 +635,8 @@
       "price_from": "Free"
     },
     "how_picked": "We listed every AI whose lowest price is Free, with no paid plan needed to start.",
-    "intro": "Google AI Mode, DeepSeek, and Gemini Notebook are all listed with a price of Free. So are downloadable tools like Stable Diffusion, Whisper, and Llama that run on your own computer.",
-    "meta_description": "Which AI tools are completely free? Google AI Mode, DeepSeek, Gemini Notebook, Stable Diffusion and more, with official links.",
+    "intro": "Google AI Mode and DeepSeek are both listed with a price of Free. So are downloadable tools like Stable Diffusion, Whisper, and Llama that run on your own computer.",
+    "meta_description": "Which AI tools are completely free? Google AI Mode, DeepSeek, Stable Diffusion and more, with official links.",
     "seo_title": "Completely free AI tools - AI Guide",
     "slug": "completely-free-ai-tools",
     "title": "Which AI tools are completely free?"
@@ -1163,7 +1163,7 @@
       ]
     },
     "how_picked": "We hand-picked tools whose own descriptions say they automate jobs or build workflows across your apps.",
-    "intro": "Zapier AI connects your apps and builds the steps from a plain sentence, like saving email attachments to Google Drive, with no coding. Gumloop and Taskade also set up automations, and Relevance AI builds no-code AI agents that do work across apps, such as sales research. n8n builds powerful automations across hundreds of apps but is built for technical users, so the first setup can feel hard; Zapier's free plan covers only 100 tasks a month, and Gumloop has no free plan.",
+    "intro": "Zapier AI connects your apps and builds the steps from a plain sentence, like saving email attachments to Google Drive, with no coding. Gumloop and Taskade also set up automations, and Relevance AI builds no-code AI agents that do work across apps, such as sales research. n8n builds powerful automations across hundreds of apps, and you can run it free on your own computer, but that setup takes technical skill; Zapier's free plan covers only 100 tasks a month, and Gumloop has no free plan.",
     "meta_description": "AI that automates boring jobs between your apps: Zapier AI, Gumloop, Taskade, Relevance AI and n8n, with plain-English notes and links.",
     "seo_title": "AI that automates work between apps - AI Guide",
     "slug": "ai-that-automates-work-between-my-apps",
