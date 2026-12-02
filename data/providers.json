@@ -1609,7 +1609,7 @@
     "good_for": "Directing AI-generated video scenes with real camera-style controls.",
     "watch_out": "The $12/month price needs yearly billing ($144 up front); month to month Lite is $15. The plan gives 8,000 credits a month, and Free is 800 credits one time.",
     "link": "https://ltx.io/studio/pricing",
-    "last_checked": "2026-11-20",
+    "last_checked": "2026-12-02",
     "watch_out_source": "https://ltx.io/studio/pricing"
   },
   {
@@ -1621,13 +1621,13 @@
     ],
     "open_weights": false,
     "free_tier": true,
-    "price_from": "$8.99/month",
+    "price_from": "$8.99/month ($7/month billed annually)",
     "skill_level": "easy",
     "runs_on_your_computer": false,
     "good_for": "Editing photos and generating design images with simple text prompts.",
     "watch_out": "The $8.99/month Beginner plan gives 1,000 credits a month that do not roll over, and Beginner users cannot buy extra top-up credits. Free accounts get 100 credits once, with no daily refill.",
     "link": "https://www.dzine.ai/pricing/",
-    "last_checked": "2026-11-20",
+    "last_checked": "2026-12-02",
     "watch_out_source": "https://www.dzine.ai/pricing/"
   },
   {
@@ -1645,7 +1645,7 @@
     "good_for": "Adding ultra-fast, natural AI voices to apps and products.",
     "watch_out": "The $5/month Pro plan includes 100K credits a month. When they run out, requests are blocked unless you turn on overages, which cost $65 per 1M credits.",
     "link": "https://www.cartesia.ai/pricing",
-    "last_checked": "2026-11-20",
+    "last_checked": "2026-12-02",
     "watch_out_source": "https://www.cartesia.ai/pricing"
   },
   {
@@ -1663,7 +1663,7 @@
     "good_for": "Auto-transcribing meetings and getting AI summaries without taking notes.",
     "watch_out": "The $10/month Pro price needs yearly billing ($18 month to month). Transcription is unlimited, but Pro storage is 8,000 minutes per person and you get 20 AI credits.",
     "link": "https://fireflies.ai/pricing",
-    "last_checked": "2026-11-20",
+    "last_checked": "2026-12-02",
     "watch_out_source": "https://fireflies.ai/pricing"
   },
   {
@@ -1681,7 +1681,7 @@
     "good_for": "Removing background noise from your calls and meetings.",
     "watch_out": "The pricing page shows only a free 7-day trial, no ongoing free plan. Core is $8/month on yearly billing ($16 month to month) and is priced per user.",
     "link": "https://krisp.ai/pricing/",
-    "last_checked": "2026-11-20",
+    "last_checked": "2026-12-02",
     "watch_out_source": "https://krisp.ai/pricing/"
   },
   {
@@ -1699,7 +1699,7 @@
     "good_for": "Auto-scheduling your workday, habits, and meetings around your priorities.",
     "watch_out": "The $10 Starter price needs yearly billing and is per seat; month to month it is $12 each, so costs add up as your team grows.",
     "link": "https://reclaim.ai/pricing",
-    "last_checked": "2026-11-20",
+    "last_checked": "2026-12-02",
     "watch_out_source": "https://reclaim.ai/pricing"
   },
   {
@@ -1717,7 +1717,7 @@
     "good_for": "Writing on-brand marketing content with an AI trained on your style.",
     "watch_out": "The $59/month Pro price needs yearly billing; month-to-month is $69, and it is priced per seat.",
     "link": "https://www.jasper.ai/pricing",
-    "last_checked": "2026-11-20",
+    "last_checked": "2026-12-02",
     "watch_out_source": "https://www.jasper.ai/pricing"
   },
   {
@@ -1733,9 +1733,9 @@
     "skill_level": "easy",
     "runs_on_your_computer": false,
     "good_for": "Writing emails and short posts in your own voice on a tight budget.",
-    "watch_out": "The $7.50/month Lite plan needs yearly billing, so you pay about $90 up front; month to month it is $9.",
+    "watch_out": "The $7.50/month Lite price needs yearly billing; month to month it is $9. Lite only lifts the writing limit - you still get 25 active relationships and 25 Engage actions a month, the same as Free.",
     "link": "https://rytr.me/pricing",
-    "last_checked": "2026-11-20",
+    "last_checked": "2026-12-02",
     "watch_out_source": "https://rytr.me/pricing"
   },
   {
@@ -1753,7 +1753,7 @@
     "good_for": "Recording video calls with free transcripts and AI summaries.",
     "watch_out": "The cheapest plan one person can buy is Premium at $16 a month on yearly billing ($20 month to month); the Team price advertised as $15 needs at least 2 users.",
     "link": "https://www.fathom.ai/pricing",
-    "last_checked": "2026-11-20",
+    "last_checked": "2026-12-02",
     "watch_out_source": "https://www.fathom.ai/pricing"
   },
   {
@@ -1782,7 +1782,7 @@
     "free_tier": true,
     "good_for": "It splits any song into vocals, drums, bass, and other stems in seconds, and cleans up noisy recordings - with desktop, phone, and DAW apps.",
     "id": "lalal-ai",
-    "last_checked": "2026-11-21",
+    "last_checked": "2026-12-02",
     "link": "https://www.lalal.ai/pricing/",
     "name": "LALAL.AI",
     "open_weights": false,
@@ -1800,7 +1800,7 @@
     "free_tier": true,
     "good_for": "Chat with an AI co-producer to make full songs with vocals, then publish and share them - the free plan tops up credits daily.",
     "id": "flow-music",
-    "last_checked": "2026-11-21",
+    "last_checked": "2026-12-02",
     "link": "https://www.flowmusic.app/pricing",
     "name": "Flow Music",
     "open_weights": false,
@@ -1836,7 +1836,7 @@
     "free_tier": true,
     "good_for": "A search engine built for AI apps and agents - it returns clean webpage text and highlights instead of ad-filled results pages.",
     "id": "exa",
-    "last_checked": "2026-11-21",
+    "last_checked": "2026-12-02",
     "link": "https://exa.ai/pricing",
     "name": "Exa",
     "open_weights": false,
@@ -1872,15 +1872,15 @@
     "free_tier": true,
     "good_for": "A free desktop app that downloads open AI models and chats with them entirely on your computer - nothing you type ever leaves your machine.",
     "id": "gpt4all",
-    "last_checked": "2026-11-21",
+    "last_checked": "2026-12-02",
     "link": "https://www.nomic.ai/gpt4all",
     "name": "GPT4All",
     "open_weights": true,
     "price_from": "Free",
     "runs_on_your_computer": true,
     "skill_level": "medium",
-    "watch_out": "It is built for developers, teams, and AI power users rather than total beginners - expect to pick and configure your own models.",
-    "watch_out_source": "https://www.nomic.ai/gpt4all"
+    "watch_out": "It is built for developers, teams, and AI power-users, not total beginners. The app has also gone quiet - the newest version, 3.10.0, came out in February 2025, so do not expect new features.",
+    "watch_out_source": "https://github.com/nomic-ai/gpt4all/releases"
   },
   {
     "categories": [
@@ -1890,7 +1890,7 @@
     "free_tier": true,
     "good_for": "A free, open-source desktop app that runs AI chat models on your computer - like ChatGPT, but your conversations stay private on your machine.",
     "id": "jan",
-    "last_checked": "2026-11-21",
+    "last_checked": "2026-12-02",
     "link": "https://www.jan.ai/",
     "name": "Jan",
     "open_weights": true,
@@ -1909,7 +1909,7 @@
     "free_tier": true,
     "good_for": "A free, open-source desktop app that turns your own documents into a private AI assistant - chat with your files and get meeting summaries, all on your device with no accounts or API keys.",
     "id": "anythingllm",
-    "last_checked": "2026-11-21",
+    "last_checked": "2026-12-02",
     "link": "https://anythingllm.com/",
     "name": "AnythingLLM",
     "open_weights": true,
@@ -1927,7 +1927,7 @@
     "free_tier": true,
     "good_for": "The open standard for serious AI image and video work - connect models and processing steps as visible nodes on a canvas for total control over every step.",
     "id": "comfyui",
-    "last_checked": "2026-11-21",
+    "last_checked": "2026-12-02",
     "link": "https://comfy.org/",
     "name": "ComfyUI",
     "open_weights": true,
@@ -1945,15 +1945,15 @@
     "free_tier": true,
     "good_for": "The easiest way to run Stable Diffusion on a Mac - text-to-image, generative fill, upscaling, and video tools in one free app that works fully offline.",
     "id": "diffusionbee",
-    "last_checked": "2026-11-21",
+    "last_checked": "2026-12-02",
     "link": "https://diffusionbee.com/",
     "name": "DiffusionBee",
     "open_weights": true,
     "price_from": "Free",
     "runs_on_your_computer": true,
     "skill_level": "easy",
-    "watch_out": "Mac only, and Apple silicon is recommended - Intel Macs work but generate images much more slowly.",
-    "watch_out_source": "https://diffusionbee.com/"
+    "watch_out": "Mac only, and Apple silicon is recommended - Intel Macs work but generate images much more slowly. The app has also gone quiet - the newest version, 2.5.3, came out in August 2024, so do not expect new features.",
+    "watch_out_source": "https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases"
   },
   {
     "id": "vocal-remover",
@@ -2007,7 +2007,7 @@
     "good_for": "A free, open-source AI assistant on your own computer (desktop app or command line) that does tasks for you - coding, research, writing and automation",
     "watch_out": "You connect your own AI model - a local model on your computer, an API key, or an existing Claude or ChatGPT subscription - and that model's costs are separate from goose",
     "link": "https://goose-docs.ai",
-    "last_checked": "2026-11-21",
+    "last_checked": "2026-12-02",
     "watch_out_source": "https://goose-docs.ai/docs/getting-started/providers"
   },
   {
@@ -2094,13 +2094,13 @@
     ],
     "open_weights": false,
     "free_tier": true,
-    "price_from": "$10/month (Personal; $8/month billed annually)",
+    "price_from": "$10/month ($8/month billed annually)",
     "skill_level": "easy",
     "runs_on_your_computer": false,
     "good_for": "AI text-to-music with commercial licensing and distribution to Spotify, Apple Music and YouTube Music",
     "watch_out": "Personal: 2,500 credits/month; free plan is non-commercial with 1 download per day",
     "link": "https://www.loudly.com/music/pricing",
-    "last_checked": "2026-11-21",
+    "last_checked": "2026-12-02",
     "watch_out_source": "https://www.loudly.com/music/pricing"
   },
   {
@@ -2112,13 +2112,13 @@
     ],
     "open_weights": false,
     "free_tier": true,
-    "price_from": "$14.99/month (Creator list price; the page currently shows a 33% discount)",
+    "price_from": "$14.99/month",
     "skill_level": "easy",
     "runs_on_your_computer": false,
     "good_for": "Making and releasing original AI songs with full commercial rights, even with no music experience",
     "watch_out": "Free plan: 25 song saves, no downloads, no commercial use; Creator includes 25 WAV downloads per month",
     "link": "https://boomy.com/pricing",
-    "last_checked": "2026-11-21",
+    "last_checked": "2026-12-02",
     "watch_out_source": "https://boomy.com/pricing"
   },
   {
