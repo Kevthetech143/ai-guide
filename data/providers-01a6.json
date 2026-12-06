@@ -1,0 +1,365 @@
+[
+  {
+    "id": "yue",
+    "name": "YuE2",
+    "company": "Multimodal Art Projection (M-A-P)",
+    "categories": [
+      "music"
+    ],
+    "open_weights": true,
+    "free_tier": true,
+    "price_from": "Free to run yourself",
+    "skill_level": "hard",
+    "runs_on_your_computer": true,
+    "good_for": "An open music model that turns your lyrics and a style description into a full song with vocals and backing music. The model files are free to download and run on your own computer.",
+    "watch_out": "Running it yourself needs a Linux computer with an NVIDIA graphics card with 24 GB of memory. Companies need a separate commercial license for the model files.",
+    "link": "https://github.com/multimodal-art-projection/YuE",
+    "last_checked": "2026-12-06",
+    "watch_out_source": "https://github.com/multimodal-art-projection/YuE"
+  },
+  {
+    "id": "vibe",
+    "name": "Vibe",
+    "company": "thewh1teagle and Vibe contributors",
+    "categories": [
+      "voice"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free",
+    "skill_level": "easy",
+    "runs_on_your_computer": true,
+    "good_for": "A free app that transcribes audio and video files into text on your own device, with subtitles export and speaker labels. Works on Mac, Windows and Linux.",
+    "watch_out": "Transcription speed depends on your computer. Optional summaries use the Claude API or Ollama, which you set up separately.",
+    "link": "https://github.com/thewh1teagle/vibe",
+    "last_checked": "2026-12-06",
+    "watch_out_source": "https://github.com/thewh1teagle/vibe"
+  },
+  {
+    "id": "handy",
+    "name": "Handy",
+    "company": "CJ Pais and Handy contributors",
+    "categories": [
+      "voice"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (donations welcome)",
+    "skill_level": "easy",
+    "runs_on_your_computer": true,
+    "good_for": "A free dictation app: hold a shortcut key, speak, and your words are typed into whatever text box you are using. It works on your own computer without sending audio to the cloud.",
+    "watch_out": "It does one thing: turns your speech into text in the box you are typing in.",
+    "link": "https://handy.computer/",
+    "last_checked": "2026-12-06",
+    "watch_out_source": "https://handy.computer/"
+  },
+  {
+    "id": "liner",
+    "name": "Liner",
+    "company": "Liner Corp.",
+    "categories": [
+      "search"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (Pro $17.99/month, or $14.99/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "An AI research helper that searches the web and academic papers, and writes answers with sources. Also has deep research reports and file uploads.",
+    "watch_out": "The free plan shows ads in answers and allows 1 file upload a day. Its credits are limited and may run out quickly with just a few tasks.",
+    "link": "https://liner.com/",
+    "last_checked": "2026-12-06",
+    "watch_out_source": "https://liner.com/pricing"
+  },
+  {
+    "id": "undermind",
+    "name": "Undermind",
+    "company": "Undermind AI, Inc.",
+    "categories": [
+      "search"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (Pro $20/month, or $16/month billed annually, for academic users; $75/month for industry users)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "A search tool for scientific papers: you describe your research, it reads hundreds of papers and builds a report with citations you can trace back to the source.",
+    "watch_out": "Pro costs $20 a month for academic users but $75 a month for industry users; paying yearly lowers the academic price to $16 a month. The free plan has standard usage limits; Pro raises them 10 times.",
+    "link": "https://www.undermind.ai/",
+    "last_checked": "2026-12-06",
+    "watch_out_source": "https://www.undermind.ai/#pricing"
+  },
+  {
+    "id": "pixelcut",
+    "name": "Pixelcut",
+    "company": "Pixelcut Inc",
+    "categories": [
+      "image"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (Pro $10/month, or $8/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Remove backgrounds, erase objects, upscale photos and generate new backgrounds with AI, in a simple editor.",
+    "watch_out": "On the free plan background removal and upscaling are limited. Pro includes 600 AI credits a month, and the stronger AI models spend those credits.",
+    "link": "https://www.pixelcut.ai/",
+    "last_checked": "2026-12-06",
+    "watch_out_source": "https://www.pixelcut.ai/pricing"
+  },
+  {
+    "id": "draw-things",
+    "name": "Draw Things",
+    "company": "Draw Things, Inc.",
+    "categories": [
+      "image"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (Draw Things+ $8.99/month for more cloud power)",
+    "skill_level": "medium",
+    "runs_on_your_computer": true,
+    "good_for": "A free image-making app for iPhone, iPad and Mac that creates pictures from text on your own device, offline. It can also train your own custom styles on the device.",
+    "watch_out": "It is built for Apple devices. Cloud compute needs a free account, and higher cloud limits and custom style uploads need Draw Things+ at $8.99 a month.",
+    "link": "https://drawthings.ai/",
+    "last_checked": "2026-12-06",
+    "watch_out_source": "https://drawthings.ai/"
+  },
+  {
+    "id": "swarmui",
+    "name": "SwarmUI",
+    "company": "Alex \"mcmonkey\" Goodwin (mcmonkeyprojects)",
+    "categories": [
+      "image",
+      "video"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free to run yourself",
+    "skill_level": "hard",
+    "runs_on_your_computer": true,
+    "good_for": "A web page you run on your own computer for making AI images and video with models like Stable Diffusion and Flux. Gives you a lot of control.",
+    "watch_out": "It is aimed at people comfortable installing software and picking models. Each model you download has its own license.",
+    "link": "https://github.com/mcmonkeyprojects/SwarmUI",
+    "last_checked": "2026-12-06",
+    "watch_out_source": "https://github.com/mcmonkeyprojects/SwarmUI"
+  },
+  {
+    "id": "easy-diffusion",
+    "name": "Easy Diffusion",
+    "company": "cmdr2 and contributors",
+    "categories": [
+      "image"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free",
+    "skill_level": "medium",
+    "runs_on_your_computer": true,
+    "good_for": "A one-click installer that sets up Stable Diffusion on your own computer, with a friendly page for making pictures from text or from another image.",
+    "watch_out": "It needs at least 8 GB of memory and 25 GB of free disk space. It can use an NVIDIA, AMD or Apple graphics chip, or run more slowly without one. The license forbids sharing images that break laws or cause harm.",
+    "link": "https://easydiffusion.github.io/",
+    "last_checked": "2026-12-06",
+    "watch_out_source": "https://github.com/easydiffusion/easydiffusion"
+  },
+  {
+    "id": "krita-ai-diffusion",
+    "name": "Krita AI Diffusion",
+    "company": "Acly and contributors (online service: Cosmic Interstice UG)",
+    "categories": [
+      "image"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free to run yourself (online service: token packs from €10, one-time)",
+    "skill_level": "hard",
+    "runs_on_your_computer": true,
+    "good_for": "A free plugin for the Krita painting app that adds AI image generation, inpainting and outpainting inside your drawing. Runs on your own hardware.",
+    "watch_out": "You need to install Krita first and then set up the plugin. Running it on your own computer needs a strong graphics card with at least 6 GB of graphics memory, or it gets very slow. The maker also offers cloud generation so you can get started without a big hardware investment.",
+    "link": "https://github.com/Acly/krita-ai-diffusion",
+    "last_checked": "2026-12-06",
+    "watch_out_source": "https://github.com/Acly/krita-ai-diffusion"
+  },
+  {
+    "id": "typecast",
+    "name": "Typecast",
+    "company": "Neosapience, Inc.",
+    "categories": [
+      "voice"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (Basic $5/month, or $54 billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Type or paste a script and pick an AI voice to read it aloud, with video export. Voice generation and playback are free; you spend credits when you download.",
+    "watch_out": "The free plan allows about 5 minutes of audio downloads in total and requires you to credit Typecast on what you download. Basic includes about 35 minutes of downloads each month.",
+    "link": "https://typecast.ai/",
+    "last_checked": "2026-12-06",
+    "watch_out_source": "https://typecast.ai/pricing"
+  },
+  {
+    "id": "msty",
+    "name": "Msty Studio",
+    "company": "CloudStack, LLC",
+    "categories": [
+      "chat"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (Aurum $149/year, billed annually; lifetime license $349 one-time)",
+    "skill_level": "medium",
+    "runs_on_your_computer": true,
+    "good_for": "A desktop app for chatting with AI models, either ones that run on your own computer or online ones, with personas, saved knowledge and prompt tools in one workspace.",
+    "watch_out": "The free plan marks some features as limited, including persona chats, crew conversations and knowledge stacks. Msty Studio Web and the advanced features need the paid Aurum plan.",
+    "link": "https://msty.ai/",
+    "last_checked": "2026-12-06",
+    "watch_out_source": "https://msty.ai/pricing/"
+  },
+  {
+    "id": "open-webui",
+    "name": "Open WebUI",
+    "company": "Open WebUI, Inc.",
+    "categories": [
+      "chat"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free to run yourself (Enterprise plans are by quote)",
+    "skill_level": "hard",
+    "runs_on_your_computer": true,
+    "good_for": "A free chat app for AI that you install yourself and use in your web browser. It works with AI models on your own computer (through Ollama) or online ones, and adds document chat, web search, voice and image tools.",
+    "watch_out": "You install it yourself: with the desktop app, a typed command (pip) or Docker. Then you connect an AI model.",
+    "link": "https://openwebui.com/",
+    "last_checked": "2026-12-06",
+    "watch_out_source": "https://docs.openwebui.com/getting-started/quick-start/"
+  },
+  {
+    "id": "brave-leo",
+    "name": "Brave Leo",
+    "company": "Brave Software, Inc.",
+    "categories": [
+      "chat"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (Leo Premium $14.99/month, or $12.50/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "An AI assistant built into the Brave browser. Ask it questions, or have it summarize the web page, document or PDF you are looking at.",
+    "watch_out": "Leo only comes with the Brave browser. Leo Premium adds more models and higher rate limits than the free version.",
+    "link": "https://brave.com/leo/",
+    "last_checked": "2026-12-06",
+    "watch_out_source": "https://brave.com/premium/"
+  },
+  {
+    "id": "lumo",
+    "name": "Lumo",
+    "company": "Proton AG",
+    "categories": [
+      "chat"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (Lumo Plus $12.99/month, or $9.99/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "A private AI chat assistant from Proton, the email and privacy company. You can try it without an account, and a free account lets you keep your chat history.",
+    "watch_out": "The free plan limits use of the Max model, messages and chat history, and image generations, and allows 1 project. Lumo Plus raises those limits.",
+    "link": "https://proton.me/lumo",
+    "last_checked": "2026-12-06",
+    "watch_out_source": "https://proton.me/lumo"
+  },
+  {
+    "id": "antigravity",
+    "name": "Google Antigravity",
+    "company": "Google LLC",
+    "categories": [
+      "code",
+      "agents"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (higher limits need a paid Google AI Pro or Ultra plan)",
+    "skill_level": "medium",
+    "runs_on_your_computer": false,
+    "good_for": "A downloadable app where AI agents build software for you. You describe what you want, and you can run several agents at once on different projects.",
+    "watch_out": "The free Individual plan has a baseline agent quota that refreshes weekly. Higher quotas come with the paid Google AI Pro and Ultra plans.",
+    "link": "https://antigravity.google/",
+    "last_checked": "2026-12-06",
+    "watch_out_source": "https://antigravity.google/pricing"
+  },
+  {
+    "id": "morphic",
+    "name": "Morphic",
+    "company": "Shironel",
+    "categories": [
+      "search"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free",
+    "skill_level": "easy",
+    "runs_on_your_computer": true,
+    "good_for": "A free AI search engine that gives a complete answer with its sources instead of a list of links. Use it on its website, or run your own copy, because the code is open source.",
+    "watch_out": "Running your own copy takes technical setup with Docker plus at least one AI provider key (OpenAI, Anthropic or Google, for example).",
+    "link": "https://chat.morphic.sh/",
+    "last_checked": "2026-12-06",
+    "watch_out_source": "https://github.com/miurla/morphic"
+  },
+  {
+    "id": "audimee",
+    "name": "Audimee",
+    "company": "Audimee AB",
+    "categories": [
+      "music",
+      "voice"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (Starter $12/month)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Turn a vocal recording into a different singing voice, split a song into vocals and instruments, and make harmonies. It is aimed at music makers.",
+    "watch_out": "The free plan gives 15 minutes of voice conversion in total, and it does not refill. It is MP3 quality and personal use only, with no harmony maker, and you cannot save your conversions. On the free plan, Text to Vocals can be played in the app but not downloaded. Starter includes 1 hour of conversions and 15 minutes of Text to Vocals downloads a month.",
+    "link": "https://audimee.com/",
+    "last_checked": "2026-12-06",
+    "watch_out_source": "https://audimee.com/pricing"
+  },
+  {
+    "id": "submagic",
+    "name": "Submagic",
+    "company": "TURBO STUDIO S.A.S.",
+    "categories": [
+      "video"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (Starter $19/month, or $12/month billed yearly)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Upload a short video and it adds captions automatically, plus free extra clips and sound, and lets you cut the video by editing its text.",
+    "watch_out": "Videos made on the free plan carry a Submagic watermark. The $19/month Starter plan includes 45 credits (about 15 videos) a month and videos up to 2 minutes long. Automatic removal of silences and bad takes needs Pro ($39/month).",
+    "link": "https://www.submagic.co/",
+    "last_checked": "2026-12-06",
+    "watch_out_source": "https://www.submagic.co/pricing"
+  },
+  {
+    "id": "vidu",
+    "name": "Vidu",
+    "company": "ShengShu AI HK Limited",
+    "categories": [
+      "video"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (Standard $10/month, or $8.25/month billed yearly)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Make short AI videos from text, from a photo, or from reference pictures of a character or object.",
+    "watch_out": "The free plan is limited, for example 10 saved references a month. Standard includes 800 credits a month, which the page says covers up to 200 videos.",
+    "link": "https://www.vidu.com/",
+    "last_checked": "2026-12-06",
+    "watch_out_source": "https://www.vidu.com/pricing"
+  }
+]
