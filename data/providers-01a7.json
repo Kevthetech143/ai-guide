@@ -1,0 +1,368 @@
+[
+  {
+    "id": "basic-pitch",
+    "name": "Basic Pitch",
+    "company": "Spotify AB",
+    "categories": [
+      "music"
+    ],
+    "open_weights": true,
+    "free_tier": true,
+    "price_from": "Free",
+    "skill_level": "easy",
+    "runs_on_your_computer": true,
+    "good_for": "Drop in a recording of one instrument, or sing into your microphone, and get a MIDI file back that you can edit in music software. It is a free tool from Spotify.",
+    "watch_out": "The online tool takes a recording of a single instrument or your singing, and gives you a MIDI file to clean up, not finished sheet music. It is open source, so programmers can also get the code from its GitHub page.",
+    "link": "https://basicpitch.spotify.com/",
+    "last_checked": "2026-12-07",
+    "watch_out_source": "https://basicpitch.spotify.com/"
+  },
+  {
+    "id": "crush",
+    "name": "Crush",
+    "company": "Charmbracelet, Inc.",
+    "categories": [
+      "code",
+      "agents"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free app (optional Hyper model service: plans from $10/month, or prepaid credits from $5)",
+    "skill_level": "hard",
+    "runs_on_your_computer": true,
+    "good_for": "A free AI coding helper that runs in your terminal, the text window where you type commands. You choose which AI model powers it, and you can keep several work sessions for each project.",
+    "watch_out": "It works only by typing in a terminal window, so it suits people comfortable with the command line. You need a model: the Hyper service from the same company (its free monthly allowance has ended, so you pay with a plan or prepaid credits starting at $5), or your own key from a provider like Anthropic, OpenAI or Gemini.",
+    "link": "https://github.com/charmbracelet/crush",
+    "last_checked": "2026-12-07",
+    "watch_out_source": "https://hyper.charm.land/faq"
+  },
+  {
+    "id": "musicgpt",
+    "name": "MusicGPT",
+    "company": "MusicGPT Ltd",
+    "categories": [
+      "music"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (Plus $11.99/month, or $9.99/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Type a description and get a full song, or make sound effects and spoken audio.",
+    "watch_out": "The free plan gives 500 credits a month, and each download costs 50 credits. Plus includes 5,000 credits a month, 100 songs a month and unlimited free downloads; remix and edit come with Pro ($21.99/month).",
+    "link": "https://musicgpt.com/",
+    "last_checked": "2026-12-07",
+    "watch_out_source": "https://musicgpt.com/pricing"
+  },
+  {
+    "id": "autogpt",
+    "name": "AutoGPT",
+    "company": "Determinist Ltd",
+    "categories": [
+      "agents"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free to run yourself (cloud Pro $50/month, 7-day free trial)",
+    "skill_level": "medium",
+    "runs_on_your_computer": true,
+    "good_for": "Build a team of AI helpers for research, content and sales work by describing the job in plain English. They can run on a schedule. A free version you set up and run yourself is also available.",
+    "watch_out": "The cloud Pro plan needs a card to start the 7-day trial, then costs $50/month, and scheduled runs spend from a credit wallet with a cap you set for each helper. The free version you run yourself is open source and needs your own AI model keys.",
+    "link": "https://agpt.co/",
+    "last_checked": "2026-12-07",
+    "watch_out_source": "https://agpt.co/pricing/"
+  },
+  {
+    "id": "stability-matrix",
+    "name": "Stability Matrix",
+    "company": "Lykos, LLC",
+    "categories": [
+      "image"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (optional supporter plans from $5/month)",
+    "skill_level": "medium",
+    "runs_on_your_computer": true,
+    "good_for": "A free app that installs and manages popular AI image tools such as ComfyUI, Fooocus and Forge with one click, and lets you browse and download models from CivitAI and Hugging Face.",
+    "watch_out": "It sets up other image tools rather than being one itself, and you download the image models separately. Paid supporter plans add cloud extras and early builds; the $5/month Supporter plan includes 4,000 credits.",
+    "link": "https://lykos.ai/",
+    "last_checked": "2026-12-07",
+    "watch_out_source": "https://lykos.ai/membership"
+  },
+  {
+    "id": "dyad",
+    "name": "Dyad",
+    "company": "Dyad Tech, Inc.",
+    "categories": [
+      "code"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (Pro plan $20/month)",
+    "skill_level": "easy",
+    "runs_on_your_computer": true,
+    "good_for": "A free desktop app that turns a plain-English description into a working web app on your own computer, using the AI model you choose. No sign-up is needed to download it.",
+    "watch_out": "You bring your own AI access, such as an API key (a paid access code from an AI company), a ChatGPT subscription or a free local model. The free plan's built-in agent mode is limited to 20 messages a day; the fuller Pro Agent mode with its own AI credits comes with Pro at $20/month.",
+    "link": "https://www.dyad.sh/",
+    "last_checked": "2026-12-07",
+    "watch_out_source": "https://www.dyad.sh/pro"
+  },
+  {
+    "id": "clipdrop",
+    "name": "Clipdrop",
+    "company": "Init ML",
+    "categories": [
+      "image"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (Pro $15/month)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Free web tools to remove backgrounds, erase unwanted objects, upscale pictures 2x, relight photos and remove text.",
+    "watch_out": "The free plan allows 20 uses per 24 hours on background removal, upscaling, cleanup and relight, and 50 on text remover. Text-to-image, extending photos (Uncrop) and background replacement need Pro at $15/month, which also adds high-resolution output and 16x upscaling.",
+    "link": "https://clipdrop.co/",
+    "last_checked": "2026-12-07",
+    "watch_out_source": "https://clipdrop.co/pricing"
+  },
+  {
+    "id": "pixlr",
+    "name": "Pixlr",
+    "company": "Pixlr Pte. Ltd.",
+    "categories": [
+      "image"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (Plus $2.49/month, or $1.99/month billed yearly)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Edit photos and make AI images in your web browser. The Plus plan removes ads, allows unlimited saves and includes 80 AI credits each month.",
+    "watch_out": "The free version shows ads. Plus removes them and adds 80 monthly AI credits, which cover about 80 fast AI images or about 16 higher-quality ones. Unlimited fast image generations (fair use applies) need the Ultra plan, which starts at $24.99/month.",
+    "link": "https://pixlr.com/",
+    "last_checked": "2026-12-07",
+    "watch_out_source": "https://pixlr.com/pricing/"
+  },
+  {
+    "id": "domoai",
+    "name": "DomoAI",
+    "company": "DomoAI Pte. Ltd.",
+    "categories": [
+      "video",
+      "image"
+    ],
+    "open_weights": false,
+    "free_tier": false,
+    "price_from": "$13/month (Basic)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Turn text or pictures into short AI videos and images. The Basic plan includes character-to-video, talking avatars, 4K video upscaling and watermark-free results.",
+    "watch_out": "Basic includes 600 credits a month, which the page says is about 85 videos or 150 images. Unlimited \"Relax\" generations on supported models start with the Standard plan at $42/month.",
+    "link": "https://www.domoai.app/",
+    "last_checked": "2026-12-07",
+    "watch_out_source": "https://www.domoai.app/pricing"
+  },
+  {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "company": "OpenAI",
+    "categories": [
+      "chat",
+      "agents"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "$8/month",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Great for chatting, writing, homework help, planning trips, and turning word descriptions into pictures.",
+    "watch_out": "The free plan gives unlimited plain chats but limits uploads, pictures and voice chats; the cheapest paid plan (Go) costs $8 a month and may include ads.",
+    "watch_out_source": "https://chatgpt.com/pricing",
+    "link": "https://chatgpt.com/pricing",
+    "last_checked": "2026-12-07"
+  },
+  {
+    "id": "claude",
+    "name": "Claude",
+    "company": "Anthropic",
+    "categories": [
+      "chat",
+      "agents"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "$20/month ($17/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Great for writing help, summarizing long documents, answering coding questions, and thinking ideas through carefully.",
+    "watch_out": "The free plan has limited usage every 5 hours and every week; the Pro plan costs $20 a month when billed monthly ($17 a month billed annually).",
+    "watch_out_source": "https://claude.com/pricing",
+    "link": "https://claude.com/pricing",
+    "last_checked": "2026-12-07"
+  },
+  {
+    "categories": [
+      "code"
+    ],
+    "company": "Anthropic",
+    "free_tier": false,
+    "good_for": "An AI coding helper that works in your terminal; it can read your whole project, make changes, and run tests.",
+    "id": "claude-code",
+    "last_checked": "2026-12-07",
+    "link": "https://claude.com/pricing",
+    "name": "Claude Code",
+    "open_weights": false,
+    "price_from": "$20/month ($17/month billed annually)",
+    "runs_on_your_computer": true,
+    "skill_level": "medium",
+    "watch_out": "There is no free access, and usage limits mean heavy coding days can hit the cap.",
+    "watch_out_source": "https://claude.com/pricing"
+  },
+  {
+    "categories": [
+      "image"
+    ],
+    "company": "Adobe",
+    "free_tier": true,
+    "good_for": "Great for business-ready pictures that are safe to use commercially, since it is trained on licensed content.",
+    "id": "adobe-firefly",
+    "last_checked": "2026-12-07",
+    "link": "https://www.adobe.com/products/firefly.html",
+    "name": "Adobe Firefly",
+    "open_weights": false,
+    "price_from": "$9.99/month",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "The free plan gives limited free generations each day; the cheapest paid plan (Standard) costs $9.99 a month for 2,000 monthly credits.",
+    "watch_out_source": "https://www.adobe.com/products/firefly/plans.html"
+  },
+  {
+    "id": "capcut-ai",
+    "name": "CapCut AI",
+    "company": "ByteDance",
+    "categories": [
+      "video"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "$19.99/month",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "A free video editor from the maker of TikTok with AI captions, background removal, and text-to-speech built right in.",
+    "watch_out": "The paid Pro plan costs $19.99 a month and adds all premium templates, 1,200 monthly AI credits and 1 TB of storage. The free plan covers basic editing tools and free templates.",
+    "watch_out_source": "https://www.capcut.com/pricing",
+    "link": "https://www.capcut.com",
+    "last_checked": "2026-12-07"
+  },
+  {
+    "id": "magnific",
+    "name": "Magnific",
+    "company": "Magnific AI, S.L.U.",
+    "categories": [
+      "image",
+      "video"
+    ],
+    "open_weights": false,
+    "free_tier": false,
+    "price_from": "$20/month ($14.50/month billed annually)",
+    "skill_level": "medium",
+    "runs_on_your_computer": false,
+    "good_for": "One subscription for AI image, video, music and voice generation with many leading models, pro editing tools, a shared canvas for workflows called Spaces, and a stock library with a commercial AI license.",
+    "watch_out": "Monthly Premium includes 20,000 credits a month. Plus at $45/month ($33.75/month billed annually) gives 45,000 credits a month and adds Relax mode, which makes pictures and videos on selected models without using credits, though it can be slower. Prices exclude VAT and local taxes.",
+    "link": "https://www.magnific.com/pricing",
+    "last_checked": "2026-12-07",
+    "watch_out_source": "https://www.magnific.com/pricing"
+  },
+  {
+    "id": "d-id",
+    "name": "D-ID",
+    "company": "De-Identification Ltd. and De-Identification Inc.",
+    "categories": [
+      "video"
+    ],
+    "open_weights": false,
+    "free_tier": false,
+    "price_from": "$5.9/month ($4.7/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Make talking videos from a photo or one of 100+ stock avatars by typing a script. Lite includes 10 minutes of video a month and fast processing.",
+    "watch_out": "Lite videos carry a D-ID watermark, and the commercial use license starts on Pro at $29/month. A free 14-day trial gives 3 minutes of video.",
+    "link": "https://www.d-id.com/",
+    "last_checked": "2026-12-07",
+    "watch_out_source": "https://www.d-id.com/pricing/studio/"
+  },
+  {
+    "id": "ltx-2",
+    "name": "LTX-2",
+    "company": "Lightricks",
+    "categories": [
+      "video"
+    ],
+    "open_weights": true,
+    "free_tier": true,
+    "price_from": "Free to run yourself (hosted LTX Studio from $15/month)",
+    "skill_level": "hard",
+    "runs_on_your_computer": true,
+    "good_for": "Lightricks' downloadable AI video models (the newest is LTX-2.5) that make video with synchronized sound from text or pictures, and also work inside the free ComfyUI tool.",
+    "watch_out": "Setup is done from the command line and the model download is roughly 66 GiB. You must accept the model terms on Hugging Face to download it. The code is open source, but the models have their own license, so read its terms before business use.",
+    "link": "https://github.com/Lightricks/LTX-2",
+    "last_checked": "2026-12-07",
+    "watch_out_source": "https://github.com/Lightricks/LTX-2"
+  },
+  {
+    "id": "local-deep-research",
+    "name": "Local Deep Research",
+    "company": "LearningCircuit and contributors",
+    "categories": [
+      "search",
+      "agents"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free",
+    "skill_level": "hard",
+    "runs_on_your_computer": true,
+    "good_for": "An open-source research assistant you run yourself: it searches the web and your own documents with the AI model you choose, then writes a report with citations.",
+    "watch_out": "Setup means installing Docker (a free tool that runs apps in sealed boxes) and pasting a command from the README, which also starts a local AI model and a private search tool. Web searches still go out to the internet, and if you connect a cloud AI model instead of a local one, your questions go to that provider.",
+    "link": "https://github.com/LearningCircuit/local-deep-research",
+    "last_checked": "2026-12-07",
+    "watch_out_source": "https://github.com/LearningCircuit/local-deep-research"
+  },
+  {
+    "id": "magenta-realtime",
+    "name": "Magenta RealTime 2",
+    "company": "Google LLC",
+    "categories": [
+      "music"
+    ],
+    "open_weights": true,
+    "free_tier": true,
+    "price_from": "Free",
+    "skill_level": "medium",
+    "runs_on_your_computer": true,
+    "good_for": "A free music model you play like an instrument on your Mac: hold a note or chord and it generates a matching ensemble, or type a description to make a playable sound. It comes as standalone apps and a plugin for music software.",
+    "watch_out": "Real-time playing needs an Apple Silicon Mac. The small model runs on any, including MacBook Air; the larger one needs an M3 Pro or M2 Max or better. Model files download on first launch (about 450MB small, 2.5GB base).",
+    "link": "https://magenta.withgoogle.com/mrt2",
+    "last_checked": "2026-12-07",
+    "watch_out_source": "https://magenta.withgoogle.com/mrt2"
+  },
+  {
+    "id": "bolt-diy",
+    "name": "bolt.diy",
+    "company": "StackBlitz, Inc. and bolt.diy contributors",
+    "categories": [
+      "code"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free",
+    "skill_level": "hard",
+    "runs_on_your_computer": true,
+    "good_for": "An open-source AI coding workspace where you pick the AI model for each prompt, from 22+ providers, and build complete web apps in your browser.",
+    "watch_out": "You add your own AI provider keys (paid access codes from AI companies) or a local model. Ready-made desktop installers for Windows, Mac (Apple Silicon only) and Linux are on the releases page; otherwise it is a developer setup with Node.js and pnpm or Docker. One part it relies on (WebContainers) has separate commercial terms for large business use. The makers say they now only do bug fixes and upkeep, with no new features planned.",
+    "link": "https://github.com/stackblitz-labs/bolt.diy",
+    "last_checked": "2026-12-07",
+    "watch_out_source": "https://github.com/stackblitz-labs/bolt.diy"
+  }
+]
