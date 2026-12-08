@@ -255,7 +255,7 @@
   {
     "slug": "ai-that-does-tasks-for-me",
     "title": "Which AI can do tasks for me automatically?",
-    "intro": "AI agents go beyond chatting: Fellou can browse the web and carry out online chores like comparing prices. Zapier AI and Lindy take care of routine jobs such as saving email attachments or handling your calendar. You describe the outcome you want, and the agent works through the steps on its own.",
+    "intro": "AI agents go beyond chatting: some can browse the web and carry out online chores like comparing prices. Zapier AI and Lindy take care of routine jobs such as saving email attachments or handling your calendar. You describe the outcome you want, and the agent works through the steps on its own.",
     "filter": {
       "categories": [
         "agents"
@@ -783,13 +783,12 @@
     "filter": {
       "ids": [
         "perplexity-comet",
-        "fellou",
         "hermes-agent"
       ]
     },
     "how_picked": "We hand-picked tools whose own descriptions say they browse the web or live inside a browser and do online jobs.",
-    "intro": "Fellou and Perplexity Comet are web browsers with an AI assistant built in that does online jobs for you, though Comet's free version leaves out the agent that does tasks, so that part needs a paid plan. Hermes Agent is one you install yourself, and with any of them, check the work before they book or buy anything.",
-    "meta_description": "AI that uses the web for you: Fellou, Perplexity Comet and Hermes Agent, with plain-English notes and links.",
+    "intro": "Perplexity Comet is a web browser with an AI assistant built in that does online jobs for you, though its free version leaves out the agent that does tasks, so that part needs a paid plan. Hermes Agent is one you install yourself, and with either of them, check the work before they book or buy anything.",
+    "meta_description": "AI that uses the web for you: Perplexity Comet and Hermes Agent, with plain-English notes and links.",
     "seo_title": "AI that browses websites for me - AI Guide",
     "slug": "ai-that-browses-websites-for-me",
     "title": "Can AI browse websites for me?"
@@ -937,7 +936,6 @@
         "manus",
         "liner",
         "komo",
-        "fellou",
         "gpt-researcher",
         "local-deep-research"
       ]
@@ -1174,13 +1172,12 @@
       "ids": [
         "gumloop",
         "autogpt",
-        "fellou",
         "hermes-agent"
       ]
     },
     "how_picked": "We hand-picked tools whose own descriptions say they can run jobs on a schedule.",
-    "intro": "Gumloop builds AI automations that run on a schedule, and AutoGPT helpers can run on a schedule too. Fellou is a web browser with an AI agent that can run scheduled tasks, and its free plan includes 2 of them. Hermes Agent is an assistant you install on your own computer that runs scheduled tasks and can browse the web, so it needs more setup; Gumloop has no free plan, and the free AutoGPT version also needs technical setup.",
-    "meta_description": "AI that does jobs on a schedule: Gumloop, AutoGPT, Fellou and Hermes Agent, with plain-English notes and links.",
+    "intro": "Gumloop builds AI automations that run on a schedule, and AutoGPT helpers can run on a schedule too. Hermes Agent is an assistant you install on your own computer that runs scheduled tasks and can browse the web, so it needs more setup; Gumloop has no free plan, and the free AutoGPT version also needs technical setup.",
+    "meta_description": "AI that does jobs on a schedule: Gumloop, AutoGPT and Hermes Agent, with plain-English notes and links.",
     "seo_title": "AI that runs jobs on a schedule - AI Guide",
     "slug": "ai-that-runs-jobs-on-a-schedule",
     "title": "Can AI do a job for me on a schedule?"
@@ -1189,13 +1186,12 @@
     "filter": {
       "ids": [
         "brave-leo",
-        "perplexity-comet",
-        "fellou"
+        "perplexity-comet"
       ]
     },
     "how_picked": "We hand-picked tools whose own descriptions say they are a web browser with AI built in, or an AI built into one.",
-    "intro": "Brave Leo is an AI assistant inside the Brave browser that answers questions and summarizes the page you are looking at. Perplexity Comet and Fellou are whole web browsers with an AI assistant or agent built in that can do small online jobs for you, though Comet's task-doing agent needs a paid plan. The company behind Comet says that, depending on your settings, it records your browsing history when you use Comet signed in, so read its privacy terms first.",
-    "meta_description": "AI built into a web browser: Brave Leo, Perplexity Comet and Fellou, with plain-English notes and links.",
+    "intro": "Brave Leo is an AI assistant inside the Brave browser that answers questions and summarizes the page you are looking at. Perplexity Comet is a whole web browser with an AI agent built in that can do small online jobs for you, though its task-doing agent needs a paid plan. The company behind Comet says that, depending on your settings, it records your browsing history when you use Comet signed in, so read its privacy terms first.",
+    "meta_description": "AI built into a web browser: Brave Leo and Perplexity Comet, with plain-English notes and links.",
     "seo_title": "AI built into a web browser - AI Guide",
     "slug": "ai-built-into-my-web-browser",
     "title": "Is there an AI built into my web browser?"

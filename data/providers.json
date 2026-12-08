@@ -53,7 +53,7 @@
     "watch_out": "The free version has usage limits, and the cheapest paid plan (Google AI Plus) costs $4.99 a month.",
     "watch_out_source": "https://gemini.google/subscriptions/",
     "link": "https://gemini.google/subscriptions/",
-    "last_checked": "2026-11-27"
+    "last_checked": "2026-12-08"
   },
   {
     "id": "grok",
@@ -69,9 +69,9 @@
     "runs_on_your_computer": false,
     "good_for": "Great for fun chats, quick questions, seeing what's happening on X right now, and making pictures from words.",
     "watch_out": "The free plan has limited use; the cheapest paid plan (Plus) costs $8 a month, and the Premium plan costs $30 a month.",
-    "watch_out_source": "https://x.ai/pricing",
-    "link": "https://x.ai/grok",
-    "last_checked": "2026-11-27"
+    "watch_out_source": "https://grok.com/pricing",
+    "link": "https://grok.com/product/grok",
+    "last_checked": "2026-12-08"
   },
   {
     "id": "perplexity",
@@ -83,14 +83,14 @@
     ],
     "open_weights": false,
     "free_tier": true,
-    "price_from": "$17/month (billed annually)",
+    "price_from": "$20/month ($17/month billed annually)",
     "skill_level": "easy",
     "runs_on_your_computer": false,
     "good_for": "Great for looking things up and getting answers that show exactly which websites the facts came from.",
     "watch_out": "The free plan is only good for limited daily use; the cheapest paid plan (Pro) costs $17 a month when you pay for a year.",
     "watch_out_source": "https://www.perplexity.ai/hub/pricing",
     "link": "https://www.perplexity.ai/pro",
-    "last_checked": "2026-11-27"
+    "last_checked": "2026-12-08"
   },
   {
     "id": "llama",
@@ -107,7 +107,7 @@
     "good_for": "Free, powerful AI you can download and run on your own computer or through Meta's own apps.",
     "watch_out": "You have to set it up yourself or use someone else's app to talk to it.",
     "link": "https://dev.meta.ai/llama/",
-    "last_checked": "2026-11-27",
+    "last_checked": "2026-12-08",
     "watch_out_source": "https://dev.meta.ai/llama/"
   },
   {
@@ -125,7 +125,7 @@
     "good_for": "A fast, free chatbot made in Europe that answers questions, searches the web, and even makes images.",
     "watch_out": "The free plan has limited messages and web searches, and the paid Pro plan costs $14.99 a month.",
     "link": "https://mistral.ai/pricing/",
-    "last_checked": "2026-11-27",
+    "last_checked": "2026-12-08",
     "watch_out_source": "https://mistral.ai/pricing/"
   },
   {
@@ -143,7 +143,7 @@
     "good_for": "A free AI chat assistant that is strong in many languages and can also generate images.",
     "watch_out": "Running its biggest versions on your own computer needs serious hardware.",
     "link": "https://qwen.ai/",
-    "last_checked": "2026-11-27"
+    "last_checked": "2026-12-08"
   },
   {
     "id": "midjourney",
@@ -160,7 +160,7 @@
     "good_for": "Beautiful AI pictures and art that look great, made by typing a simple description.",
     "watch_out": "There is no free plan and your pictures are public unless you pay more.",
     "link": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
-    "last_checked": "2026-11-27",
+    "last_checked": "2026-12-08",
     "watch_out_source": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans"
   },
   {
@@ -178,7 +178,7 @@
     "good_for": "Free AI picture-making that runs on your own computer with no subscription and no picture limits.",
     "watch_out": "You have to install it yourself and your computer needs a good graphics card.",
     "link": "https://stability.ai/news-updates/introducing-stable-diffusion-3-5",
-    "last_checked": "2026-11-27",
+    "last_checked": "2026-12-08",
     "watch_out_source": "https://stability.ai/news-updates/introducing-stable-diffusion-3-5"
   },
   {
@@ -196,7 +196,7 @@
     "good_for": "It makes very detailed pictures from a short written description, like posters, art, or product mockups.",
     "watch_out": "Setting it up on your own computer takes some technical steps and a strong graphics card.",
     "link": "https://bfl.ai",
-    "last_checked": "2026-11-27",
+    "last_checked": "2026-12-08",
     "watch_out_source": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"
   },
   {
@@ -214,7 +214,7 @@
     "good_for": "It turns your written words into natural-sounding spoken audio, great for videos, podcasts, or audiobooks.",
     "watch_out": "The free plan is small, so you will hit the monthly limit quickly if you make lots of audio.",
     "link": "https://elevenlabs.io/pricing",
-    "last_checked": "2026-11-27",
+    "last_checked": "2026-12-08",
     "watch_out_source": "https://elevenlabs.io/pricing"
   },
   {
@@ -3604,13 +3604,13 @@
     ],
     "open_weights": false,
     "free_tier": true,
-    "price_from": "Free (Pro $9.99/month)",
+    "price_from": "Free (Pro $9.99/month, or $7.99/month billed annually)",
     "skill_level": "easy",
     "runs_on_your_computer": false,
     "good_for": "Swap any character into trending clips, or turn a phone video into motion for your own character, to make memes and short social videos. The free plan gives free credits that refresh every day.",
-    "watch_out": "Free allows one video at a time and keeps your files for 7 days. Pro at $9.99/month adds 80 credits a month, no watermark and permanent storage; access to all models needs the Live plan at $19.99/month.",
+    "watch_out": "Free allows one video at a time and keeps your files for 7 days. Pro at $9.99/month adds 80 credits a month, no watermark and permanent storage; access to all models needs the Pro Plus plan at $19.99/month.",
     "link": "https://viggle.ai/",
-    "last_checked": "2026-11-27",
+    "last_checked": "2026-12-08",
     "watch_out_source": "https://viggle.ai/pricing"
   },
   {
@@ -3830,8 +3830,8 @@
     "good_for": "Turn recordings into sheet music: upload audio or a YouTube link and get notes, tabs or MIDI. The free plan transcribes demos of up to 30 seconds.",
     "watch_out": "Pro allows 50 transcriptions a month of up to 15 minutes each, with PDF, MIDI, Guitar Pro and MusicXML downloads. The Ultimate plan ($29.99/month, or $12.50/month billed annually) adds the plugin for music software and every transcription mode.",
     "link": "https://klang.io/",
-    "last_checked": "2026-11-26",
-    "watch_out_source": "https://klang.io/transcription-studio/"
+    "last_checked": "2026-12-08",
+    "watch_out_source": "https://klang.io/pricing/"
   },
   {
     "id": "google-flow",
@@ -3849,7 +3849,7 @@
     "good_for": "Google's AI studio for making videos and images: text to video, frames to video and image generation with models such as Veo and Nano Banana, free to try with a Google account.",
     "watch_out": "You must be 18 or older. The free plan gives 50 credits a day. 1080p video upscaling and higher limits start with Google AI Plus at $4.99/month; prices vary by market.",
     "link": "https://flow.google.com/about",
-    "last_checked": "2026-11-26",
+    "last_checked": "2026-12-08",
     "watch_out_source": "https://flow.google.com/about"
   },
   {
@@ -3885,7 +3885,7 @@
     "good_for": "Describe the app you want in plain language and Base44 builds it with a database, sign-in and a visual editor. The free plan allows up to 5 apps.",
     "watch_out": "Free includes 25 message credits a month. Starter at $20/month gives 100 message credits and lets you connect your own domain.",
     "link": "https://base44.com/",
-    "last_checked": "2026-11-26",
+    "last_checked": "2026-12-08",
     "watch_out_source": "https://base44.com/pricing"
   },
   {
@@ -3939,7 +3939,7 @@
     "good_for": "One app on desktop, mobile and the web for chatting with GPT, Claude, Gemini, Grok, DeepSeek and more, either with your own API keys (paid access codes from the AI companies) or with Chatbox's own plans.",
     "watch_out": "The free plan gives 10,000 compute points a day, standard models only, and Work Mode (the agent feature) as a trial only. The advanced models need the Pro plan at $19.99/month on monthly billing; Lite at $3.99/month gives a bigger point allowance.",
     "link": "https://chatboxai.app/en",
-    "last_checked": "2026-11-26",
+    "last_checked": "2026-12-08",
     "watch_out_source": "https://chatboxai.app/en/pricing"
   },
   {
@@ -3958,7 +3958,7 @@
     "good_for": "Chat with many AI models and organise your own team of AI agents in one place. The free plan gives one-time trial credits, and there are desktop apps for Mac, Windows and Linux plus iPhone and Android apps.",
     "watch_out": "The free plan covers standard models only, with one-time trial credits (about 50 agent tasks) and 15 MB of file storage. Advanced models need a paid plan, starting with Plus at $20/month on monthly billing.",
     "link": "https://lobehub.com/",
-    "last_checked": "2026-11-26",
+    "last_checked": "2026-12-08",
     "watch_out_source": "https://lobehub.com/pricing"
   },
   {
@@ -3978,24 +3978,6 @@
     "watch_out_source": "https://www.mindstudio.ai/pricing",
     "link": "https://www.mindstudio.ai/",
     "last_checked": "2026-11-28"
-  },
-  {
-    "id": "fellou",
-    "name": "Fellou",
-    "company": "ASI X Inc.",
-    "categories": [
-      "agents"
-    ],
-    "open_weights": false,
-    "free_tier": true,
-    "price_from": "Free (Plus plan $19/month, or $16/month billed annually)",
-    "skill_level": "easy",
-    "runs_on_your_computer": true,
-    "good_for": "A web browser with an AI agent built in that carries out online jobs for you, such as research, comparing prices and putting together reports, and can run scheduled tasks.",
-    "watch_out": "The free plan gives a one-time bonus of 1,000 Sparks (the browser's task credits), about 4 tasks, and 2 scheduled tasks. Plus at $19/month on monthly billing gives 2,000 Sparks a month, about 8 tasks. Actual use varies with how complex the task is.",
-    "watch_out_source": "https://fellou.ai/pricing",
-    "link": "https://fellou.ai/",
-    "last_checked": "2026-11-26"
   },
   {
     "id": "wondercraft",
@@ -4086,7 +4068,7 @@
     "watch_out": "The free plan has limited AI usage and uploads (20MB or 120 pages per upload). Deep Search for multi-step research needs the Max 5x plan at $100/month on monthly billing.",
     "watch_out_source": "https://anara.com/pricing",
     "link": "https://anara.com/",
-    "last_checked": "2026-11-26"
+    "last_checked": "2026-12-08"
   },
   {
     "id": "brave-search",
@@ -4104,7 +4086,7 @@
     "watch_out": "Free searches show private ads. Search Premium, the paid ad-free option, is only available in the Brave browser.",
     "watch_out_source": "https://search.brave.com/help/premium",
     "link": "https://search.brave.com/",
-    "last_checked": "2026-11-26"
+    "last_checked": "2026-12-08"
   },
   {
     "id": "ecosia",
@@ -4123,7 +4105,7 @@
     "watch_out": "The free plan asks you to create an Ecosia account and has daily limits on file uploads and Think longer mode. Unlimited AI Chat messages need the Starter plan at $7.99/month.",
     "watch_out_source": "https://www.ecosia.org/pricing",
     "link": "https://www.ecosia.org/",
-    "last_checked": "2026-11-26"
+    "last_checked": "2026-12-08"
   },
   {
     "id": "qwant",
