@@ -1,0 +1,364 @@
+[
+  {
+    "categories": [
+      "image"
+    ],
+    "company": "Ideogram",
+    "free_tier": false,
+    "good_for": "Great for making logos, posters, and designs that include words — it spells text inside pictures better than most other tools.",
+    "id": "ideogram",
+    "last_checked": "2026-12-10",
+    "link": "https://ideogram.ai",
+    "name": "Ideogram",
+    "open_weights": true,
+    "price_from": "$20/month ($16/month billed annually)",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "As of November 26, 2026, Ideogram no longer gives new accounts any free credits - only accounts made before that date keep a weekly allowance. Everything you make on a free account is public; paid plans and pay-as-you-go credits keep new pictures private until you publish them.",
+    "watch_out_source": "https://ideogram.ai/features/faq/"
+  },
+  {
+    "id": "kimi",
+    "name": "Kimi",
+    "company": "Moonshot AI",
+    "categories": [
+      "chat",
+      "search"
+    ],
+    "open_weights": true,
+    "free_tier": true,
+    "price_from": "$19/month ($15/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "A free chatbot that handles very long documents and searches the web, with open models you can also run yourself.",
+    "watch_out": "It is made by a Chinese company, so think carefully about what personal details you share.",
+    "watch_out_source": "https://www.kimi.com/user/agreement/modelUse",
+    "link": "https://www.kimi.com",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "mindstudio",
+    "name": "MindStudio",
+    "company": "GoMeta, Inc.",
+    "categories": [
+      "agents"
+    ],
+    "open_weights": false,
+    "free_tier": false,
+    "price_from": "$20/month ($16/month billed annually), plus usage",
+    "skill_level": "medium",
+    "runs_on_your_computer": false,
+    "good_for": "Build and run your own AI agents, with 200+ AI models available through MindStudio so you do not need your own API keys.",
+    "watch_out": "The pricing page no longer lists a free plan. The Individual plan has unlimited agents and runs for $20/month on monthly billing ($16/month if you pay yearly), and AI model usage is charged on top. The page now puts a newer product called Remy first ($99/month after a 30-day free trial) and calls the Individual plan one of its \"legacy MindStudio plans\".",
+    "watch_out_source": "https://www.mindstudio.ai/pricing",
+    "link": "https://www.mindstudio.ai/",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "wondercraft",
+    "name": "Wondercraft",
+    "company": "Wondercraft, Inc.",
+    "categories": [
+      "video",
+      "voice"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (Creator plan $25/month, or $21/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "An AI video studio that brings AI video, avatar, image, voice and sound tools together in guided steps for making business-ready videos. No credit card is needed to start.",
+    "watch_out": "The free plan gives 150 credits, limited access to the AI models and exports up to 720p. No watermark and full commercial rights start with Creator at $25/month on monthly billing, which includes 1,000 credits.",
+    "watch_out_source": "https://www.wondercraft.ai/pricing",
+    "link": "https://www.wondercraft.ai/",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "hermes-agent",
+    "name": "Hermes Agent",
+    "company": "Nous Research, Inc.",
+    "categories": [
+      "agents"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (Nous Portal Plus plan $20/month)",
+    "skill_level": "medium",
+    "runs_on_your_computer": true,
+    "good_for": "An open-source personal AI agent you install on a Mac, Windows or Linux computer and talk to from Telegram, Discord, Slack, WhatsApp, Signal or email. It remembers your projects, runs scheduled tasks and can browse the web.",
+    "watch_out": "The free Nous Portal plan is pay-as-you-go and includes free AI models only, with no hosted tools. Access to 200+ models and hosted tools starts with the Plus plan at $20/month.",
+    "watch_out_source": "https://hermesagent.com/",
+    "link": "https://hermesagent.com/",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "rork",
+    "name": "Rork",
+    "company": "Rork, Inc.",
+    "categories": [
+      "code"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (paid plans from $20/month)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Describe the app you want and Rork designs it for you by chat. The free plan lets you explore app designs; turning a design into a working iPhone, Android or web app needs a paid plan.",
+    "watch_out": "The free plan is design-only, with 35 design credits a month and at most 5 a day. Build mode, which turns designs into working apps, needs a paid plan: $20/month gives 100 credits a month and 1 free hour of simulators and Xcode builds, and $200/month gives 1,000 credits and 10 free hours.",
+    "watch_out_source": "https://rork.com/pricing",
+    "link": "https://rork.com/pricing",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "openclaw",
+    "name": "OpenClaw",
+    "company": "OpenClaw Foundation",
+    "categories": [
+      "agents"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (no subscription and no paid hosted version)",
+    "skill_level": "medium",
+    "runs_on_your_computer": true,
+    "good_for": "An open-source AI assistant you run on your own Mac, Windows or Linux computer and message from WhatsApp, Telegram or other chat apps. It can organise your inbox, send emails and manage your calendar.",
+    "watch_out": "You bring the AI model it uses (hosted, subscription-backed or local), and any model charges are separate. It acts for you on your own computer, so connect only the accounts you are happy for it to use.",
+    "watch_out_source": "https://openclaw.ai/",
+    "link": "https://openclaw.ai/",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "qwant",
+    "name": "Qwant",
+    "company": "QWANT",
+    "categories": [
+      "search"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "A French search engine hosted in Europe that says it does not store your search history. For some factual questions its AI shows a short Flash Answer with source links above the results.",
+    "watch_out": "Qwant says it is free. The Flash Answer only appears for certain factual searches, not every search, and may not be switched on in every region or language yet. Qwant says the AI can be wrong, so check the sources it cites.",
+    "watch_out_source": "https://help.qwant.com/hc/en-us/articles/48074769704593-Why-isn-t-the-AI-answer-showing-up-in-my-search",
+    "link": "https://www.qwant.com/",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "reddit-ai-search",
+    "name": "Reddit AI search",
+    "company": "Reddit, Inc.",
+    "categories": [
+      "search"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (Reddit Premium $5.99/month raises the daily limit)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Ask a question in plain words and get an AI summary of what people on Reddit say, with in-line links to the original posts and comments.",
+    "watch_out": "Logged-out users can ask 10 questions a week and logged-in users 50 a day; Reddit Premium at $5.99/month allows 100 a day. It only draws on Reddit posts and comments, which Reddit says are not checked, so double-check anything important. It works in English anywhere, and in Spanish, Portuguese, Italian, French and German.",
+    "watch_out_source": "https://support.reddithelp.com/hc/en-us/articles/32026729424916-Reddit-s-AI-search",
+    "link": "https://www.reddit.com/answers/",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "categories": [
+      "music"
+    ],
+    "company": "Udio",
+    "free_tier": true,
+    "good_for": "It turns a short description into a full song with music, singing, and lyrics that you can tweak and extend.",
+    "id": "udio",
+    "last_checked": "2026-12-10",
+    "link": "https://www.udio.com",
+    "name": "Udio",
+    "open_weights": false,
+    "price_from": "$10/month ($8/month billed annually)",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "The free plan gives you 100 credits a month, no more than 10 a day, and only 3 full-length songs a day; the cheapest paid plan (Standard) costs $10 a month, or $8 if you pay for a year.",
+    "watch_out_source": "https://www.udio.com/pricing"
+  },
+  {
+    "categories": [
+      "agents"
+    ],
+    "company": "Manus",
+    "free_tier": true,
+    "good_for": "An AI helper that does multi-step jobs for you on its own, like researching a topic and building a report or a website.",
+    "id": "manus",
+    "last_checked": "2026-12-10",
+    "link": "https://manus.im",
+    "name": "Manus",
+    "open_weights": false,
+    "price_from": "$20/month ($17/month billed annually)",
+    "runs_on_your_computer": false,
+    "skill_level": "medium",
+    "watch_out": "It spends credits on every task, so long jobs can burn through your plan quickly; always double-check its work."
+  },
+  {
+    "categories": [
+      "code",
+      "agents"
+    ],
+    "company": "Replit",
+    "free_tier": false,
+    "good_for": "You describe an app in plain words and its AI agent builds it and puts it on the web, all in your browser.",
+    "id": "replit",
+    "last_checked": "2026-12-10",
+    "link": "https://replit.com",
+    "name": "Replit",
+    "open_weights": false,
+    "price_from": "$20/month ($18/month billed annually)",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "As of November 2026 Replit no longer offers a free plan to new users; you get a 3-day free trial of the paid Core plan instead, and the full builder needs Core or Pro.",
+    "watch_out_source": "https://docs.replit.com/billing/plans/starter-plan"
+  },
+  {
+    "categories": [
+      "chat"
+    ],
+    "company": "Ollama",
+    "free_tier": true,
+    "good_for": "A free app that downloads AI models like Llama and DeepSeek and runs them on your own computer, with no internet needed after setup.",
+    "id": "ollama",
+    "last_checked": "2026-12-10",
+    "link": "https://ollama.com",
+    "name": "Ollama",
+    "open_weights": true,
+    "price_from": "$20/month ($16.67/month billed annually; Ollama Pro, local use free)",
+    "runs_on_your_computer": true,
+    "skill_level": "medium",
+    "watch_out": "You type commands to use it, the bigger models need lots of computer memory, and the new paid Ollama Pro plan costs $20 a month.",
+    "watch_out_source": "https://ollama.com/pricing"
+  },
+  {
+    "categories": [
+      "image"
+    ],
+    "company": "Leonardo.ai",
+    "free_tier": true,
+    "good_for": "Great for game art, character designs, and keeping the same art style across many pictures.",
+    "id": "leonardo",
+    "last_checked": "2026-12-10",
+    "link": "https://leonardo.ai/pricing/",
+    "name": "Leonardo AI",
+    "open_weights": false,
+    "price_from": "$12/month ($10/month billed annually)",
+    "runs_on_your_computer": false,
+    "skill_level": "medium",
+    "watch_out": "It uses tokens instead of a simple price, so free users only get 150 tokens a day, and keeping pictures private needs a paid plan.",
+    "watch_out_source": "https://leonardo.ai/pricing/"
+  },
+  {
+    "categories": [
+      "image"
+    ],
+    "company": "Canva",
+    "free_tier": true,
+    "good_for": "Great for making social media posts, flyers, and presentations with AI help, right inside an easy drag-and-drop design tool.",
+    "id": "canva-ai",
+    "last_checked": "2026-12-10",
+    "link": "https://www.canva.com/pricing/",
+    "name": "Canva AI (Magic Studio)",
+    "open_weights": false,
+    "price_from": "$18/month ($12/month billed annually)",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "The free plan only gives limited access to the AI tools; the paid Pro plan costs $18 a month, or $144 if you pay for a year.",
+    "watch_out_source": "https://www.canva.com/pricing/"
+  },
+  {
+    "categories": [
+      "video"
+    ],
+    "company": "HeyGen",
+    "free_tier": true,
+    "good_for": "Turns your written text into a video with a realistic AI talking person, so you can make studio-quality videos without a camera, actors, or editing skills.",
+    "id": "heygen",
+    "last_checked": "2026-12-10",
+    "link": "https://www.heygen.com/pricing",
+    "name": "HeyGen",
+    "open_weights": false,
+    "price_from": "$29/month ($24/month billed annually)",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "You pay with credits and each video costs credits, so making lots of videos can get expensive; the free plan also only gives 3 videos a month and adds a watermark.",
+    "watch_out_source": "https://www.heygen.com/pricing"
+  },
+  {
+    "categories": [
+      "video"
+    ],
+    "company": "Luma AI",
+    "free_tier": false,
+    "good_for": "It turns a written description or a photo into a realistic short video clip, like making a still photo move or describing a scene and watching it come to life.",
+    "id": "luma",
+    "last_checked": "2026-12-10",
+    "link": "https://lumalabs.ai/pricing",
+    "name": "Luma Dream Machine",
+    "open_weights": false,
+    "price_from": "$30/month ($25/month billed annually)",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "Clips are short (about 5 to 10 seconds each), and the paid Plus plan costs $30 a month, so you likely need to pay before you can create anything.",
+    "watch_out_source": "https://lumalabs.ai/pricing"
+  },
+  {
+    "categories": [
+      "video"
+    ],
+    "company": "MiniMax",
+    "free_tier": true,
+    "good_for": "It turns your words or photos into short AI videos in just a few clicks.",
+    "id": "hailuo",
+    "last_checked": "2026-12-10",
+    "link": "https://hailuoai.video",
+    "name": "Hailuo AI",
+    "open_weights": false,
+    "price_from": "$14.99/month ($8.40/month billed annually)",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "The free plan only gives you one-time trial credits, so you need a paid plan to keep making videos; the cheapest paid plan (Standard) costs $14.99 a month.",
+    "watch_out_source": "https://hailuoai.video/subscribe"
+  },
+  {
+    "categories": [
+      "voice"
+    ],
+    "company": "Murf AI",
+    "free_tier": true,
+    "good_for": "Murf is best at turning typed scripts into natural-sounding voiceovers for videos, podcasts, and presentations.",
+    "id": "murf",
+    "last_checked": "2026-12-10",
+    "link": "https://murf.ai/pricing",
+    "name": "Murf AI",
+    "open_weights": false,
+    "price_from": "$29/month ($19/month billed annually)",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "On the free plan you cannot download your audio or use it in anything commercial — downloads and commercial rights need a paid plan.",
+    "watch_out_source": "https://murf.ai/pricing"
+  },
+  {
+    "categories": [
+      "chat"
+    ],
+    "company": "Microsoft",
+    "free_tier": true,
+    "good_for": "You can ask it questions, write emails, and make pictures using plain words — no training needed, and the basic chat is free.",
+    "id": "microsoft-copilot",
+    "last_checked": "2026-12-10",
+    "link": "https://www.microsoft.com/en-us/copilot/solutions/individuals",
+    "name": "Microsoft Copilot",
+    "open_weights": false,
+    "price_from": "$9.99/month ($8.33/month billed annually)",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "The free version has usage limits; paid Microsoft 365 plans give you more Copilot use, starting at $9.99 a month (Personal), with Microsoft 365 Premium at $19.99 a month for the most.",
+    "watch_out_source": "https://www.microsoft.com/en-us/copilot/solutions/individuals"
+  }
+]

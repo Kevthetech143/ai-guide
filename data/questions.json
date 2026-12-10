@@ -97,7 +97,7 @@
       "free_tier": true
     },
     "how_picked": "we listed AIs that make pictures from words and cost nothing to try.",
-    "intro": "Adobe Firefly, Canva AI, Stable Diffusion, Flux, and Ideogram all make pictures from words for free. For the easiest start, try Canva AI or Adobe Firefly — no setup needed.",
+    "intro": "Adobe Firefly, Canva AI, Stable Diffusion, and Flux all make pictures from words for free. For the easiest start, try Canva AI or Adobe Firefly — no setup needed.",
     "meta_description": "Which free AI image generator is best? Plain-English picks from Adobe Firefly to Stable Diffusion, with links.",
     "seo_title": "Free AI image generator - AI Guide",
     "slug": "free-ai-image-generator",
@@ -212,7 +212,7 @@
   {
     "slug": "ai-for-making-logos",
     "title": "Which AI makes the best logos?",
-    "intro": "Ideogram is unusually good at putting readable words inside a design, which is exactly what a logo needs. Adobe Firefly and Canva AI also have free plans that work well for quick logo ideas and mockups.",
+    "intro": "Adobe Firefly and Canva AI have free plans that work well for quick logo ideas and mockups.",
     "filter": {
       "categories": [
         "image"
@@ -222,7 +222,7 @@
     },
     "how_picked": "We listed easy image AIs with a free tier that handle text and simple graphics well.",
     "seo_title": "AI logo maker: best picks - AI Guide",
-    "meta_description": "The best AI logo makers in plain language: Ideogram, Adobe Firefly and Canva AI, with free plans and official links."
+    "meta_description": "The best AI logo makers in plain language: Adobe Firefly and Canva AI, with free plans and official links."
   },
   {
     "slug": "ai-for-editing-photos",
