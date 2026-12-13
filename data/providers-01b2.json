@@ -1,0 +1,363 @@
+[
+  {
+    "categories": [
+      "music"
+    ],
+    "company": "AIVA Technologies",
+    "free_tier": true,
+    "good_for": "Create original songs in over 250 styles in seconds, even with no music training.",
+    "id": "aiva",
+    "last_checked": "2026-12-13",
+    "link": "https://www.aiva.ai/pricing",
+    "name": "AIVA",
+    "open_weights": false,
+    "price_from": "€15/month (€11/month billed annually)",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "The free and Standard plans keep copyright with AIVA and limit commercial use; only the Pro plan transfers full ownership to you.",
+    "watch_out_source": "https://www.aiva.ai/pricing"
+  },
+  {
+    "categories": [
+      "agents"
+    ],
+    "company": "Botpress",
+    "free_tier": true,
+    "good_for": "Build an AI chatbot or support agent for your website, WhatsApp, or Slack that answers questions and can do real tasks.",
+    "id": "botpress",
+    "last_checked": "2026-12-13",
+    "link": "https://botpress.com/pricing",
+    "name": "Botpress",
+    "open_weights": false,
+    "price_from": "$189/month ($150/month billed annually)",
+    "runs_on_your_computer": false,
+    "skill_level": "medium",
+    "watch_out": "The Plus plan costs $189 a month, or $150 a month if you pay for a year. It includes 250 conversations a month, and extra packs cost $65 per 100.",
+    "watch_out_source": "https://botpress.com/pricing"
+  },
+  {
+    "categories": [
+      "chat"
+    ],
+    "company": "Writesonic",
+    "free_tier": false,
+    "good_for": "Tracking how ChatGPT, Gemini, and Google AI Overviews talk about your brand, and drafting marketing articles.",
+    "id": "chatsonic",
+    "last_checked": "2026-12-13",
+    "link": "https://writesonic.com/chat",
+    "name": "ChatSonic",
+    "open_weights": false,
+    "price_from": "$99/month ($79/month billed annually)",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "It is now built for marketing teams that track how AI answers mention their brand, not for everyday chatting, and it costs $99 a month, or $79 a month if you pay for a year, after a free trial.",
+    "watch_out_source": "https://writesonic.com/pricing"
+  },
+  {
+    "categories": [
+      "video"
+    ],
+    "company": "Colossyan",
+    "free_tier": true,
+    "good_for": "Type a script and get a training-style video narrated by an AI avatar, with quizzes and course exports.",
+    "id": "colossyan",
+    "last_checked": "2026-12-13",
+    "link": "https://www.colossyan.com/pricing",
+    "name": "Colossyan",
+    "open_weights": false,
+    "price_from": "$89/month ($59/month billed annually)",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "The Professional plan costs $89 a month, or $59 a month if you pay for a year. The free plan keeps a Colossyan watermark, and unused minutes do not roll over.",
+    "watch_out_source": "https://www.colossyan.com/pricing"
+  },
+  {
+    "categories": [
+      "search"
+    ],
+    "company": "Elicit",
+    "free_tier": true,
+    "good_for": "Ask a research question and get structured evidence tables pulled from over 138 million academic papers.",
+    "id": "elicit",
+    "last_checked": "2026-12-13",
+    "link": "https://elicit.com/pricing",
+    "name": "Elicit",
+    "open_weights": false,
+    "price_from": "$75/month ($49/month billed annually)",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "The free plan has limited usage for the Research Agent and Research Reports. The Pro plan is $75 a month, or $49 a month billed as $588 a year. The pricing page also has an Academic view with cheaper plans, such as Plus at $19 a month.",
+    "watch_out_source": "https://elicit.com/pricing"
+  },
+  {
+    "categories": [
+      "chat"
+    ],
+    "company": "Hugging Face",
+    "free_tier": false,
+    "good_for": "Chatting with many open-source AI models in one app, using a Hugging Face account.",
+    "id": "huggingchat",
+    "last_checked": "2026-12-13",
+    "link": "https://huggingface.co/chat",
+    "name": "HuggingChat",
+    "open_weights": true,
+    "price_from": "$9/month (Hugging Face PRO)",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "You need a Hugging Face account, and Hugging Face says free accounts get no monthly credits for the models behind it, so count on the $9-a-month PRO plan or buying credits.",
+    "watch_out_source": "https://huggingface.co/docs/inference-providers/en/pricing"
+  },
+  {
+    "categories": [
+      "video"
+    ],
+    "company": "InVideo",
+    "free_tier": false,
+    "good_for": "Turn a text prompt into a finished video with stock footage and AI voiceover without editing anything yourself.",
+    "id": "invideo",
+    "last_checked": "2026-12-13",
+    "link": "https://invideo.io/pricing/",
+    "name": "InVideo",
+    "open_weights": false,
+    "price_from": "$20/month",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "Paid plans run on credits that do not roll over, and costs are hard to predict because every AI model burns credits at a different rate.",
+    "watch_out_source": "https://invideo.io/pricing/"
+  },
+  {
+    "categories": [
+      "video"
+    ],
+    "company": "Kapwing",
+    "free_tier": true,
+    "good_for": "Edits videos in a web browser with AI tools for subtitles, voiceovers, resizing, and background removal.",
+    "id": "kapwing",
+    "last_checked": "2026-12-13",
+    "link": "https://www.kapwing.com/pricing",
+    "name": "Kapwing",
+    "open_weights": false,
+    "price_from": "$24/month ($16/month billed annually)",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "Free exports carry a Kapwing watermark and are limited to 4-minute 720p clips, and the free plan includes only 10 credits for the AI tools.",
+    "watch_out_source": "https://www.kapwing.com/pricing"
+  },
+  {
+    "categories": [
+      "chat"
+    ],
+    "company": "Inflection AI",
+    "free_tier": true,
+    "good_for": "Talking through ideas or worries with a friendly, conversational AI.",
+    "id": "pi-ai",
+    "last_checked": "2026-12-13",
+    "link": "https://pi.ai/",
+    "name": "Pi by Inflection",
+    "open_weights": false,
+    "price_from": "Free",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "Pi can make mistakes, so double-check important facts, and your chats are only saved past 60 days if you log in.",
+    "watch_out_source": "https://pi.ai/"
+  },
+  {
+    "id": "augment-code",
+    "name": "Augment Code",
+    "company": "Augment Code",
+    "categories": [
+      "code"
+    ],
+    "open_weights": false,
+    "free_tier": false,
+    "price_from": "$20/month",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Getting AI help writing and understanding code right inside your code editor.",
+    "watch_out": "The $20 a month is a balance of usage, not unlimited use. AI model use is billed at list price plus a 40% fee, and once the $20 is gone you top up and pay as you go.",
+    "link": "https://www.augmentcode.com/pricing",
+    "last_checked": "2026-12-13",
+    "watch_out_source": "https://www.augmentcode.com/pricing"
+  },
+  {
+    "id": "copy-ai",
+    "name": "Copy.ai",
+    "company": "Copy.ai",
+    "categories": [
+      "chat"
+    ],
+    "open_weights": false,
+    "free_tier": false,
+    "price_from": "$29/month ($24/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Writing marketing copy, emails, and social posts fast with AI that follows your brand voice.",
+    "watch_out": "The $24/month Chat plan is billed once a year ($288 up front); month to month costs $29.",
+    "link": "https://www.copy.ai/prices",
+    "last_checked": "2026-12-13",
+    "watch_out_source": "https://www.copy.ai/prices"
+  },
+  {
+    "id": "getimg-ai",
+    "name": "Getimg.ai",
+    "company": "Getimg.ai",
+    "categories": [
+      "image"
+    ],
+    "open_weights": false,
+    "free_tier": false,
+    "price_from": "$15/month",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Generating and editing AI images for art, thumbnails, and design mockups.",
+    "watch_out": "The cheapest plan, Entry, is $15/month for 8,000 credits that do not roll over, and it only covers selected models. API use is not included in any plan.",
+    "link": "https://getimg.ai/pricing",
+    "last_checked": "2026-12-13",
+    "watch_out_source": "https://getimg.ai/pricing"
+  },
+  {
+    "id": "gumloop",
+    "name": "Gumloop",
+    "company": "Gumloop",
+    "categories": [
+      "agents"
+    ],
+    "open_weights": false,
+    "free_tier": false,
+    "price_from": "$37/month",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Building no-code AI automations that scrape sites, process data, and run on a schedule.",
+    "watch_out": "Pro is $37/month for 20,000 credits that do not carry over, and Gumloop adds an 8% fee on top of usage. If you run out, your agents stop until you turn on pay as you go at $0.005 a credit.",
+    "link": "https://www.gumloop.com/pricing",
+    "last_checked": "2026-12-13",
+    "watch_out_source": "https://www.gumloop.com/pricing"
+  },
+  {
+    "id": "kagi",
+    "name": "Kagi",
+    "company": "Kagi",
+    "categories": [
+      "search"
+    ],
+    "open_weights": false,
+    "free_tier": false,
+    "price_from": "$5/month",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Ad-free web search with better results and no tracking.",
+    "watch_out": "The $5/month Starter plan limits how many searches you get; heavy searching needs a pricier plan.",
+    "link": "https://kagi.com/pricing",
+    "last_checked": "2026-12-13",
+    "watch_out_source": "https://kagi.com/pricing"
+  },
+  {
+    "id": "kits-ai",
+    "name": "Kits AI",
+    "company": "Kits AI",
+    "categories": [
+      "music",
+      "voice"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "$10/month",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Training AI voices to sing or speak for your music tracks.",
+    "watch_out": "The cheapest paid plan is Starter at $10 a month, and it limits how many custom voices you can train.",
+    "link": "https://www.kits.ai/pricing",
+    "last_checked": "2026-12-13",
+    "watch_out_source": "https://www.kits.ai/pricing"
+  },
+  {
+    "categories": [
+      "agents"
+    ],
+    "company": "Lindy",
+    "free_tier": false,
+    "good_for": "An AI teammate that handles your email, calendar, meetings, and routine office work when you tell it what to do.",
+    "id": "lindy",
+    "last_checked": "2026-12-13",
+    "link": "https://www.lindy.ai/pricing",
+    "name": "Lindy",
+    "open_weights": false,
+    "price_from": "$29.99/user/month",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "The $50 of free credits lasts only 7 days, then paid use starts at $29.99 per user per month. Credits do not roll over, and bigger jobs use more of them.",
+    "watch_out_source": "https://www.lindy.ai/pricing"
+  },
+  {
+    "id": "listnr",
+    "name": "Listnr",
+    "company": "Listnr",
+    "categories": [
+      "voice"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "$19/month",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Turning text into natural voiceovers for videos and podcasts.",
+    "watch_out": "The $19/month plan caps you at 20,000 credits, which is roughly 2 hours of audio a month.",
+    "link": "https://listnr.ai/pricing",
+    "last_checked": "2026-12-13",
+    "watch_out_source": "https://listnr.ai/pricing"
+  },
+  {
+    "categories": [
+      "music"
+    ],
+    "company": "Mubert",
+    "free_tier": true,
+    "good_for": "Generate royalty-free background music from a text prompt for videos, podcasts, and apps.",
+    "id": "mubert",
+    "last_checked": "2026-12-13",
+    "link": "https://mubert.com/render/pricing",
+    "name": "Mubert",
+    "open_weights": false,
+    "price_from": "$14/month ($11.67/month billed annually)",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "The free plan adds an audible watermark and requires attribution, and tracks can't be released on Spotify or registered with Content ID.",
+    "watch_out_source": "https://mubert.com/render/pricing"
+  },
+  {
+    "categories": [
+      "voice"
+    ],
+    "company": "Narakeet",
+    "free_tier": true,
+    "good_for": "Turns a written script into a spoken voiceover or narrated video in hundreds of voices and languages.",
+    "id": "narakeet",
+    "last_checked": "2026-12-13",
+    "link": "https://www.narakeet.com/docs/pricing/",
+    "name": "Narakeet",
+    "open_weights": false,
+    "price_from": "$6 (one-time, 30 minutes)",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "Free accounts cannot be used for commercial projects, and every full build (including re-doing one) eats your paid minutes.",
+    "watch_out_source": "https://www.narakeet.com/docs/pricing/"
+  },
+  {
+    "categories": [
+      "video"
+    ],
+    "company": "OpusClip",
+    "free_tier": true,
+    "good_for": "Turn a long video or podcast into short vertical clips with captions for TikTok, Reels, and Shorts.",
+    "id": "opus-clip",
+    "last_checked": "2026-12-13",
+    "link": "https://www.opus.pro/pricing",
+    "name": "Opus Clip",
+    "open_weights": false,
+    "price_from": "$15/month",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "Plans run on credits: the free plan gives 60 a month, adds a watermark, and its clips can only be exported for 3 days. The $15 Starter plan gives 150 credits a month and is monthly only.",
+    "watch_out_source": "https://www.opus.pro/pricing"
+  }
+]
