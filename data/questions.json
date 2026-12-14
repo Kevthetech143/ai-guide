@@ -969,13 +969,12 @@
       "ids": [
         "copy-ai",
         "jasper-ai",
-        "rytr",
         "chatsonic"
       ]
     },
     "how_picked": "We hand-picked tools whose own descriptions say they write marketing copy.",
-    "intro": "Copy.ai writes marketing copy, emails, and social posts in your brand voice. Jasper writes on-brand marketing content and is priced per seat, with a 7-day free trial. Rytr is a budget pick for writing emails and short posts in your own voice, and ChatSonic is Writesonic's marketing chat assistant.",
-    "meta_description": "AI that writes marketing copy and emails: Copy.ai, Jasper, Rytr and ChatSonic, with plain-English notes and links.",
+    "intro": "Copy.ai writes marketing copy, emails, and social posts in your brand voice. Jasper writes on-brand marketing content and is priced per seat, with a 7-day free trial. ChatSonic is Writesonic's marketing chat assistant.",
+    "meta_description": "AI that writes marketing copy and emails: Copy.ai, Jasper and ChatSonic, with plain-English notes and links.",
     "seo_title": "AI that writes marketing copy - AI Guide",
     "slug": "ai-for-writing-marketing-copy",
     "title": "Is there an AI that writes marketing copy?"
@@ -991,7 +990,7 @@
       ]
     },
     "how_picked": "We hand-picked voice tools whose own descriptions say they read text, articles, or books aloud.",
-    "intro": "Speechify reads articles, documents, and books aloud, but its free voices sound robotic and the natural-voice plan costs $29 a month. Typecast lets you paste text and pick a voice to read it, and ElevenLabs turns written words into natural spoken audio. Kokoro and Piper run on your own computer but need technical setup, so they suit tinkerers.",
+    "intro": "Speechify reads articles, documents, and books aloud, but its free plan has only 10 standard voices and the natural-voice plan costs $29 a month. Typecast lets you paste text and pick a voice to read it, and ElevenLabs turns written words into natural spoken audio. Kokoro and Piper run on your own computer but need technical setup, so they suit tinkerers.",
     "meta_description": "AI that reads articles, documents, and books out loud: Speechify, Typecast, ElevenLabs and more, with plain-English notes and links.",
     "seo_title": "AI that reads text out loud - AI Guide",
     "slug": "ai-that-reads-text-out-loud",
