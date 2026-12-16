@@ -1,0 +1,330 @@
+[
+  {
+    "categories": [
+      "search"
+    ],
+    "company": "LazyWeb Inc.",
+    "free_tier": true,
+    "good_for": "Ad-free conversational answers and visual search results with a privacy-first, no-tracking positioning.",
+    "id": "andi",
+    "last_checked": "2026-12-16",
+    "link": "https://andisearch.com",
+    "name": "Andi",
+    "open_weights": false,
+    "price_from": "Free (a separate Search API for developers is paid per query)",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "AI answers can contain mistakes (its terms say so), so check the sources it shows.",
+    "watch_out_source": "https://andiai.com/legal/terms-of-service"
+  },
+  {
+    "categories": [
+      "search"
+    ],
+    "company": "Consensus NLP, Inc.",
+    "free_tier": true,
+    "good_for": "Evidence-backed answers and AI summaries drawn directly from peer-reviewed papers, with more usage on the paid plans.",
+    "id": "consensus",
+    "last_checked": "2026-12-16",
+    "link": "https://consensus.app",
+    "name": "Consensus",
+    "open_weights": false,
+    "price_from": "$20/month (Pro; $12/month billed annually)",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "$20/month is the monthly price ($12/month if you pay for a year). The Free plan has limited use; Pro gives you more use and more of the higher-effort analysis.",
+    "watch_out_source": "https://consensus.app/pricing/"
+  },
+  {
+    "categories": [
+      "search"
+    ],
+    "company": "GPT Researcher",
+    "free_tier": true,
+    "good_for": "Self-hosted autonomous deep-research agents that aggregate 20+ web sources into cited reports on your own machine.",
+    "id": "gpt-researcher",
+    "last_checked": "2026-12-16",
+    "link": "https://github.com/assafelovic/gpt-researcher",
+    "name": "GPT Researcher",
+    "open_weights": false,
+    "price_from": "Free",
+    "runs_on_your_computer": true,
+    "skill_level": "hard",
+    "watch_out": "You must bring your own AI and search accounts (for example OpenAI and Tavily keys), and each deep research run takes about 7 to 12 minutes and costs about $1.30 in AI fees.",
+    "watch_out_source": "https://github.com/assafelovic/gpt-researcher"
+  },
+  {
+    "categories": [
+      "music",
+      "voice"
+    ],
+    "company": "Timedomain Inc.",
+    "free_tier": false,
+    "good_for": "AI singing voices from your melody and lyrics, voice cloning, and AI instruments that work alongside music-making software.",
+    "id": "ace-studio",
+    "last_checked": "2026-12-16",
+    "link": "https://acestudio.ai/",
+    "name": "ACE Studio",
+    "open_weights": false,
+    "price_from": "$20.73/month (Artist; only sold as a yearly plan, billed once a year)",
+    "runs_on_your_computer": false,
+    "skill_level": "medium",
+    "watch_out": "Generative kits, stem splitter, and video tools are metered from a 2,500 credits/month pool on the Artist plan.",
+    "watch_out_source": "https://acestudio.ai/pricing/"
+  },
+  {
+    "categories": [
+      "voice"
+    ],
+    "company": "Hanabi AI Inc.",
+    "free_tier": true,
+    "good_for": "Natural-sounding text-to-speech and voice cloning from as little as 10 seconds of audio, in 30+ languages; the company also shares downloadable models you can run yourself.",
+    "id": "fish-audio",
+    "last_checked": "2026-12-16",
+    "link": "https://fish.audio/plan/",
+    "name": "Fish Audio",
+    "open_weights": true,
+    "price_from": "$15/month (Plus)",
+    "runs_on_your_computer": true,
+    "skill_level": "easy",
+    "watch_out": "Free Tier is for personal use only; monetizing content requires a paid plan, and unused credits do not roll over.",
+    "watch_out_source": "https://fish.audio/plan/"
+  },
+  {
+    "categories": [
+      "voice"
+    ],
+    "company": "Canopy Labs",
+    "free_tier": true,
+    "good_for": "Free, expressive text-to-speech you can run yourself, with emotion tags (like laughing or sighing) and voice cloning from a short sample.",
+    "id": "orpheus-tts",
+    "last_checked": "2026-12-16",
+    "link": "https://github.com/canopyai/Orpheus-TTS",
+    "name": "Orpheus TTS",
+    "open_weights": true,
+    "price_from": "Free",
+    "runs_on_your_computer": true,
+    "skill_level": "hard",
+    "watch_out": "There is no app to click: you install it with Python commands and run it as code. The main models are English; other languages are only a research preview.",
+    "watch_out_source": "https://github.com/canopyai/Orpheus-TTS"
+  },
+  {
+    "categories": [
+      "image"
+    ],
+    "company": "AUTOMATIC1111",
+    "free_tier": true,
+    "good_for": "Running open Stable Diffusion checkpoints locally: txt2img, img2img, inpainting, LoRAs, extensions.",
+    "id": "automatic1111",
+    "last_checked": "2026-12-16",
+    "link": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "name": "AUTOMATIC1111 Stable Diffusion WebUI",
+    "open_weights": true,
+    "price_from": "Free",
+    "runs_on_your_computer": true,
+    "skill_level": "hard",
+    "watch_out": "You must install Python and git first; the guide lists support for 4GB video cards (some reports of 2GB working).",
+    "watch_out_source": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
+  },
+  {
+    "categories": [
+      "image"
+    ],
+    "company": "lllyasviel",
+    "free_tier": true,
+    "good_for": "Simple, offline text-to-image on your own computer: type a description, fix parts of a picture, or add a style.",
+    "id": "fooocus",
+    "last_checked": "2026-12-16",
+    "link": "https://github.com/lllyasviel/Fooocus",
+    "name": "Fooocus",
+    "open_weights": true,
+    "price_from": "Free",
+    "runs_on_your_computer": true,
+    "skill_level": "easy",
+    "watch_out": "Needs an Nvidia graphics card with 4GB+ of memory and 8GB of RAM (the guide says to keep 40GB of disk space free if you hit memory errors); project is in limited long-term support (bug fixes only).",
+    "watch_out_source": "https://github.com/lllyasviel/Fooocus"
+  },
+  {
+    "categories": [
+      "image"
+    ],
+    "company": "Morphogen, Inc.",
+    "free_tier": true,
+    "good_for": "Breeding and remixing character portraits/art with gene sliders (Splicer, Collage, Composer).",
+    "id": "artbreeder",
+    "last_checked": "2026-12-16",
+    "link": "https://www.artbreeder.com/pricing",
+    "name": "Artbreeder",
+    "open_weights": false,
+    "price_from": "$8.99/month (Starter; $7.49/month billed annually)",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "Monthly Starter gives 100 credits a month (the page says about 1,000 images), and unused credits reset each billing period instead of rolling over.",
+    "watch_out_source": "https://www.artbreeder.com/pricing"
+  },
+  {
+    "id": "ecrett-music",
+    "name": "Ecrett Music",
+    "company": "SOUNDRAW Inc.",
+    "categories": [
+      "music"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "$7.99/month (Individual; $4.99/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Making simple background music for videos, games and podcasts: pick a scene, mood and style, and its AI makes a new tune you can use without paying extra each time",
+    "watch_out": "The free plan only downloads preview music, which you may not publish or use to make money. To use tracks in your videos you need Individual ($7.99/month). The music is meant to go inside videos, games or podcasts, not to be sold or shared as songs on their own",
+    "link": "https://ecrettmusic.com/",
+    "last_checked": "2026-12-16",
+    "watch_out_source": "https://ecrettmusic.com/terms"
+  },
+  {
+    "id": "fadr",
+    "name": "Fadr",
+    "company": "Pebble LLC",
+    "categories": [
+      "music"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "$10/month (Fadr Plus; $100/year billed yearly)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Using AI to pull a song apart into separate tracks (vocals, drums, bass, melody) and remix it, even with no music experience",
+    "watch_out": "The free plan splits songs into the main parts and gives MP3 downloads only. Finer splits (like single drums), higher-quality WAV files and the add-ons for music software need Fadr Plus",
+    "link": "https://fadr.com/",
+    "last_checked": "2026-12-16",
+    "watch_out_source": "https://fadr.com/"
+  },
+  {
+    "id": "cline",
+    "name": "Cline",
+    "company": "Cline Bot Inc.",
+    "categories": [
+      "code"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free app (you pay for the AI as you use it, or ClinePass $9.99/month)",
+    "skill_level": "medium",
+    "runs_on_your_computer": true,
+    "good_for": "An AI helper that plans, writes and changes code for you, inside the VS Code code editor, in a command window, or in a new desktop app (still in testing)",
+    "watch_out": "The app is free, but the AI it uses is not: you pay as you go for AI, connect your own paid account from an AI company, or subscribe to ClinePass ($9.99/month). Made for people who write code",
+    "link": "https://cline.bot/",
+    "last_checked": "2026-12-16",
+    "watch_out_source": "https://cline.bot/cline-pass"
+  },
+  {
+    "id": "kilo-code",
+    "name": "Kilo Code",
+    "company": "Anaconda, Inc.",
+    "categories": [
+      "code",
+      "agents"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (AI model usage is billed separately); Teams plan $15/user/month; Kilo Pass AI credits from $19/month",
+    "skill_level": "medium",
+    "runs_on_your_computer": true,
+    "good_for": "An AI coding helper you add to VS Code or JetBrains, or run in the terminal. It can use free models, models on your own computer, or your own keys from other AI companies.",
+    "watch_out": "The tool itself is free, but the AI models it talks to cost money unless you pick the free or local ones. Kilo Pass (from $19/month) is an optional monthly AI credit plan with bonus credits.",
+    "link": "https://kilo.ai/",
+    "last_checked": "2026-12-16",
+    "watch_out_source": "https://kilo.ai/pricing"
+  },
+  {
+    "id": "kiro",
+    "name": "Kiro",
+    "company": "Amazon Web Services, Inc.",
+    "categories": [
+      "code",
+      "agents"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (50 credits); Pro $20/month",
+    "skill_level": "medium",
+    "runs_on_your_computer": true,
+    "good_for": "A downloadable AI coding editor and command-line tool from Amazon that works as a coding agent on your projects.",
+    "watch_out": "The free plan gives 50 credits and only some AI models, with limits. On the paid plans, extra credits cost $0.04 each.",
+    "link": "https://kiro.dev/",
+    "last_checked": "2026-12-16",
+    "watch_out_source": "https://kiro.dev/pricing/"
+  },
+  {
+    "id": "jetbrains-ai",
+    "name": "JetBrains AI",
+    "company": "JetBrains s.r.o.",
+    "categories": [
+      "code"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (3 AI credits a month); AI Pro $10/month ($100/year billed yearly)",
+    "skill_level": "easy",
+    "runs_on_your_computer": true,
+    "good_for": "AI chat, code suggestions and a coding helper built into JetBrains code editors such as IntelliJ IDEA and PyCharm.",
+    "watch_out": "You need a JetBrains code editor installed, and the free plan is only available in the commercial (paid) versions of the editors. The free plan has only 3 AI credits a month, and AI Pro has 10.",
+    "link": "https://www.jetbrains.com/ai-ides/",
+    "last_checked": "2026-12-16",
+    "watch_out_source": "https://www.jetbrains.com/store/ai/"
+  },
+  {
+    "id": "hedra",
+    "name": "Hedra",
+    "company": "Hedra Inc.",
+    "categories": [
+      "video"
+    ],
+    "open_weights": false,
+    "free_tier": false,
+    "price_from": "Basic $20/month (billed monthly)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Makes AI video, images and talking avatars from a prompt, in a web studio with an AI assistant.",
+    "watch_out": "There is no free plan in the price table, and making videos uses paid credits. Basic gives 2,000 credits a month with slower generations; faster generation starts at $50/month on the Pro plan.",
+    "link": "https://www.hedra.com/play/pricing",
+    "last_checked": "2026-12-16",
+    "watch_out_source": "https://www.hedra.com/play/pricing"
+  },
+  {
+    "id": "fliki",
+    "name": "Fliki",
+    "company": "Nine Thirty Five LLC",
+    "categories": [
+      "video",
+      "voice"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "$28/month (Standard; $21/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Turns a script, blog post or slides into a video with a realistic AI voice, stock footage and music.",
+    "watch_out": "The free plan makes 720p videos with a Fliki watermark and gives only 3 credits a month. Standard gives 180 credits a month.",
+    "link": "https://fliki.ai/",
+    "last_checked": "2026-12-16",
+    "watch_out_source": "https://fliki.ai/pricing"
+  },
+  {
+    "id": "ace-step",
+    "name": "ACE-Step",
+    "company": "ACE Studio and StepFun",
+    "categories": [
+      "music"
+    ],
+    "open_weights": true,
+    "free_tier": true,
+    "price_from": "Free to download and run yourself",
+    "skill_level": "medium",
+    "runs_on_your_computer": true,
+    "good_for": "An open music model that makes full songs from a text description and lyrics on your own computer, with a simple web screen to use it.",
+    "watch_out": "Setup is technical: you install it with Python, or use the ready-made download for Windows or Mac. A graphics card is recommended, but it can also run on a Mac's own chip or on the main processor.",
+    "link": "https://github.com/ACE-Music/ACE-Step-1.5",
+    "last_checked": "2026-12-16",
+    "watch_out_source": "https://github.com/ACE-Music/ACE-Step-1.5"
+  }
+]
