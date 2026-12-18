@@ -1,0 +1,348 @@
+[
+  {
+    "id": "stable-audio",
+    "name": "Stable Audio",
+    "company": "Stability AI",
+    "categories": [
+      "music"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "$12/month (Solo)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Generating royalty-free tracks with the Stable Audio web app and DAW plugin",
+    "watch_out": "Free gives 50 credits a month (about 12 full-mix tracks). The cheapest paid plan, Solo, is $12/month for 660 credits, and unused credits do not roll over.",
+    "link": "https://stableaudio.com/pricing",
+    "last_checked": "2026-12-18",
+    "watch_out_source": "https://stableaudio.com/pricing"
+  },
+  {
+    "id": "v0",
+    "name": "v0",
+    "company": "Vercel",
+    "categories": [
+      "code"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "$30/user/month (Plus)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Generating complete web apps and UIs from text prompts, deployed to Vercel",
+    "watch_out": "Plus is priced per user; free plan limited to 7 messages per day",
+    "link": "https://v0.app/pricing",
+    "last_checked": "2026-12-18",
+    "watch_out_source": "https://v0.app/pricing"
+  },
+  {
+    "id": "warp-dev",
+    "name": "Warp",
+    "company": "Warp",
+    "categories": [
+      "code"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "$20/month (Build; $18/month billed annually)",
+    "skill_level": "medium",
+    "runs_on_your_computer": true,
+    "good_for": "AI-assisted coding in a modern terminal with Warp Agent",
+    "watch_out": "Build: $20 of agent usage included each month at API rates; you can add more usage as an add-on or with auto-reload",
+    "link": "https://www.warp.dev/pricing",
+    "last_checked": "2026-12-18",
+    "watch_out_source": "https://www.warp.dev/pricing"
+  },
+  {
+    "id": "zed-editor",
+    "name": "Zed",
+    "company": "Zed Industries",
+    "categories": [
+      "code"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "$10/month (Pro)",
+    "skill_level": "medium",
+    "runs_on_your_computer": true,
+    "good_for": "A fast code editor with AI edit predictions and token-based AI features",
+    "watch_out": "Pro includes $5 of tokens; usage beyond that bills at API list price +10%",
+    "link": "https://zed.dev/pricing",
+    "last_checked": "2026-12-18",
+    "watch_out_source": "https://zed.dev/pricing"
+  },
+  {
+    "categories": [
+      "search",
+      "chat"
+    ],
+    "company": "ItzCrazyKns",
+    "free_tier": true,
+    "good_for": "Running a private Perplexity-style AI answering engine entirely on your own hardware, with cited answers and local LLMs.",
+    "id": "vane",
+    "last_checked": "2026-12-18",
+    "link": "https://github.com/ItzCrazyKns/Vane",
+    "name": "Vane",
+    "open_weights": false,
+    "price_from": "Free",
+    "runs_on_your_computer": true,
+    "skill_level": "hard",
+    "watch_out": "You install and run it yourself (the guide recommends Docker), then connect an AI model: Ollama on your own computer, or a key from an online provider like OpenAI, Claude or Groq.",
+    "watch_out_source": "https://github.com/ItzCrazyKns/Vane"
+  },
+  {
+    "categories": [
+      "search"
+    ],
+    "company": "Allen Institute for AI",
+    "free_tier": true,
+    "good_for": "Free AI search across scientific papers, with short one-line summaries (TLDRs) on many papers and links to the papers they cite.",
+    "id": "semantic-scholar",
+    "last_checked": "2026-12-18",
+    "link": "https://www.semanticscholar.org/",
+    "name": "Semantic Scholar",
+    "open_weights": false,
+    "price_from": "Free",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "Academic literature only — it is not a general web search engine.",
+    "watch_out_source": "https://www.semanticscholar.org/"
+  },
+  {
+    "categories": [
+      "voice"
+    ],
+    "company": "Retell AI",
+    "free_tier": true,
+    "good_for": "Production phone and web voice agents with SIP telephony, no-code builder, and 20 free concurrent calls.",
+    "id": "retell-ai",
+    "last_checked": "2026-12-18",
+    "link": "https://www.retellai.com/pricing",
+    "name": "Retell AI",
+    "open_weights": false,
+    "price_from": "$0.07–$0.44/minute (Pay-as-you-go Voice AI)",
+    "runs_on_your_computer": false,
+    "skill_level": "medium",
+    "watch_out": "Made for businesses building phone-answering bots. The real cost per minute depends on the parts you pick: Retell's voice engine is $0.055/minute, plus the AI model and the voice (Retell's own voices add $0.015/minute).",
+    "watch_out_source": "https://www.retellai.com/pricing"
+  },
+  {
+    "categories": [
+      "voice"
+    ],
+    "company": "Sonix",
+    "free_tier": false,
+    "good_for": "Automated transcription in 54+ languages with in-browser editing, translation, and subtitle exports.",
+    "id": "sonix",
+    "last_checked": "2026-12-18",
+    "link": "https://sonix.ai/pricing",
+    "name": "Sonix",
+    "open_weights": false,
+    "price_from": "$10/hour of audio (Pay as you go, no monthly fee)",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "Pay as you go does not include the AI workspace tools. The Core plan is $25/month ($250/year) for 1 user and 5 hours a month; extra hours are $10/hour and extra seats are $25/month each.",
+    "watch_out_source": "https://sonix.ai/pricing"
+  },
+  {
+    "categories": [
+      "image"
+    ],
+    "company": "Upscayl",
+    "free_tier": true,
+    "good_for": "AI image upscaling on desktop (Linux, macOS, Windows); cloud plans add AI image generation.",
+    "id": "upscayl",
+    "last_checked": "2026-12-18",
+    "link": "https://upscayl.org/pricing",
+    "name": "Upscayl",
+    "open_weights": false,
+    "price_from": "Free to run yourself (Pro cloud from $9.99/month)",
+    "runs_on_your_computer": true,
+    "skill_level": "easy",
+    "watch_out": "The free desktop app needs a graphics card that supports Vulkan; many built-in (integrated) laptop graphics chips do not work.",
+    "watch_out_source": "https://github.com/upscayl/upscayl"
+  },
+  {
+    "id": "komo",
+    "name": "Komo",
+    "company": "Komo AI",
+    "categories": [
+      "search"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free; Komo Pro $20/month ($17/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Asking questions and getting AI answers with links to the sources; paid plans add deep research and top AI models",
+    "watch_out": "The free plan gives 25 credits a day and only Komo's fast and budget AI models. Deep research, people search and top models like GPT, Claude and Gemini need Komo Pro ($20/month for 2,000 credits)",
+    "link": "https://komo.ai/",
+    "last_checked": "2026-12-18",
+    "watch_out_source": "https://komo.ai/pricing"
+  },
+  {
+    "categories": [
+      "image"
+    ],
+    "company": "Topaz Labs",
+    "free_tier": false,
+    "good_for": "AI photo enhancement: denoise, sharpen, upscale, face recovery.",
+    "id": "topaz-photo",
+    "last_checked": "2026-12-18",
+    "link": "https://www.topazlabs.com/topaz-photo",
+    "name": "Topaz Photo",
+    "open_weights": false,
+    "price_from": "$39/month ($25/month with an annual commitment; $199/year if paid upfront)",
+    "runs_on_your_computer": true,
+    "skill_level": "easy",
+    "watch_out": "Commercial use limited to orgs under $1M USD annual revenue.",
+    "watch_out_source": "https://www.topazlabs.com/topaz-photo"
+  },
+  {
+    "id": "onyx",
+    "name": "Onyx",
+    "company": "DanswerAI, Inc.",
+    "categories": [
+      "search"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free to run yourself (Enterprise plans: custom pricing, no list price)",
+    "skill_level": "medium",
+    "runs_on_your_computer": true,
+    "good_for": "AI chat and search across a team's work files and apps (like Slack, Google Drive and Confluence), in Onyx's cloud or installed on your own server",
+    "watch_out": "Made for teams at work. The free version (Community Edition) means installing it yourself on a computer or server you manage, using typed commands.",
+    "link": "https://onyx.app/",
+    "last_checked": "2026-12-18",
+    "watch_out_source": "https://github.com/onyx-dot-app/onyx"
+  },
+  {
+    "id": "openhands",
+    "name": "OpenHands",
+    "company": "All Hands AI",
+    "categories": [
+      "code",
+      "agents"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (paid Teams plan from $500/month for 10 users)",
+    "skill_level": "hard",
+    "runs_on_your_computer": true,
+    "good_for": "Open-source AI helpers that write and fix software for you, either installed free on your own computer or used on the OpenHands website",
+    "watch_out": "Built for software developers. The free version is open source: you run it yourself on your own computer or a shared server, and you bring your own AI key, so you pay for the AI yourself. The paid Teams plan is $500 a month and includes 10 users.",
+    "link": "https://www.openhands.dev/",
+    "last_checked": "2026-12-18",
+    "watch_out_source": "https://www.openhands.dev/pricing"
+  },
+  {
+    "id": "opencode",
+    "name": "OpenCode",
+    "company": "Anomaly Innovations, Inc.",
+    "categories": [
+      "code",
+      "agents"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (free models included; OpenCode Go from $10/month)",
+    "skill_level": "medium",
+    "runs_on_your_computer": true,
+    "good_for": "An open source AI coding helper for the terminal, a desktop app or your code editor. Connect almost any AI model, including ones on your own computer.",
+    "watch_out": "Some of the free models are listed as available for a limited time. The $10/month Go plan has usage limits: a 5-hour limit, a weekly limit and a monthly allowance that all your paid models share.",
+    "link": "https://opencode.ai/",
+    "last_checked": "2026-12-18",
+    "watch_out_source": "https://opencode.ai/docs/console/go/"
+  },
+  {
+    "id": "zencoder",
+    "name": "Zencoder",
+    "company": "For Good AI Inc.",
+    "categories": [
+      "code",
+      "agents"
+    ],
+    "open_weights": false,
+    "free_tier": false,
+    "price_from": "$45/user/month ($40/user/month billed annually)",
+    "skill_level": "medium",
+    "runs_on_your_computer": true,
+    "good_for": "An AI coding helper that plugs into popular code editors and works with models from OpenAI, Anthropic and Google, or your own keys.",
+    "watch_out": "There is no free plan, only a 7-day trial that also ends after 5,000 credits, whichever comes first. Pro includes 30,000 credits a month, and extra credits are sold as top-ups.",
+    "link": "https://zencoder.ai/",
+    "last_checked": "2026-12-18",
+    "watch_out_source": "https://zencoder.ai/pricing"
+  },
+  {
+    "id": "veed",
+    "name": "VEED",
+    "company": "Veed Limited",
+    "categories": [
+      "video"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free; paid plans from $25/month ($13/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "A web video editor with AI subtitles, AI voices, avatars and video generation, so you can edit and polish clips in one place.",
+    "watch_out": "The Creator plan includes 500 credits a month for the AI tools. Pro costs $45/month for 2,500 credits. Paying yearly is cheaper.",
+    "link": "https://www.veed.io/",
+    "last_checked": "2026-12-18",
+    "watch_out_source": "https://www.veed.io/pricing"
+  },
+  {
+    "id": "lumen5",
+    "name": "Lumen5",
+    "company": "Lumen5 Technologies Ltd",
+    "categories": [
+      "video"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free; paid plans from $29/month ($19/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Turns a blog post, link or script into a short social video with AI help. Built mainly for business use.",
+    "watch_out": "The free plan allows 5 videos a month, up to 2 minutes each, with a Lumen5 branded outro. The Basic plan removes the branding.",
+    "link": "https://lumen5.com/",
+    "last_checked": "2026-12-18",
+    "watch_out_source": "https://lumen5.com/pricing/"
+  },
+  {
+    "id": "scira",
+    "name": "Scira",
+    "company": "Scira AI",
+    "categories": [
+      "search"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (paid plans from $15/month)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "An AI search engine that answers with sources from the web, Reddit, X, YouTube and academic papers. The code is open source.",
+    "watch_out": "The free plan gives 20 credits a month on basic AI models, and a search costs 1 credit. Pro gives 1,500 credits a month and unlimited use of 1-credit models; bigger models cost more, up to 14 credits a search.",
+    "link": "https://scira.ai/",
+    "last_checked": "2026-12-18",
+    "watch_out_source": "https://scira.ai/pricing"
+  },
+  {
+    "id": "paperguide",
+    "name": "Paperguide",
+    "company": "Keevs Health Inc",
+    "categories": [
+      "search"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (1,500 AI credits a month); Plus $16/month ($8/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "An AI research helper that finds papers, answers questions about them with citations and helps write literature reviews.",
+    "watch_out": "The free plan gives 1,500 AI credits a month, with limited AI searches and a limited reference manager. Plus gives 12,500 credits.",
+    "link": "https://paperguide.ai/",
+    "last_checked": "2026-12-18",
+    "watch_out_source": "https://paperguide.ai/pricing/"
+  }
+]
