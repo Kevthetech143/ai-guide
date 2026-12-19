@@ -2076,13 +2076,13 @@
     ],
     "open_weights": false,
     "free_tier": true,
-    "price_from": "$10/month (Pro; $8/month billed yearly at $96)",
+    "price_from": "Free (paid plans: sign in to see prices)",
     "skill_level": "easy",
     "runs_on_your_computer": false,
     "good_for": "Generating original songs, background music, soundscapes and AI music videos from text prompts",
-    "watch_out": "Free plan: 4 songs a day on the free model; Pro: up to 500 songs a month with MP3 downloads only (WAV and stems need Premier, $30/month)",
+    "watch_out": "You must sign in to see prices. Free accounts get free song creations every day. Premier is the plan with WAV and MIDI exports and 12-stem splitting.",
     "link": "https://www.mureka.ai/subscribe",
-    "last_checked": "2026-12-03",
+    "last_checked": "2026-12-19",
     "watch_out_source": "https://www.mureka.ai/subscribe"
   },
   {
@@ -2862,10 +2862,10 @@
     "price_from": "Free (donations welcome)",
     "skill_level": "easy",
     "runs_on_your_computer": true,
-    "good_for": "A free desktop app for Windows, Mac and Linux that splits a song into vocals and instruments using AI models, for karaoke tracks and remixing.",
-    "watch_out": "Splitting runs on your own computer, so how long it takes depends on your hardware. To use a graphics card it needs at least an NVIDIA GTX 1060 with 6 GB, and 8 GB of graphics memory is recommended.",
+    "good_for": "A free desktop app for Windows and Mac (Linux is coming next) that splits a song into vocals and instruments using AI models, for karaoke tracks and remixing.",
+    "watch_out": "It runs entirely on your own computer. Pick the installer that matches your graphics card; with no supported card it runs on the processor instead. On a Mac, macOS stops it the first time you open it because the app is not signed with Apple yet.",
     "link": "https://ultimatevocalremover.com/",
-    "last_checked": "2026-12-05",
+    "last_checked": "2026-12-19",
     "watch_out_source": "https://github.com/Anjok07/ultimatevocalremovergui"
   },
   {
@@ -2883,7 +2883,7 @@
     "good_for": "A free tool from Deezer that splits a song into 2, 4 or 5 parts such as vocals, drums and bass, using ready-trained AI models.",
     "watch_out": "It is a Python command-line tool with no app window, so it suits people comfortable installing software.",
     "link": "https://github.com/deezer/spleeter",
-    "last_checked": "2026-12-05",
+    "last_checked": "2026-12-19",
     "watch_out_source": "https://github.com/deezer/spleeter"
   },
   {
@@ -2901,7 +2901,7 @@
     "good_for": "An open music model that turns your lyrics and a style description into a full song with vocals and backing music. The model files are free to download and run on your own computer.",
     "watch_out": "Running it yourself needs a Linux computer with an NVIDIA graphics card with 24 GB of memory. Companies need a separate commercial license for the model files.",
     "link": "https://github.com/multimodal-art-projection/YuE",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-19",
     "watch_out_source": "https://github.com/multimodal-art-projection/YuE"
   },
   {
@@ -2919,7 +2919,7 @@
     "good_for": "An open model that writes full-length songs with vocals that follow your lyrics. The model files are free to download and run on your own computer.",
     "watch_out": "Running it yourself takes command-line steps and Python, so it suits technical users. You can try it free in your web browser on its Hugging Face demo page.",
     "link": "https://github.com/ASLP-lab/DiffRhythm2",
-    "last_checked": "2026-12-05",
+    "last_checked": "2026-12-19",
     "watch_out_source": "https://github.com/ASLP-lab/DiffRhythm2"
   },
   {
@@ -2937,7 +2937,7 @@
     "good_for": "Type a song name and it splits the song into vocals, drums, bass and everything else, plus an instrumental. Handy for making karaoke tracks.",
     "watch_out": "Splitting a song takes several minutes. You download the app and it runs on your own computer.",
     "link": "https://www.stemroller.com/",
-    "last_checked": "2026-12-05",
+    "last_checked": "2026-12-19",
     "watch_out_source": "https://github.com/stemrollerapp/stemroller"
   },
   {
@@ -2956,7 +2956,7 @@
     "good_for": "Make AI cover songs: pick a voice from a library of 60,000+ voices, add your track and it sings it in that voice. It also has a voice changer and text to speech.",
     "watch_out": "Many voices imitate real singers and characters, so check you are allowed to share what you make.",
     "link": "https://www.jammable.com/",
-    "last_checked": "2026-12-05",
+    "last_checked": "2026-12-19",
     "watch_out_source": "https://www.jammable.com/terms"
   },
   {
@@ -2968,14 +2968,14 @@
     ],
     "open_weights": false,
     "free_tier": true,
-    "price_from": "Free (Pro $15/month, or $12/month billed annually)",
+    "price_from": "Free (Pro $15/month; $12/month billed annually)",
     "skill_level": "easy",
     "runs_on_your_computer": false,
-    "good_for": "Speak instead of typing: press a key, talk, and your words are typed into any app. Works on Mac, Windows, iPhone and Android in 100+ languages.",
-    "watch_out": "The free plan is capped at 2,000 words a week. Pro removes the cap.",
+    "good_for": "Speak instead of typing: press a key, talk, and your words are typed into any app. Works on Mac, Windows, Linux, iPhone, iPad and Android in 100+ languages.",
+    "watch_out": "The free plan has a weekly limit on how much you can dictate. Pro removes the limit.",
     "link": "https://wisprflow.ai/",
-    "last_checked": "2026-12-05",
-    "watch_out_source": "https://wisprflow.ai/"
+    "last_checked": "2026-12-19",
+    "watch_out_source": "https://wisprflow.ai/pricing"
   },
   {
     "id": "kokoro-tts",
@@ -2992,7 +2992,7 @@
     "good_for": "A small, fast open text-to-speech model that reads text aloud in a natural voice. Light enough to run on an ordinary computer.",
     "watch_out": "It is a model, not an app, so you need some Python skills or a tool built on top of it. Check the model page for which languages and voices it covers.",
     "link": "https://huggingface.co/hexgrad/Kokoro-82M",
-    "last_checked": "2026-12-05",
+    "last_checked": "2026-12-19",
     "watch_out_source": "https://huggingface.co/hexgrad/Kokoro-82M"
   },
   {
@@ -3010,7 +3010,7 @@
     "good_for": "A fast text-to-speech engine that runs fully on your own computer, with many free downloadable voices. Good for reading text aloud without sending it to the cloud.",
     "watch_out": "You install it from the command line, so it suits technical users. The project says it is looking for new maintainers.",
     "link": "https://github.com/OHF-Voice/piper1-gpl",
-    "last_checked": "2026-12-05",
+    "last_checked": "2026-12-19",
     "watch_out_source": "https://github.com/OHF-Voice/piper1-gpl"
   },
   {
@@ -3028,7 +3028,7 @@
     "good_for": "An open text-to-speech model that can copy the sound of a voice from a short sample recording. Runs on your own computer.",
     "watch_out": "The code is MIT licensed but the voice model files are licensed for non-commercial use only. Only copy voices you have permission to use. Setup needs Python.",
     "link": "https://github.com/SWivid/F5-TTS",
-    "last_checked": "2026-12-05",
+    "last_checked": "2026-12-19",
     "watch_out_source": "https://github.com/SWivid/F5-TTS"
   },
   {
@@ -3046,7 +3046,7 @@
     "good_for": "An open model that turns a script with two speakers into natural-sounding spoken dialogue, and can start speaking before the whole text is in.",
     "watch_out": "It only supports English and up to 2 minutes of audio at a time. Voices change from one try to the next unless you give it a voice sample. Setup needs a command line, and the guide is written for computers with an NVIDIA graphics card.",
     "link": "https://github.com/nari-labs/dia2",
-    "last_checked": "2026-12-05",
+    "last_checked": "2026-12-19",
     "watch_out_source": "https://github.com/nari-labs/dia2"
   },
   {
@@ -3064,7 +3064,7 @@
     "good_for": "A free app that turns audio and video into text, and translates it, entirely on your own computer using OpenAI's Whisper. Nothing has to be uploaded.",
     "watch_out": "Buzz now needs an Apple silicon Mac; version 1.4.5 is the last one that runs on Intel Macs. The Windows installer is not signed, so you will see a warning when you install it.",
     "link": "https://github.com/chidiwilliams/buzz",
-    "last_checked": "2026-12-05",
+    "last_checked": "2026-12-19",
     "watch_out_source": "https://github.com/chidiwilliams/buzz"
   },
   {
@@ -3082,7 +3082,7 @@
     "good_for": "A free app that transcribes audio and video files into text on your own device, with subtitles export and speaker labels. Works on Mac, Windows and Linux.",
     "watch_out": "Transcription speed depends on your computer. Optional summaries use the Claude API or Ollama, which you set up separately.",
     "link": "https://github.com/thewh1teagle/vibe",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-19",
     "watch_out_source": "https://github.com/thewh1teagle/vibe"
   },
   {
@@ -3100,7 +3100,7 @@
     "good_for": "A free dictation app: hold a shortcut key, speak, and your words are typed into whatever text box you are using. It works on your own computer without sending audio to the cloud.",
     "watch_out": "It does one thing: turns your speech into text in the box you are typing in.",
     "link": "https://handy.computer/",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-19",
     "watch_out_source": "https://handy.computer/"
   },
   {
@@ -3112,13 +3112,13 @@
     ],
     "open_weights": false,
     "free_tier": true,
-    "price_from": "Free (Pro $17.99/month, or $14.99/month billed annually)",
+    "price_from": "Free (Pro $17.99/month; $14.99/month billed annually)",
     "skill_level": "easy",
     "runs_on_your_computer": false,
     "good_for": "An AI research helper that searches the web and academic papers, and writes answers with sources. Also has deep research reports and file uploads.",
-    "watch_out": "The free plan shows ads in answers and allows 1 file upload a day. Its credits are limited and may run out quickly with just a few tasks.",
+    "watch_out": "The free plan shows ads in answers, gives you 100 credits a week and allows 1 file upload a day.",
     "link": "https://liner.com/",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-19",
     "watch_out_source": "https://liner.com/pricing"
   },
   {
@@ -3130,13 +3130,13 @@
     ],
     "open_weights": false,
     "free_tier": true,
-    "price_from": "Free (Pro $20/month, or $16/month billed annually, for academic users; $75/month for industry users)",
+    "price_from": "Free (Pro $20/month; $16/month billed annually; industry users $75/month)",
     "skill_level": "easy",
     "runs_on_your_computer": false,
     "good_for": "A search tool for scientific papers: you describe your research, it reads hundreds of papers and builds a report with citations you can trace back to the source.",
-    "watch_out": "Pro costs $20 a month for academic users but $75 a month for industry users; paying yearly lowers the academic price to $16 a month. The free plan has standard usage limits; Pro raises them 10 times.",
+    "watch_out": "Pro costs $20 a month for academic users but $75 a month for industry users; paying yearly lowers those to $16 and $60. The free plan has standard rate limits; Pro raises them 10 times.",
     "link": "https://www.undermind.ai/",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-19",
     "watch_out_source": "https://www.undermind.ai/#pricing"
   },
   {
@@ -3148,13 +3148,13 @@
     ],
     "open_weights": false,
     "free_tier": true,
-    "price_from": "Free (Pro $10/month, or $8/month billed annually)",
+    "price_from": "Free (Pro $10/month; $8/month billed annually)",
     "skill_level": "easy",
     "runs_on_your_computer": false,
     "good_for": "Remove backgrounds, erase objects, upscale photos and generate new backgrounds with AI, in a simple editor.",
     "watch_out": "On the free plan background removal and upscaling are limited. Pro includes 600 AI credits a month, and the stronger AI models spend those credits.",
     "link": "https://www.pixelcut.ai/",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-19",
     "watch_out_source": "https://www.pixelcut.ai/pricing"
   },
   {
@@ -3172,8 +3172,8 @@
     "good_for": "A free image-making app for iPhone, iPad and Mac that creates pictures from text on your own device, offline. It can also train your own custom styles on the device.",
     "watch_out": "It is built for Apple devices. Cloud compute needs a free account, and higher cloud limits and custom style uploads need Draw Things+ at $8.99 a month.",
     "link": "https://drawthings.ai/",
-    "last_checked": "2026-12-06",
-    "watch_out_source": "https://drawthings.ai/"
+    "last_checked": "2026-12-19",
+    "watch_out_source": "https://drawthings.ai/pricing/"
   },
   {
     "id": "swarmui",
@@ -3191,7 +3191,7 @@
     "good_for": "A web page you run on your own computer for making AI images and video with models like Stable Diffusion and Flux. Gives you a lot of control.",
     "watch_out": "It is aimed at people comfortable installing software and picking models. Each model you download has its own license.",
     "link": "https://github.com/mcmonkeyprojects/SwarmUI",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-19",
     "watch_out_source": "https://github.com/mcmonkeyprojects/SwarmUI"
   },
   {
