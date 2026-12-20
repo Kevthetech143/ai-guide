@@ -1,0 +1,1268 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - link "ChatGPT" [ref=e5] [cursor=pointer]:
+      - /url: /
+      - img "ChatGPT blossom logo" [ref=e6]
+    - navigation "Main navigation" [ref=e16]:
+      - list [ref=e17]:
+        - listitem [ref=e18]:
+          - link "About" [ref=e19] [cursor=pointer]:
+            - /url: /overview/
+        - listitem [ref=e20]:
+          - button "Features" [ref=e21] [cursor=pointer]
+        - listitem [ref=e22]:
+          - button "Learn" [ref=e23] [cursor=pointer]
+        - listitem [ref=e24]:
+          - link "Codex" [ref=e25] [cursor=pointer]:
+            - /url: /codex/
+        - listitem [ref=e26]:
+          - link "Business" [ref=e27] [cursor=pointer]:
+            - /url: /business/
+        - listitem [ref=e28]:
+          - link "Pricing" [ref=e29] [cursor=pointer]:
+            - /url: /pricing/
+        - listitem [ref=e30]:
+          - link "Download" [ref=e31] [cursor=pointer]:
+            - /url: /download/
+    - generic [ref=e32]:
+      - link "Log in" [ref=e33] [cursor=pointer]:
+        - /url: /auth/login_with?screen_hint=login_or_signup&callback_path=%2F
+      - link "Sign up for free" [ref=e34] [cursor=pointer]:
+        - /url: /auth/login_with?screen_hint=login_or_signup&callback_path=%2F
+  - main [ref=e35]:
+    - generic [ref=e36]:
+      - generic [ref=e37]:
+        - paragraph [ref=e38]: ChatGPT
+        - heading "Pricing" [level=1] [ref=e39]
+        - paragraph [ref=e40]: See pricing for our individual, business, and enterprise plans.
+      - generic [ref=e42]:
+        - radiogroup "Choose pricing audience" [ref=e43]:
+          - radio "Individual" [checked] [ref=e45] [cursor=pointer]:
+            - img [ref=e47]
+            - generic [ref=e49]: Individual
+          - radio "Business & Enterprise" [ref=e50] [cursor=pointer]:
+            - img [ref=e52]
+            - generic [ref=e54]: Business & Enterprise
+        - generic [ref=e56]:
+          - article [ref=e57]:
+            - generic [ref=e58]:
+              - generic [ref=e59]:
+                - heading "Free" [level=3] [ref=e61]
+                - paragraph [ref=e62]: Intelligence for everyday tasks
+              - generic [ref=e63]:
+                - generic [ref=e66]:
+                  - generic [ref=e67]: $0
+                  - generic [ref=e68]: / month
+                - link "Get Free" [ref=e69] [cursor=pointer]:
+                  - /url: /
+                  - generic [ref=e70]: Get Free
+                  - img [ref=e71]
+            - generic [ref=e74]:
+              - list [ref=e77]:
+                - listitem [ref=e78]:
+                  - img [ref=e80]
+                  - paragraph [ref=e83]: Unlimited text chats with GPT-6
+                - listitem [ref=e84]:
+                  - img [ref=e86]
+                  - paragraph [ref=e89]: Limited messages with uploads
+                - listitem [ref=e90]:
+                  - img [ref=e92]
+                  - paragraph [ref=e95]: Limited image creation
+                - listitem [ref=e96]:
+                  - img [ref=e98]
+                  - paragraph [ref=e101]: Limited voice chats
+                - listitem [ref=e102]:
+                  - img [ref=e104]
+                  - paragraph [ref=e107]: Limited deep research
+                - listitem [ref=e108]:
+                  - img [ref=e110]
+                  - paragraph [ref=e113]: Limited memory and context
+                - listitem [ref=e114]:
+                  - img [ref=e116]
+                  - paragraph [ref=e119]: Limited Codex access on desktop
+              - paragraph [ref=e121]:
+                - text: Have an existing plan? See
+                - link "billing help⁠" [ref=e122] [cursor=pointer]:
+                  - /url: https://help.openai.com/en/collections/3943089-billing
+                - text: Unlimited text chats subject to abuse guardrails.
+                - link "Learn more⁠" [ref=e123] [cursor=pointer]:
+                  - /url: https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers
+          - article [ref=e124]:
+            - generic [ref=e125]:
+              - generic [ref=e126]:
+                - heading "Go" [level=3] [ref=e128]
+                - paragraph [ref=e129]: Expanded access
+              - generic [ref=e130]:
+                - generic [ref=e133]:
+                  - generic [ref=e134]: $8
+                  - generic [ref=e135]: / month
+                - link "Get Go" [ref=e136] [cursor=pointer]:
+                  - /url: https://chatgpt.com/explore/go
+                  - generic [ref=e137]: Get Go
+                  - img [ref=e138]
+            - generic [ref=e141]:
+              - generic [ref=e142]:
+                - generic [ref=e143]:
+                  - img [ref=e144]
+                  - paragraph [ref=e146]: "Everything in Free and:"
+                - list [ref=e148]:
+                  - listitem [ref=e149]:
+                    - img [ref=e151]
+                    - paragraph [ref=e154]: More messages with tools
+                  - listitem [ref=e155]:
+                    - img [ref=e157]
+                    - paragraph [ref=e160]: More uploads
+                  - listitem [ref=e161]:
+                    - img [ref=e163]
+                    - paragraph [ref=e166]: More image creation
+                  - listitem [ref=e167]:
+                    - img [ref=e169]
+                    - paragraph [ref=e172]: More voice chats
+                  - listitem [ref=e173]:
+                    - img [ref=e175]
+                    - paragraph [ref=e178]: Longer memory
+              - paragraph [ref=e180]:
+                - text: This plan may include ads.
+                - link "Learn more⁠" [ref=e181] [cursor=pointer]:
+                  - /url: https://help.openai.com/en/articles/20001047
+                - text: Unlimited text chats subject to abuse guardrails.
+                - link "Learn more⁠" [ref=e182] [cursor=pointer]:
+                  - /url: https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers
+          - article [ref=e183]:
+            - generic [ref=e184]:
+              - generic [ref=e185]:
+                - heading "Plus" [level=3] [ref=e187]
+                - paragraph [ref=e188]: Do more with advanced intelligence
+              - generic [ref=e189]:
+                - generic [ref=e192]:
+                  - generic [ref=e193]: $20
+                  - generic [ref=e194]: / month
+                - link "Get Plus" [ref=e195] [cursor=pointer]:
+                  - /url: /?ifpazk=ioaj&default_tab=personal&highlight_plan=plus#pricing
+                  - generic [ref=e196]: Get Plus
+                  - img [ref=e197]
+            - generic [ref=e200]:
+              - generic [ref=e201]:
+                - generic [ref=e202]:
+                  - img [ref=e203]
+                  - paragraph [ref=e205]: "Everything in Go and:"
+                - list [ref=e207]:
+                  - listitem [ref=e208]:
+                    - img [ref=e210]
+                    - paragraph [ref=e213]: Advanced reasoning models with GPT-6.3
+                  - listitem [ref=e214]:
+                    - img [ref=e216]
+                    - paragraph [ref=e219]: Dots, your proactive assistant
+                  - listitem [ref=e220]:
+                    - img [ref=e222]
+                    - paragraph [ref=e225]: Expanded messages and uploads
+                  - listitem [ref=e226]:
+                    - img [ref=e228]
+                    - paragraph [ref=e231]: More complex and accurate image creation
+                  - listitem [ref=e232]:
+                    - img [ref=e234]
+                    - paragraph [ref=e237]: Expanded deep research
+                  - listitem [ref=e238]:
+                    - img [ref=e240]
+                    - paragraph [ref=e243]: Expanded memory and context
+                  - listitem [ref=e244]:
+                    - img [ref=e246]
+                    - paragraph [ref=e249]: Expanded projects and scheduled tasks
+                  - listitem [ref=e250]:
+                    - img [ref=e252]
+                    - paragraph [ref=e255]: Expanded access to Codex on desktop, web, and mobile
+                  - listitem [ref=e256]:
+                    - img [ref=e258]
+                    - paragraph [ref=e261]: Agentic actions across apps and files
+                  - listitem [ref=e262]:
+                    - img [ref=e264]
+                    - paragraph [ref=e267]: Voice with live video
+              - generic [ref=e268]:
+                - paragraph [ref=e269]:
+                  - link "Limits apply⁠" [ref=e270] [cursor=pointer]:
+                    - /url: https://help.openai.com/articles/11909943
+                  - text: .
+                - paragraph [ref=e271]: Dots include extended usage for a limited time.
+          - article [ref=e272]:
+            - generic [ref=e273]:
+              - generic [ref=e274]:
+                - heading "Pro" [level=3] [ref=e276]
+                - paragraph [ref=e277]: Maximize your productivity
+              - generic [ref=e278]:
+                - generic [ref=e280]:
+                  - generic [ref=e281]: From
+                  - generic [ref=e282]:
+                    - generic [ref=e283]: $100
+                    - generic [ref=e284]: / month
+                - link "Get Pro" [ref=e285] [cursor=pointer]:
+                  - /url: /?ifpazk=1k0d2&default_tab=personal&highlight_plan=pro#pricing
+                  - generic [ref=e286]: Get Pro
+                  - img [ref=e287]
+            - generic [ref=e290]:
+              - generic [ref=e291]:
+                - generic [ref=e292]:
+                  - img [ref=e293]
+                  - paragraph [ref=e295]: "Everything in Plus and:"
+                - list [ref=e297]:
+                  - listitem [ref=e298]:
+                    - img [ref=e300]
+                    - paragraph [ref=e303]: Your choice of 3 usage tiers
+                  - listitem [ref=e304]:
+                    - img [ref=e306]
+                    - paragraph [ref=e309]: More weekly usage than Plus
+                  - listitem [ref=e310]:
+                    - img [ref=e312]
+                    - paragraph [ref=e315]: Our most capable frontier Pro model
+                  - listitem [ref=e316]:
+                    - img [ref=e318]
+                    - paragraph [ref=e321]: Longer ChatGPT and Codex sessions
+                  - listitem [ref=e322]:
+                    - img [ref=e324]
+                    - paragraph [ref=e327]: Dots that can take on more
+                  - listitem [ref=e328]:
+                    - img [ref=e330]
+                    - paragraph [ref=e333]: Faster image creation
+                  - listitem [ref=e334]:
+                    - img [ref=e336]
+                    - paragraph [ref=e339]: Maximum deep research
+                  - listitem [ref=e340]:
+                    - img [ref=e342]
+                    - paragraph [ref=e345]: Maximum memory and context
+                  - listitem [ref=e346]:
+                    - img [ref=e348]
+                    - paragraph [ref=e351]: Early access to new tools and models
+                  - listitem [ref=e352]:
+                    - img [ref=e354]
+                    - paragraph [ref=e357]: Up to $500 in monthly API credits to build your own apps and agents.****
+                  - listitem [ref=e358]:
+                    - img [ref=e360]
+                    - paragraph [ref=e363]: Skydive to use your computer at the speed of thought
+              - generic [ref=e364]:
+                - paragraph [ref=e365]:
+                  - text: Unlimited subject to abuse guardrails.
+                  - link "Learn more⁠" [ref=e366] [cursor=pointer]:
+                    - /url: https://help.openai.com/en/articles/9793128-what-is-chatgpt-pro
+                - paragraph [ref=e367]: Dots include extended usage for a limited time.
+      - generic [ref=e368]:
+        - generic [ref=e369]:
+          - paragraph [ref=e370]
+          - heading "Trusted by teams at" [level=2] [ref=e371]
+        - group "Asana, Zendesk, Riot, Shopify, Klarna, Boston Consulting Group, Estee Lauder, Moderna, Amgen, Bain, Bill And Melinda Gates Foundation, Jetblue, Lowes, University of Oxford, Pennsylvania, Match Group, Genmab, Greystar, Syneos Health, Samsara, Square, Carlyle, Duolingo, IDEO, Strava, Canva, Clearbit, Khan Academy, Faire, Rippling, Robinhood, Ramp, Handshake, ClassDojo, Gainsight, Sisense, Canopy, Casetext, Descript, Quizlet, Sourcegraph" [ref=e372]
+      - generic [ref=e383]:
+        - generic [ref=e384]:
+          - generic [ref=e385]:
+            - paragraph [ref=e386]
+            - heading "Compare features across plans" [level=2] [ref=e387]
+          - table "Compare features across plans" [ref=e388]:
+            - row "Feature Free Get Free Go Get Go Plus Get Plus Pro Get Pro" [ref=e390]:
+              - columnheader "Feature" [ref=e391]
+              - columnheader "Free Get Free" [ref=e392]:
+                - paragraph [ref=e393]: Free
+                - link "Get Free" [ref=e394] [cursor=pointer]:
+                  - /url: https://chatgpt.com/
+                  - generic [ref=e395]: Get Free
+                  - img [ref=e396]
+              - columnheader "Go Get Go" [ref=e398]:
+                - paragraph [ref=e399]: Go
+                - link "Get Go" [ref=e400] [cursor=pointer]:
+                  - /url: https://chatgpt.com/explore/go
+                  - generic [ref=e401]: Get Go
+                  - img [ref=e402]
+              - columnheader "Plus Get Plus" [ref=e404]:
+                - paragraph [ref=e405]: Plus
+                - link "Get Plus" [ref=e406] [cursor=pointer]:
+                  - /url: https://chatgpt.com/explore/plus
+                  - generic [ref=e407]: Get Plus
+                  - img [ref=e408]
+              - columnheader "Pro Get Pro" [ref=e410]:
+                - paragraph [ref=e411]: Pro
+                - link "Get Pro" [ref=e412] [cursor=pointer]:
+                  - /url: https://chatgpt.com/explore/pro
+                  - generic [ref=e413]: Get Pro
+                  - img [ref=e414]
+            - generic [ref=e417]:
+              - rowgroup "Essentials" [ref=e418]:
+                - row "Essentials" [ref=e419]:
+                  - rowheader "Essentials" [ref=e420]
+                - generic [ref=e421]:
+                  - row "Everyday text chats Unlimited* Unlimited* Unlimited* Unlimited*" [ref=e422]:
+                    - rowheader "Everyday text chats" [ref=e423]
+                    - cell "Unlimited*" [ref=e424]:
+                      - generic [ref=e425]: Unlimited*
+                    - cell "Unlimited*" [ref=e426]:
+                      - generic [ref=e427]: Unlimited*
+                    - cell "Unlimited*" [ref=e428]:
+                      - generic [ref=e429]: Unlimited*
+                    - cell "Unlimited*" [ref=e430]:
+                      - generic [ref=e431]: Unlimited*
+                  - row "Chat history Unlimited* Unlimited* Unlimited* Unlimited*" [ref=e432]:
+                    - rowheader "Chat history" [ref=e433]
+                    - cell "Unlimited*" [ref=e434]:
+                      - generic [ref=e435]: Unlimited*
+                    - cell "Unlimited*" [ref=e436]:
+                      - generic [ref=e437]: Unlimited*
+                    - cell "Unlimited*" [ref=e438]:
+                      - generic [ref=e439]: Unlimited*
+                    - cell "Unlimited*" [ref=e440]:
+                      - generic [ref=e441]: Unlimited*
+                  - row "Access on web, iOS, Android Yes Yes Yes Yes" [ref=e442]:
+                    - rowheader "Access on web, iOS, Android" [ref=e443]
+                    - cell "Yes" [ref=e444]:
+                      - img "Yes" [ref=e445]:
+                        - img [ref=e446]
+                    - cell "Yes" [ref=e448]:
+                      - img "Yes" [ref=e449]:
+                        - img [ref=e450]
+                    - cell "Yes" [ref=e452]:
+                      - img "Yes" [ref=e453]:
+                        - img [ref=e454]
+                    - cell "Yes" [ref=e456]:
+                      - img "Yes" [ref=e457]:
+                        - img [ref=e458]
+              - rowgroup "Models" [ref=e460]:
+                - row "Models" [ref=e461]:
+                  - rowheader "Models" [ref=e462]
+                - generic [ref=e463]:
+                  - row "GPT-6.3 Astra No No Yes Expanded" [ref=e464]:
+                    - rowheader "GPT-6.3 Astra" [ref=e465]
+                    - cell "No" [ref=e466]:
+                      - img "No" [ref=e467]:
+                        - img [ref=e468]
+                    - cell "No" [ref=e470]:
+                      - img "No" [ref=e471]:
+                        - img [ref=e472]
+                    - cell "Yes" [ref=e474]:
+                      - img "Yes" [ref=e475]:
+                        - img [ref=e476]
+                    - cell "Expanded" [ref=e478]:
+                      - generic [ref=e479]: Expanded
+                  - row "GPT-6.2 Astra No No Yes Expanded" [ref=e480]:
+                    - rowheader "GPT-6.2 Astra" [ref=e481]
+                    - cell "No" [ref=e482]:
+                      - img "No" [ref=e483]:
+                        - img [ref=e484]
+                    - cell "No" [ref=e486]:
+                      - img "No" [ref=e487]:
+                        - img [ref=e488]
+                    - cell "Yes" [ref=e490]:
+                      - img "Yes" [ref=e491]:
+                        - img [ref=e492]
+                    - cell "Expanded" [ref=e494]:
+                      - generic [ref=e495]: Expanded
+                  - row "GPT-6.2 Sol No No Yes Expanded" [ref=e496]:
+                    - rowheader "GPT-6.2 Sol" [ref=e497]
+                    - cell "No" [ref=e498]:
+                      - img "No" [ref=e499]:
+                        - img [ref=e500]
+                    - cell "No" [ref=e502]:
+                      - img "No" [ref=e503]:
+                        - img [ref=e504]
+                    - cell "Yes" [ref=e506]:
+                      - img "Yes" [ref=e507]:
+                        - img [ref=e508]
+                    - cell "Expanded" [ref=e510]:
+                      - generic [ref=e511]: Expanded
+                  - row "GPT-6.1 Sol No No Yes Expanded" [ref=e512]:
+                    - rowheader "GPT-6.1 Sol" [ref=e513]
+                    - cell "No" [ref=e514]:
+                      - img "No" [ref=e515]:
+                        - img [ref=e516]
+                    - cell "No" [ref=e518]:
+                      - img "No" [ref=e519]:
+                        - img [ref=e520]
+                    - cell "Yes" [ref=e522]:
+                      - img "Yes" [ref=e523]:
+                        - img [ref=e524]
+                    - cell "Expanded" [ref=e526]:
+                      - generic [ref=e527]: Expanded
+                  - row "GPT-6.1 Terra Yes Yes Yes Expanded" [ref=e528]:
+                    - rowheader "GPT-6.1 Terra" [ref=e529]
+                    - cell "Yes" [ref=e530]:
+                      - img "Yes" [ref=e531]:
+                        - img [ref=e532]
+                    - cell "Yes" [ref=e534]:
+                      - img "Yes" [ref=e535]:
+                        - img [ref=e536]
+                    - cell "Yes" [ref=e538]:
+                      - img "Yes" [ref=e539]:
+                        - img [ref=e540]
+                    - cell "Expanded" [ref=e542]:
+                      - generic [ref=e543]: Expanded
+                  - row "GPT-6 Astra No No Yes Expanded" [ref=e544]:
+                    - rowheader "GPT-6 Astra" [ref=e545]
+                    - cell "No" [ref=e546]:
+                      - img "No" [ref=e547]:
+                        - img [ref=e548]
+                    - cell "No" [ref=e550]:
+                      - img "No" [ref=e551]:
+                        - img [ref=e552]
+                    - cell "Yes" [ref=e554]:
+                      - img "Yes" [ref=e555]:
+                        - img [ref=e556]
+                    - cell "Expanded" [ref=e558]:
+                      - generic [ref=e559]: Expanded
+                  - row "GPT-6 Sol No No Yes Expanded" [ref=e560]:
+                    - rowheader "GPT-6 Sol" [ref=e561]
+                    - cell "No" [ref=e562]:
+                      - img "No" [ref=e563]:
+                        - img [ref=e564]
+                    - cell "No" [ref=e566]:
+                      - img "No" [ref=e567]:
+                        - img [ref=e568]
+                    - cell "Yes" [ref=e570]:
+                      - img "Yes" [ref=e571]:
+                        - img [ref=e572]
+                    - cell "Expanded" [ref=e574]:
+                      - generic [ref=e575]: Expanded
+                  - row "GPT-6 Luna Yes Yes Yes Expanded" [ref=e576]:
+                    - rowheader "GPT-6 Luna" [ref=e577]
+                    - cell "Yes" [ref=e578]:
+                      - img "Yes" [ref=e579]:
+                        - img [ref=e580]
+                    - cell "Yes" [ref=e582]:
+                      - img "Yes" [ref=e583]:
+                        - img [ref=e584]
+                    - cell "Yes" [ref=e586]:
+                      - img "Yes" [ref=e587]:
+                        - img [ref=e588]
+                    - cell "Expanded" [ref=e590]:
+                      - generic [ref=e591]: Expanded
+                  - row "GPT-5.6 Sol No No Yes Unlimited*" [ref=e592]:
+                    - rowheader "GPT-5.6 Sol" [ref=e593]
+                    - cell "No" [ref=e594]:
+                      - img "No" [ref=e595]:
+                        - img [ref=e596]
+                    - cell "No" [ref=e598]:
+                      - img "No" [ref=e599]:
+                        - img [ref=e600]
+                    - cell "Yes" [ref=e602]:
+                      - img "Yes" [ref=e603]:
+                        - img [ref=e604]
+                    - cell "Unlimited*" [ref=e606]:
+                      - generic [ref=e607]: Unlimited*
+                  - row "GPT-5.6 Sol Pro No No No Yes" [ref=e608]:
+                    - rowheader "GPT-5.6 Sol Pro" [ref=e609]
+                    - cell "No" [ref=e610]:
+                      - img "No" [ref=e611]:
+                        - img [ref=e612]
+                    - cell "No" [ref=e614]:
+                      - img "No" [ref=e615]:
+                        - img [ref=e616]
+                    - cell "No" [ref=e618]:
+                      - img "No" [ref=e619]:
+                        - img [ref=e620]
+                    - cell "Yes" [ref=e622]:
+                      - img "Yes" [ref=e623]:
+                        - img [ref=e624]
+                  - row "GPT-5.6 Terra Limited access in Work and Codex on desktop Limited access in Work and Codex on desktop Yes Unlimited*" [ref=e626]:
+                    - rowheader "GPT-5.6 Terra" [ref=e627]
+                    - cell "Limited access in Work and Codex on desktop" [ref=e628]:
+                      - generic [ref=e629]: Limited access in Work and Codex on desktop
+                    - cell "Limited access in Work and Codex on desktop" [ref=e630]:
+                      - generic [ref=e631]: Limited access in Work and Codex on desktop
+                    - cell "Yes" [ref=e632]:
+                      - img "Yes" [ref=e633]:
+                        - img [ref=e634]
+                    - cell "Unlimited*" [ref=e636]:
+                      - generic [ref=e637]: Unlimited*
+                  - row "GPT-5.6 Luna No No Yes Unlimited*" [ref=e638]:
+                    - rowheader "GPT-5.6 Luna" [ref=e639]
+                    - cell "No" [ref=e640]:
+                      - img "No" [ref=e641]:
+                        - img [ref=e642]
+                    - cell "No" [ref=e644]:
+                      - img "No" [ref=e645]:
+                        - img [ref=e646]
+                    - cell "Yes" [ref=e648]:
+                      - img "Yes" [ref=e649]:
+                        - img [ref=e650]
+                    - cell "Unlimited*" [ref=e652]:
+                      - generic [ref=e653]: Unlimited*
+                  - row "GPT-5 Thinking Mini Yes Yes Expanded Unlimited*" [ref=e654]:
+                    - rowheader "GPT-5 Thinking Mini" [ref=e655]
+                    - cell "Yes" [ref=e656]:
+                      - img "Yes" [ref=e657]:
+                        - img [ref=e658]
+                    - cell "Yes" [ref=e660]:
+                      - img "Yes" [ref=e661]:
+                        - img [ref=e662]
+                    - cell "Expanded" [ref=e664]:
+                      - generic [ref=e665]: Expanded
+                    - cell "Unlimited*" [ref=e666]:
+                      - generic [ref=e667]: Unlimited*
+                  - row "Legacy models No No Yes Yes" [ref=e668]:
+                    - rowheader "Legacy models" [ref=e669]
+                    - cell "No" [ref=e670]:
+                      - img "No" [ref=e671]:
+                        - img [ref=e672]
+                    - cell "No" [ref=e674]:
+                      - img "No" [ref=e675]:
+                        - img [ref=e676]
+                    - cell "Yes" [ref=e678]:
+                      - img "Yes" [ref=e679]:
+                        - img [ref=e680]
+                    - cell "Yes" [ref=e682]:
+                      - img "Yes" [ref=e683]:
+                        - img [ref=e684]
+                  - row "Response times Limited on bandwidth & availability Limited on bandwidth & availability Fast Ultrafast" [ref=e686]:
+                    - rowheader "Response times" [ref=e687]
+                    - cell "Limited on bandwidth & availability" [ref=e688]:
+                      - generic [ref=e689]: Limited on bandwidth & availability
+                    - cell "Limited on bandwidth & availability" [ref=e690]:
+                      - generic [ref=e691]: Limited on bandwidth & availability
+                    - cell "Fast" [ref=e692]:
+                      - generic [ref=e693]: Fast
+                    - cell "Ultrafast" [ref=e694]:
+                      - generic [ref=e695]: Ultrafast
+                  - row "GPT Instant total context window 27K 54K 54K 128K" [ref=e696]:
+                    - rowheader "GPT Instant total context window" [ref=e697]
+                    - cell "27K" [ref=e698]:
+                      - generic [ref=e699]: 27K
+                    - cell "54K" [ref=e700]:
+                      - generic [ref=e701]: 54K
+                    - cell "54K" [ref=e702]:
+                      - generic [ref=e703]: 54K
+                    - cell "128K" [ref=e704]:
+                      - generic [ref=e705]: 128K
+                  - row "GPT Instant input maximum*** ~12 pages of text ~40 pages of text ~40 pages of text ~250 pages of text" [ref=e706]:
+                    - rowheader "GPT Instant input maximum***" [ref=e707]
+                    - cell "~12 pages of text" [ref=e708]:
+                      - generic [ref=e709]: ~12 pages of text
+                    - cell "~40 pages of text" [ref=e710]:
+                      - generic [ref=e711]: ~40 pages of text
+                    - cell "~40 pages of text" [ref=e712]:
+                      - generic [ref=e713]: ~40 pages of text
+                    - cell "~250 pages of text" [ref=e714]:
+                      - generic [ref=e715]: ~250 pages of text
+                  - row "GPT Reasoning total context window Varies 256K 256K 400K" [ref=e716]:
+                    - rowheader "GPT Reasoning total context window" [ref=e717]
+                    - cell "Varies" [ref=e718]:
+                      - generic [ref=e719]: Varies
+                    - cell "256K" [ref=e720]:
+                      - generic [ref=e721]: 256K
+                    - cell "256K" [ref=e722]:
+                      - generic [ref=e723]: 256K
+                    - cell "400K" [ref=e724]:
+                      - generic [ref=e725]: 400K
+                  - row "GPT Reasoning input maximum*** Varies ~320 pages of text ~320 pages of text ~680 pages of text" [ref=e726]:
+                    - rowheader "GPT Reasoning input maximum***" [ref=e727]
+                    - cell "Varies" [ref=e728]:
+                      - generic [ref=e729]: Varies
+                    - cell "~320 pages of text" [ref=e730]:
+                      - generic [ref=e731]: ~320 pages of text
+                    - cell "~320 pages of text" [ref=e732]:
+                      - generic [ref=e733]: ~320 pages of text
+                    - cell "~680 pages of text" [ref=e734]:
+                      - generic [ref=e735]: ~680 pages of text
+                  - row "Regular quality & speed updates as models improve Yes Yes Yes Yes" [ref=e736]:
+                    - rowheader "Regular quality & speed updates as models improve" [ref=e737]
+                    - cell "Yes" [ref=e738]:
+                      - img "Yes" [ref=e739]:
+                        - img [ref=e740]
+                    - cell "Yes" [ref=e742]:
+                      - img "Yes" [ref=e743]:
+                        - img [ref=e744]
+                    - cell "Yes" [ref=e746]:
+                      - img "Yes" [ref=e747]:
+                        - img [ref=e748]
+                    - cell "Yes" [ref=e750]:
+                      - img "Yes" [ref=e751]:
+                        - img [ref=e752]
+              - rowgroup "Features" [ref=e754]:
+                - row "Features" [ref=e755]:
+                  - rowheader "Features" [ref=e756]
+                - generic [ref=e757]:
+                  - row "Codex Limited Limited Yes Expanded" [ref=e758]:
+                    - rowheader "Codex" [ref=e759]
+                    - cell "Limited" [ref=e760]:
+                      - generic [ref=e761]: Limited
+                    - cell "Limited" [ref=e762]:
+                      - generic [ref=e763]: Limited
+                    - cell "Yes" [ref=e764]:
+                      - img "Yes" [ref=e765]:
+                        - img [ref=e766]
+                    - cell "Expanded" [ref=e768]:
+                      - generic [ref=e769]: Expanded
+                  - row "Dots No No Yes Yes" [ref=e770]:
+                    - rowheader "Dots" [ref=e771]
+                    - cell "No" [ref=e772]:
+                      - img "No" [ref=e773]:
+                        - img [ref=e774]
+                    - cell "No" [ref=e776]:
+                      - img "No" [ref=e777]:
+                        - img [ref=e778]
+                    - cell "Yes" [ref=e780]:
+                      - img "Yes" [ref=e781]:
+                        - img [ref=e782]
+                    - cell "Yes" [ref=e784]:
+                      - img "Yes" [ref=e785]:
+                        - img [ref=e786]
+                  - row "Plugins Yes Yes Yes Yes" [ref=e788]:
+                    - rowheader "Plugins" [ref=e789]
+                    - cell "Yes" [ref=e790]:
+                      - img "Yes" [ref=e791]:
+                        - img [ref=e792]
+                    - cell "Yes" [ref=e794]:
+                      - img "Yes" [ref=e795]:
+                        - img [ref=e796]
+                    - cell "Yes" [ref=e798]:
+                      - img "Yes" [ref=e799]:
+                        - img [ref=e800]
+                    - cell "Yes" [ref=e802]:
+                      - img "Yes" [ref=e803]:
+                        - img [ref=e804]
+                  - row "ChatGPT Space No No No Yes" [ref=e806]:
+                    - rowheader "ChatGPT Space" [ref=e807]
+                    - cell "No" [ref=e808]:
+                      - img "No" [ref=e809]:
+                        - img [ref=e810]
+                    - cell "No" [ref=e812]:
+                      - img "No" [ref=e813]:
+                        - img [ref=e814]
+                    - cell "No" [ref=e816]:
+                      - img "No" [ref=e817]:
+                        - img [ref=e818]
+                    - cell "Yes" [ref=e820]:
+                      - img "Yes" [ref=e821]:
+                        - img [ref=e822]
+                  - row "Health Yes Yes Yes Yes" [ref=e824]:
+                    - rowheader "Health" [ref=e825]
+                    - cell "Yes" [ref=e826]:
+                      - img "Yes" [ref=e827]:
+                        - img [ref=e828]
+                    - cell "Yes" [ref=e830]:
+                      - img "Yes" [ref=e831]:
+                        - img [ref=e832]
+                    - cell "Yes" [ref=e834]:
+                      - img "Yes" [ref=e835]:
+                        - img [ref=e836]
+                    - cell "Yes" [ref=e838]:
+                      - img "Yes" [ref=e839]:
+                        - img [ref=e840]
+                  - row "Finances Yes Yes Yes Yes" [ref=e842]:
+                    - rowheader "Finances" [ref=e843]
+                    - cell "Yes" [ref=e844]:
+                      - img "Yes" [ref=e845]:
+                        - img [ref=e846]
+                    - cell "Yes" [ref=e848]:
+                      - img "Yes" [ref=e849]:
+                        - img [ref=e850]
+                    - cell "Yes" [ref=e852]:
+                      - img "Yes" [ref=e853]:
+                        - img [ref=e854]
+                    - cell "Yes" [ref=e856]:
+                      - img "Yes" [ref=e857]:
+                        - img [ref=e858]
+                  - row "Voice Yes Expanded Expanded Expanded" [ref=e860]:
+                    - rowheader "Voice" [ref=e861]
+                    - cell "Yes" [ref=e862]:
+                      - img "Yes" [ref=e863]:
+                        - img [ref=e864]
+                    - cell "Expanded" [ref=e866]:
+                      - generic [ref=e867]: Expanded
+                    - cell "Expanded" [ref=e868]:
+                      - generic [ref=e869]: Expanded
+                    - cell "Expanded" [ref=e870]:
+                      - generic [ref=e871]: Expanded
+                  - row "Voice with live video No No Yes Yes" [ref=e872]:
+                    - rowheader "Voice with live video" [ref=e873]
+                    - cell "No" [ref=e874]:
+                      - img "No" [ref=e875]:
+                        - img [ref=e876]
+                    - cell "No" [ref=e878]:
+                      - img "No" [ref=e879]:
+                        - img [ref=e880]
+                    - cell "Yes" [ref=e882]:
+                      - img "Yes" [ref=e883]:
+                        - img [ref=e884]
+                    - cell "Yes" [ref=e886]:
+                      - img "Yes" [ref=e887]:
+                        - img [ref=e888]
+                  - row "Skills Yes Yes Yes Yes" [ref=e890]:
+                    - rowheader "Skills" [ref=e891]
+                    - cell "Yes" [ref=e892]:
+                      - img "Yes" [ref=e893]:
+                        - img [ref=e894]
+                    - cell "Yes" [ref=e896]:
+                      - img "Yes" [ref=e897]:
+                        - img [ref=e898]
+                    - cell "Yes" [ref=e900]:
+                      - img "Yes" [ref=e901]:
+                        - img [ref=e902]
+                    - cell "Yes" [ref=e904]:
+                      - img "Yes" [ref=e905]:
+                        - img [ref=e906]
+                  - row "Memory Limited Yes Expanded Expanded" [ref=e908]:
+                    - rowheader "Memory" [ref=e909]
+                    - cell "Limited" [ref=e910]:
+                      - generic [ref=e911]: Limited
+                    - cell "Yes" [ref=e912]:
+                      - img "Yes" [ref=e913]:
+                        - img [ref=e914]
+                    - cell "Expanded" [ref=e916]:
+                      - generic [ref=e917]: Expanded
+                    - cell "Expanded" [ref=e918]:
+                      - generic [ref=e919]: Expanded
+                  - row "Search Yes Yes Yes Yes" [ref=e920]:
+                    - rowheader "Search" [ref=e921]
+                    - cell "Yes" [ref=e922]:
+                      - img "Yes" [ref=e923]:
+                        - img [ref=e924]
+                    - cell "Yes" [ref=e926]:
+                      - img "Yes" [ref=e927]:
+                        - img [ref=e928]
+                    - cell "Yes" [ref=e930]:
+                      - img "Yes" [ref=e931]:
+                        - img [ref=e932]
+                    - cell "Yes" [ref=e934]:
+                      - img "Yes" [ref=e935]:
+                        - img [ref=e936]
+                  - row "Canvas Yes Yes Yes Yes" [ref=e938]:
+                    - rowheader "Canvas" [ref=e939]
+                    - cell "Yes" [ref=e940]:
+                      - img "Yes" [ref=e941]:
+                        - img [ref=e942]
+                    - cell "Yes" [ref=e944]:
+                      - img "Yes" [ref=e945]:
+                        - img [ref=e946]
+                    - cell "Yes" [ref=e948]:
+                      - img "Yes" [ref=e949]:
+                        - img [ref=e950]
+                    - cell "Yes" [ref=e952]:
+                      - img "Yes" [ref=e953]:
+                        - img [ref=e954]
+                  - row "Code edits on macOS Yes Yes Yes Yes" [ref=e956]:
+                    - rowheader "Code edits on macOS" [ref=e957]
+                    - cell "Yes" [ref=e958]:
+                      - img "Yes" [ref=e959]:
+                        - img [ref=e960]
+                    - cell "Yes" [ref=e962]:
+                      - img "Yes" [ref=e963]:
+                        - img [ref=e964]
+                    - cell "Yes" [ref=e966]:
+                      - img "Yes" [ref=e967]:
+                        - img [ref=e968]
+                    - cell "Yes" [ref=e970]:
+                      - img "Yes" [ref=e971]:
+                        - img [ref=e972]
+                  - row "File uploads Limited Yes Yes Yes" [ref=e974]:
+                    - rowheader "File uploads" [ref=e975]
+                    - cell "Limited" [ref=e976]:
+                      - generic [ref=e977]: Limited
+                    - cell "Yes" [ref=e978]:
+                      - img "Yes" [ref=e979]:
+                        - img [ref=e980]
+                    - cell "Yes" [ref=e982]:
+                      - img "Yes" [ref=e983]:
+                        - img [ref=e984]
+                    - cell "Yes" [ref=e986]:
+                      - img "Yes" [ref=e987]:
+                        - img [ref=e988]
+                  - row "Projects Yes Yes Yes Yes" [ref=e990]:
+                    - rowheader "Projects" [ref=e991]
+                    - cell "Yes" [ref=e992]:
+                      - img "Yes" [ref=e993]:
+                        - img [ref=e994]
+                    - cell "Yes" [ref=e996]:
+                      - img "Yes" [ref=e997]:
+                        - img [ref=e998]
+                    - cell "Yes" [ref=e1000]:
+                      - img "Yes" [ref=e1001]:
+                        - img [ref=e1002]
+                    - cell "Yes" [ref=e1004]:
+                      - img "Yes" [ref=e1005]:
+                        - img [ref=e1006]
+                  - row "Scheduled tasks No Yes Yes Yes" [ref=e1008]:
+                    - rowheader "Scheduled tasks" [ref=e1009]
+                    - cell "No" [ref=e1010]:
+                      - img "No" [ref=e1011]:
+                        - img [ref=e1012]
+                    - cell "Yes" [ref=e1014]:
+                      - img "Yes" [ref=e1015]:
+                        - img [ref=e1016]
+                    - cell "Yes" [ref=e1018]:
+                      - img "Yes" [ref=e1019]:
+                        - img [ref=e1020]
+                    - cell "Yes" [ref=e1022]:
+                      - img "Yes" [ref=e1023]:
+                        - img [ref=e1024]
+                  - row "Sites No No Yes Yes" [ref=e1026]:
+                    - rowheader "Sites" [ref=e1027]
+                    - cell "No" [ref=e1028]:
+                      - img "No" [ref=e1029]:
+                        - img [ref=e1030]
+                    - cell "No" [ref=e1032]:
+                      - img "No" [ref=e1033]:
+                        - img [ref=e1034]
+                    - cell "Yes" [ref=e1036]:
+                      - img "Yes" [ref=e1037]:
+                        - img [ref=e1038]
+                    - cell "Yes" [ref=e1040]:
+                      - img "Yes" [ref=e1041]:
+                        - img [ref=e1042]
+                  - row "Built-in browser Yes Yes Yes Yes" [ref=e1044]:
+                    - rowheader "Built-in browser" [ref=e1045]
+                    - cell "Yes" [ref=e1046]:
+                      - img "Yes" [ref=e1047]:
+                        - img [ref=e1048]
+                    - cell "Yes" [ref=e1050]:
+                      - img "Yes" [ref=e1051]:
+                        - img [ref=e1052]
+                    - cell "Yes" [ref=e1054]:
+                      - img "Yes" [ref=e1055]:
+                        - img [ref=e1056]
+                    - cell "Yes" [ref=e1058]:
+                      - img "Yes" [ref=e1059]:
+                        - img [ref=e1060]
+                  - row "Data analysis Limited Yes Yes Yes" [ref=e1062]:
+                    - rowheader "Data analysis" [ref=e1063]
+                    - cell "Limited" [ref=e1064]:
+                      - generic [ref=e1065]: Limited
+                    - cell "Yes" [ref=e1066]:
+                      - img "Yes" [ref=e1067]:
+                        - img [ref=e1068]
+                    - cell "Yes" [ref=e1070]:
+                      - img "Yes" [ref=e1071]:
+                        - img [ref=e1072]
+                    - cell "Yes" [ref=e1074]:
+                      - img "Yes" [ref=e1075]:
+                        - img [ref=e1076]
+                  - row "Vision Limited Yes Yes Yes" [ref=e1078]:
+                    - rowheader "Vision" [ref=e1079]
+                    - cell "Limited" [ref=e1080]:
+                      - generic [ref=e1081]: Limited
+                    - cell "Yes" [ref=e1082]:
+                      - img "Yes" [ref=e1083]:
+                        - img [ref=e1084]
+                    - cell "Yes" [ref=e1086]:
+                      - img "Yes" [ref=e1087]:
+                        - img [ref=e1088]
+                    - cell "Yes" [ref=e1090]:
+                      - img "Yes" [ref=e1091]:
+                        - img [ref=e1092]
+                  - row "Excel, Word, PowerPoint, and Google Sheets extensions Limited Limited Yes Expanded" [ref=e1094]:
+                    - rowheader "Excel, Word, PowerPoint, and Google Sheets extensions" [ref=e1095]
+                    - cell "Limited" [ref=e1096]:
+                      - generic [ref=e1097]: Limited
+                    - cell "Limited" [ref=e1098]:
+                      - generic [ref=e1099]: Limited
+                    - cell "Yes" [ref=e1100]:
+                      - img "Yes" [ref=e1101]:
+                        - img [ref=e1102]
+                    - cell "Expanded" [ref=e1104]:
+                      - generic [ref=e1105]: Expanded
+                  - row "Developer mode (beta) No No Yes Yes" [ref=e1106]:
+                    - rowheader "Developer mode (beta)" [ref=e1107]
+                    - cell "No" [ref=e1108]:
+                      - img "No" [ref=e1109]:
+                        - img [ref=e1110]
+                    - cell "No" [ref=e1112]:
+                      - img "No" [ref=e1113]:
+                        - img [ref=e1114]
+                    - cell "Yes" [ref=e1116]:
+                      - img "Yes" [ref=e1117]:
+                        - img [ref=e1118]
+                    - cell "Yes" [ref=e1120]:
+                      - img "Yes" [ref=e1121]:
+                        - img [ref=e1122]
+                  - row "Discover & use Plugins Yes Yes Yes Yes" [ref=e1124]:
+                    - rowheader "Discover & use Plugins" [ref=e1125]
+                    - cell "Yes" [ref=e1126]:
+                      - img "Yes" [ref=e1127]:
+                        - img [ref=e1128]
+                    - cell "Yes" [ref=e1130]:
+                      - img "Yes" [ref=e1131]:
+                        - img [ref=e1132]
+                    - cell "Yes" [ref=e1134]:
+                      - img "Yes" [ref=e1135]:
+                        - img [ref=e1136]
+                    - cell "Yes" [ref=e1138]:
+                      - img "Yes" [ref=e1139]:
+                        - img [ref=e1140]
+                  - row "Create & share Plugins No Yes Yes Yes" [ref=e1142]:
+                    - rowheader "Create & share Plugins" [ref=e1143]
+                    - cell "No" [ref=e1144]:
+                      - img "No" [ref=e1145]:
+                        - img [ref=e1146]
+                    - cell "Yes" [ref=e1148]:
+                      - img "Yes" [ref=e1149]:
+                        - img [ref=e1150]
+                    - cell "Yes" [ref=e1152]:
+                      - img "Yes" [ref=e1153]:
+                        - img [ref=e1154]
+                    - cell "Yes" [ref=e1156]:
+                      - img "Yes" [ref=e1157]:
+                        - img [ref=e1158]
+                  - row "Share Plugins with your workspace No No No Yes" [ref=e1160]:
+                    - rowheader "Share Plugins with your workspace" [ref=e1161]
+                    - cell "No" [ref=e1162]:
+                      - img "No" [ref=e1163]:
+                        - img [ref=e1164]
+                    - cell "No" [ref=e1166]:
+                      - img "No" [ref=e1167]:
+                        - img [ref=e1168]
+                    - cell "No" [ref=e1170]:
+                      - img "No" [ref=e1171]:
+                        - img [ref=e1172]
+                    - cell "Yes" [ref=e1174]:
+                      - img "Yes" [ref=e1175]:
+                        - img [ref=e1176]
+                  - row "Opportunities to test new features No No Yes Yes" [ref=e1178]:
+                    - rowheader "Opportunities to test new features" [ref=e1179]
+                    - cell "No" [ref=e1180]:
+                      - img "No" [ref=e1181]:
+                        - img [ref=e1182]
+                    - cell "No" [ref=e1184]:
+                      - img "No" [ref=e1185]:
+                        - img [ref=e1186]
+                    - cell "Yes" [ref=e1188]:
+                      - img "Yes" [ref=e1189]:
+                        - img [ref=e1190]
+                    - cell "Yes" [ref=e1192]:
+                      - img "Yes" [ref=e1193]:
+                        - img [ref=e1194]
+                  - row "Image generation Limited Yes Yes Yes" [ref=e1196]:
+                    - rowheader "Image generation" [ref=e1197]
+                    - cell "Limited" [ref=e1198]:
+                      - generic [ref=e1199]: Limited
+                    - cell "Yes" [ref=e1200]:
+                      - img "Yes" [ref=e1201]:
+                        - img [ref=e1202]
+                    - cell "Yes" [ref=e1204]:
+                      - img "Yes" [ref=e1205]:
+                        - img [ref=e1206]
+                    - cell "Yes" [ref=e1208]:
+                      - img "Yes" [ref=e1209]:
+                        - img [ref=e1210]
+                  - row "Image generation with Thinking No No Yes Yes" [ref=e1212]:
+                    - rowheader "Image generation with Thinking" [ref=e1213]
+                    - cell "No" [ref=e1214]:
+                      - img "No" [ref=e1215]:
+                        - img [ref=e1216]
+                    - cell "No" [ref=e1218]:
+                      - img "No" [ref=e1219]:
+                        - img [ref=e1220]
+                    - cell "Yes" [ref=e1222]:
+                      - img "Yes" [ref=e1223]:
+                        - img [ref=e1224]
+                    - cell "Yes" [ref=e1226]:
+                      - img "Yes" [ref=e1227]:
+                        - img [ref=e1228]
+                  - row "Interactive tables and charts No No Yes Yes" [ref=e1230]:
+                    - rowheader "Interactive tables and charts" [ref=e1231]
+                    - cell "No" [ref=e1232]:
+                      - img "No" [ref=e1233]:
+                        - img [ref=e1234]
+                    - cell "No" [ref=e1236]:
+                      - img "No" [ref=e1237]:
+                        - img [ref=e1238]
+                    - cell "Yes" [ref=e1240]:
+                      - img "Yes" [ref=e1241]:
+                        - img [ref=e1242]
+                    - cell "Yes" [ref=e1244]:
+                      - img "Yes" [ref=e1245]:
+                        - img [ref=e1246]
+                  - row "Deep research Limited Limited Yes Yes" [ref=e1248]:
+                    - rowheader "Deep research" [ref=e1249]
+                    - cell "Limited" [ref=e1250]:
+                      - generic [ref=e1251]: Limited
+                    - cell "Limited" [ref=e1252]:
+                      - generic [ref=e1253]: Limited
+                    - cell "Yes" [ref=e1254]:
+                      - img "Yes" [ref=e1255]:
+                        - img [ref=e1256]
+                    - cell "Yes" [ref=e1258]:
+                      - img "Yes" [ref=e1259]:
+                        - img [ref=e1260]
+                  - row "Apps for deep research Limited Limited Yes Yes" [ref=e1262]:
+                    - rowheader "Apps for deep research" [ref=e1263]
+                    - cell "Limited" [ref=e1264]:
+                      - generic [ref=e1265]: Limited
+                    - cell "Limited" [ref=e1266]:
+                      - generic [ref=e1267]: Limited
+                    - cell "Yes" [ref=e1268]:
+                      - img "Yes" [ref=e1269]:
+                        - img [ref=e1270]
+                    - cell "Yes" [ref=e1272]:
+                      - img "Yes" [ref=e1273]:
+                        - img [ref=e1274]
+                  - row "Study mode Yes Yes Yes Yes" [ref=e1276]:
+                    - rowheader "Study mode" [ref=e1277]
+                    - cell "Yes" [ref=e1278]:
+                      - img "Yes" [ref=e1279]:
+                        - img [ref=e1280]
+                    - cell "Yes" [ref=e1282]:
+                      - img "Yes" [ref=e1283]:
+                        - img [ref=e1284]
+                    - cell "Yes" [ref=e1286]:
+                      - img "Yes" [ref=e1287]:
+                        - img [ref=e1288]
+                    - cell "Yes" [ref=e1290]:
+                      - img "Yes" [ref=e1291]:
+                        - img [ref=e1292]
+                  - row "Memory with past chats Limited Yes Expanded Expanded" [ref=e1294]:
+                    - rowheader "Memory with past chats" [ref=e1295]
+                    - cell "Limited" [ref=e1296]:
+                      - generic [ref=e1297]: Limited
+                    - cell "Yes" [ref=e1298]:
+                      - img "Yes" [ref=e1299]:
+                        - img [ref=e1300]
+                    - cell "Expanded" [ref=e1302]:
+                      - generic [ref=e1303]: Expanded
+                    - cell "Expanded" [ref=e1304]:
+                      - generic [ref=e1305]: Expanded
+                  - row "Memory sources Yes Yes Yes Yes" [ref=e1306]:
+                    - rowheader "Memory sources" [ref=e1307]
+                    - cell "Yes" [ref=e1308]:
+                      - img "Yes" [ref=e1309]:
+                        - img [ref=e1310]
+                    - cell "Yes" [ref=e1312]:
+                      - img "Yes" [ref=e1313]:
+                        - img [ref=e1314]
+                    - cell "Yes" [ref=e1316]:
+                      - img "Yes" [ref=e1317]:
+                        - img [ref=e1318]
+                    - cell "Yes" [ref=e1320]:
+                      - img "Yes" [ref=e1321]:
+                        - img [ref=e1322]
+                  - row "Monthly API credits No No No $100 with Pro 100, $200 with Pro 200, or $500 with Pro 500.****" [ref=e1324]:
+                    - rowheader "Monthly API credits" [ref=e1325]
+                    - cell "No" [ref=e1326]:
+                      - img "No" [ref=e1327]:
+                        - img [ref=e1328]
+                    - cell "No" [ref=e1330]:
+                      - img "No" [ref=e1331]:
+                        - img [ref=e1332]
+                    - cell "No" [ref=e1334]:
+                      - img "No" [ref=e1335]:
+                        - img [ref=e1336]
+                    - cell "$100 with Pro 100, $200 with Pro 200, or $500 with Pro 500.****" [ref=e1338]:
+                      - generic [ref=e1339]: $100 with Pro 100, $200 with Pro 200, or $500 with Pro 500.****
+                  - row "Skydive No No No Yes" [ref=e1340]:
+                    - rowheader "Skydive" [ref=e1341]
+                    - cell "No" [ref=e1342]:
+                      - img "No" [ref=e1343]:
+                        - img [ref=e1344]
+                    - cell "No" [ref=e1346]:
+                      - img "No" [ref=e1347]:
+                        - img [ref=e1348]
+                    - cell "No" [ref=e1350]:
+                      - img "No" [ref=e1351]:
+                        - img [ref=e1352]
+                    - cell "Yes" [ref=e1354]:
+                      - img "Yes" [ref=e1355]:
+                        - img [ref=e1356]
+              - rowgroup "Privacy" [ref=e1358]:
+                - row "Privacy" [ref=e1359]:
+                  - rowheader "Privacy" [ref=e1360]
+                - row "Content is used to train our models Opt-out available Learn more Opt-out available Learn more Opt-out available Learn more Opt-out available Learn more" [ref=e1362]:
+                  - rowheader "Content is used to train our models" [ref=e1363]
+                  - cell "Opt-out available Learn more" [ref=e1364]:
+                    - generic [ref=e1365]: Opt-out available
+                    - link "Learn more" [ref=e1366] [cursor=pointer]:
+                      - /url: https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance
+                  - cell "Opt-out available Learn more" [ref=e1367]:
+                    - generic [ref=e1368]: Opt-out available
+                    - link "Learn more" [ref=e1369] [cursor=pointer]:
+                      - /url: https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance
+                  - cell "Opt-out available Learn more" [ref=e1370]:
+                    - generic [ref=e1371]: Opt-out available
+                    - link "Learn more" [ref=e1372] [cursor=pointer]:
+                      - /url: https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance
+                  - cell "Opt-out available Learn more" [ref=e1373]:
+                    - generic [ref=e1374]: Opt-out available
+                    - link "Learn more" [ref=e1375] [cursor=pointer]:
+                      - /url: https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance
+        - generic [ref=e1376]:
+          - paragraph [ref=e1377]:
+            - text: "*Usage must be reasonable and comply with our"
+            - link "policies⁠" [ref=e1378] [cursor=pointer]:
+              - /url: https://help.openai.com/en/articles/9793128
+          - paragraph [ref=e1379]: "**Enterprise and Business can purchase credits for more access"
+          - paragraph [ref=e1380]: "***ChatGPT manages a shared context window to understand your request, track the conversation, retrieve relevant information, and generate responses. The portion available for user input is smaller than the total window, as space is also used for system instructions (including tools and personality), memories (if enabled), and internal processing (reviewing information, reasoning, and response generation). The reported space for user input is an approximation and may change dynamically based on features in use and any memory content."
+          - paragraph [ref=e1381]:
+            - text: "****Activation and eligibility requirements apply. First grant is prorated. Unused credits expire at the end of the applicable billing cycle. Annual Business plans receive credits annually. The API credit benefit is subject to change or discontinuation, including credit amounts and future renewals. More information available"
+            - link "here⁠" [ref=e1382] [cursor=pointer]:
+              - /url: https://developers.openai.com/api/docs/guides/chatgpt-api-credits
+            - text: .
+      - generic [ref=e1383]:
+        - generic [ref=e1384]:
+          - paragraph [ref=e1385]
+          - heading "FAQ" [level=2] [ref=e1386]
+        - generic [ref=e1389]:
+          - generic [ref=e1390]:
+            - heading "How does ChatGPT’s pricing work?" [level=3] [ref=e1391]:
+              - button "How does ChatGPT’s pricing work?" [disabled] [expanded] [ref=e1392]:
+                - generic [ref=e1393]: How does ChatGPT’s pricing work?
+                - img [ref=e1394]
+            - generic "How does ChatGPT’s pricing work?" [ref=e1395]:
+              - paragraph [ref=e1398]: The free version of ChatGPT is available to everyone. Paid plans (Go, Plus, Business, and Enterprise) are priced per user per month. We offer monthly plans for Go, Plus and Business and annual plans for Business and Enterprise.
+          - generic [ref=e1399]:
+            - heading "Is ChatGPT free to use?" [level=3] [ref=e1400]:
+              - button "Is ChatGPT free to use?" [ref=e1401] [cursor=pointer]:
+                - generic [ref=e1402]: Is ChatGPT free to use?
+                - img [ref=e1403]
+            - paragraph [ref=e1406]: The free version of ChatGPT is available to everyone. Upgrading to Go, Plus, Business, or Enterprise offers a more powerful experience through more access to additional models and features.
+          - generic [ref=e1407]:
+            - heading "Does OpenAI offer a ChatGPT plan for educational institutions?" [level=3] [ref=e1408]:
+              - button "Does OpenAI offer a ChatGPT plan for educational institutions?" [ref=e1409] [cursor=pointer]:
+                - generic [ref=e1410]: Does OpenAI offer a ChatGPT plan for educational institutions?
+                - img [ref=e1411]
+            - paragraph [ref=e1414]:
+              - text: Yes. We offer
+              - link [ref=e1415] [cursor=pointer]:
+                - /url: https://chatgpt.com/plans/k12-teachers/
+                - text: ChatGPT for Teachers⁠
+              - text: ", a free plan for verified U.S. K–12 educators through June 2027, and"
+              - link [ref=e1416] [cursor=pointer]:
+                - /url: https://chatgpt.com/business/education/
+                - text: ChatGPT Edu⁠
+              - text: ", an affordable plan that lets universities deploy AI across their campus communities. Both plans include enhanced security and privacy controls, with additional administrative features available for schools, districts, and universities."
+              - link [ref=e1417] [cursor=pointer]:
+                - /url: https://chatgpt.com/contact-sales/
+                - text: Contact our team⁠
+              - text: to learn more.
+          - generic [ref=e1418]:
+            - heading "Does OpenAI offer a discount for nonprofits?" [level=3] [ref=e1419]:
+              - button "Does OpenAI offer a discount for nonprofits?" [ref=e1420] [cursor=pointer]:
+                - generic [ref=e1421]: Does OpenAI offer a discount for nonprofits?
+                - img [ref=e1422]
+            - paragraph [ref=e1425]:
+              - text: Yes. Through OpenAI for Nonprofits, nonprofits can now access up to a 75% discount on ChatGPT Business or ChatGPT Enterprise.
+              - link [ref=e1426] [cursor=pointer]:
+                - /url: https://chatgpt.com/contact-sales
+                - text: Contact our sales team⁠
+              - text: to get started.
+          - generic [ref=e1427]:
+            - heading "How many users are supported on each subscription plan?" [level=3] [ref=e1428]:
+              - button "How many users are supported on each subscription plan?" [ref=e1429] [cursor=pointer]:
+                - generic [ref=e1430]: How many users are supported on each subscription plan?
+                - img [ref=e1431]
+            - paragraph [ref=e1434]:
+              - text: Go, Free, and Plus plans are designed to be used by individuals. Business and Enterprise are for businesses. Each Business workspace supports 1–200 seats. Please
+              - link [ref=e1435] [cursor=pointer]:
+                - /url: https://chatgpt.com/contact-sales/
+                - text: contact sales⁠
+              - text: to learn more about our Enterprise plan.
+          - generic [ref=e1436]:
+            - heading "What are my payment options?" [level=3] [ref=e1437]:
+              - button "What are my payment options?" [ref=e1438] [cursor=pointer]:
+                - generic [ref=e1439]: What are my payment options?
+                - img [ref=e1440]
+            - paragraph [ref=e1443]:
+              - text: You can purchase ChatGPT Go, Plus, Pro, or Business with any major credit card. For ChatGPT Enterprise, please
+              - link [ref=e1444] [cursor=pointer]:
+                - /url: https://chatgpt.com/contact-sales/
+                - text: contact sales⁠
+              - text: for alternative payment options such as invoicing.
+          - generic [ref=e1445]:
+            - heading "How secure is ChatGPT?" [level=3] [ref=e1446]:
+              - button "How secure is ChatGPT?" [ref=e1447] [cursor=pointer]:
+                - generic [ref=e1448]: How secure is ChatGPT?
+                - img [ref=e1449]
+            - paragraph [ref=e1452]:
+              - text: All data is encrypted in transit (TLS 1.2). Data at rest is encrypted at rest (AES-256), and strict access controls are used to limit who can access data. Our security team has an on-call rotation that has 24/7/365 coverage and is paged in case of any potential security incident. We offer a
+              - link [ref=e1453] [cursor=pointer]:
+                - /url: https://openai.com/index/bug-bounty-program/
+                - text: Bug Bounty Program⁠
+              - text: for responsible disclosure of vulnerabilities discovered on our platform and products. Please visit our
+              - link [ref=e1454] [cursor=pointer]:
+                - /url: https://trust.openai.com/
+                - text: Trust Portal⁠
+              - text: for more details.
+          - generic [ref=e1455]:
+            - heading "How does ChatGPT use my data?" [level=3] [ref=e1456]:
+              - button "How does ChatGPT use my data?" [ref=e1457] [cursor=pointer]:
+                - generic [ref=e1458]: How does ChatGPT use my data?
+                - img [ref=e1459]
+            - paragraph [ref=e1462]:
+              - text: We give you control over your data. Read more about
+              - link [ref=e1463] [cursor=pointer]:
+                - /url: https://openai.com/policies/how-your-data-is-used-to-improve-model-performance/
+                - text: how your data is used⁠
+              - text: and our
+              - link [ref=e1464] [cursor=pointer]:
+                - /url: https://openai.com/enterprise-privacy/
+                - text: Enterprise privacy⁠
+              - text: .
+          - generic [ref=e1465]:
+            - heading "Can I give ChatGPT as a gift?" [level=3] [ref=e1466]:
+              - button "Can I give ChatGPT as a gift?" [ref=e1467] [cursor=pointer]:
+                - generic [ref=e1468]: Can I give ChatGPT as a gift?
+                - img [ref=e1469]
+            - paragraph [ref=e1472]:
+              - text: Yes. Choose an amount to give toward a ChatGPT subscription or credits. You can
+              - link [ref=e1473] [cursor=pointer]:
+                - /url: https://openai.launchgiftcards.com?purchaseAttemptId=SignedOutPricingPage
+                - text: send a digital gift card⁠
+              - text: or buy a physical card at participating stores. Currently, gift cards are only available in the United States.
+              - link [ref=e1474] [cursor=pointer]:
+                - /url: https://help.openai.com/giftcards
+                - text: Learn more⁠
+              - text: .
+  - contentinfo [ref=e1475]:
+    - generic [ref=e1476]:
+      - generic [ref=e1477]:
+        - link "ChatGPT home" [ref=e1479] [cursor=pointer]:
+          - /url: /
+          - img [ref=e1480]
+        - generic [ref=e1482]:
+          - heading "OpenAI" [level=2] [ref=e1483]
+          - list [ref=e1484]:
+            - listitem [ref=e1485]:
+              - link "Research" [ref=e1486] [cursor=pointer]:
+                - /url: https://openai.com/research/
+            - listitem [ref=e1487]:
+              - link "Safety" [ref=e1488] [cursor=pointer]:
+                - /url: https://openai.com/safety/
+            - listitem [ref=e1489]:
+              - link "API" [ref=e1490] [cursor=pointer]:
+                - /url: https://openai.com/api/
+            - listitem [ref=e1491]:
+              - link "News" [ref=e1492] [cursor=pointer]:
+                - /url: https://openai.com/news/
+        - generic [ref=e1493]:
+          - heading "Terms & Policies" [level=2] [ref=e1494]
+          - list [ref=e1495]:
+            - listitem [ref=e1496]:
+              - link "Terms of Use" [ref=e1497] [cursor=pointer]:
+                - /url: https://openai.com/policies/row-terms-of-use/
+            - listitem [ref=e1498]:
+              - link "Privacy Policy" [ref=e1499] [cursor=pointer]:
+                - /url: https://openai.com/policies/privacy-policy/
+            - listitem [ref=e1500]:
+              - link "Usage Policy" [ref=e1501] [cursor=pointer]:
+                - /url: https://openai.com/policies/usage-policies/
+            - listitem [ref=e1502]:
+              - link "Other policies" [ref=e1503] [cursor=pointer]:
+                - /url: https://openai.com/policies/
+      - generic [ref=e1504]:
+        - generic [ref=e1505]:
+          - text: OpenAI © 2015–2026
+          - link "Your privacy choices" [ref=e1507] [cursor=pointer]:
+            - /url: /privacy?returnTo=%2Fpricing%2F
+        - generic [ref=e1508]:
+          - generic [ref=e1509]:
+            - link "X" [ref=e1510] [cursor=pointer]:
+              - /url: https://x.com/chatgpt
+              - img [ref=e1511]
+            - link "YouTube" [ref=e1513] [cursor=pointer]:
+              - /url: https://www.youtube.com/OpenAI
+              - img [ref=e1514]
+            - link "LinkedIn" [ref=e1516] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/openai/
+              - img [ref=e1517]
+            - link "GitHub" [ref=e1519] [cursor=pointer]:
+              - /url: https://github.com/openai
+              - img [ref=e1520]
+            - link "Instagram" [ref=e1522] [cursor=pointer]:
+              - /url: https://www.instagram.com/chatgpt/
+              - img [ref=e1523]
+            - link "TikTok" [ref=e1525] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@chatgpt
+              - img [ref=e1526]
+          - button "Select language" [ref=e1529] [cursor=pointer]:
+            - img [ref=e1530]
+            - generic [ref=e1532]:
+              - text: English
+              - generic [ref=e1533]: United States
