@@ -53,7 +53,7 @@
     "watch_out": "The free version has usage limits, and the cheapest paid plan (Google AI Plus) costs $4.99 a month.",
     "watch_out_source": "https://gemini.google/subscriptions/",
     "link": "https://gemini.google/subscriptions/",
-    "last_checked": "2026-12-08"
+    "last_checked": "2026-12-22"
   },
   {
     "id": "grok",
@@ -71,7 +71,7 @@
     "watch_out": "The free plan has limited use; the cheapest paid plan (Plus) costs $8 a month, and the Premium plan costs $30 a month.",
     "watch_out_source": "https://grok.com/pricing",
     "link": "https://grok.com/product/grok",
-    "last_checked": "2026-12-08"
+    "last_checked": "2026-12-22"
   },
   {
     "id": "perplexity",
@@ -90,7 +90,7 @@
     "watch_out": "The free plan is only good for limited daily use; the cheapest paid plan (Pro) costs $17 a month when you pay for a year.",
     "watch_out_source": "https://www.perplexity.ai/hub/pricing",
     "link": "https://www.perplexity.ai/pro",
-    "last_checked": "2026-12-08"
+    "last_checked": "2026-12-22"
   },
   {
     "id": "llama",
@@ -107,7 +107,7 @@
     "good_for": "Free, powerful AI you can download and run on your own computer or through Meta's own apps.",
     "watch_out": "You have to set it up yourself or use someone else's app to talk to it.",
     "link": "https://dev.meta.ai/llama/",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-22",
     "watch_out_source": "https://dev.meta.ai/llama/"
   },
   {
@@ -125,7 +125,7 @@
     "good_for": "A fast, free chatbot made in Europe that answers questions, searches the web, and even makes images.",
     "watch_out": "The free plan has limited messages and web searches, and the paid Pro plan costs $14.99 a month.",
     "link": "https://mistral.ai/pricing/",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-22",
     "watch_out_source": "https://mistral.ai/pricing/"
   },
   {
@@ -143,7 +143,7 @@
     "good_for": "A free AI chat assistant that is strong in many languages and can also generate images.",
     "watch_out": "Running its biggest versions on your own computer needs serious hardware.",
     "link": "https://qwen.ai/",
-    "last_checked": "2026-12-08"
+    "last_checked": "2026-12-22"
   },
   {
     "id": "midjourney",
@@ -160,7 +160,7 @@
     "good_for": "Beautiful AI pictures and art that look great, made by typing a simple description.",
     "watch_out": "There is no free plan and your pictures are public unless you pay more.",
     "link": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-22",
     "watch_out_source": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans"
   },
   {
@@ -178,7 +178,7 @@
     "good_for": "Free AI picture-making that runs on your own computer with no subscription and no picture limits.",
     "watch_out": "You have to install it yourself and your computer needs a good graphics card.",
     "link": "https://stability.ai/news-updates/introducing-stable-diffusion-3-5",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-22",
     "watch_out_source": "https://stability.ai/news-updates/introducing-stable-diffusion-3-5"
   },
   {
@@ -3482,7 +3482,7 @@
     "good_for": "Build a team of AI helpers for research, content and sales work by describing the job in plain English. They can run on a schedule. A free version you set up and run yourself is also available.",
     "watch_out": "The cloud Pro plan needs a card to start the 7-day trial, then costs $50/month, and scheduled runs spend from a credit wallet with a cap you set for each helper. The free version you run yourself is open source and needs your own AI model keys.",
     "link": "https://agpt.co/",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-22",
     "watch_out_source": "https://agpt.co/pricing/"
   },
   {
@@ -3500,7 +3500,7 @@
     "good_for": "A free app that installs and manages popular AI image tools such as ComfyUI, Fooocus and Forge with one click, and lets you browse and download models from CivitAI and Hugging Face.",
     "watch_out": "It sets up other image tools rather than being one itself, and you download the image models separately. Paid supporter plans add cloud extras and early builds; the $5/month Supporter plan includes 4,000 credits.",
     "link": "https://lykos.ai/",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-22",
     "watch_out_source": "https://lykos.ai/membership"
   },
   {
@@ -3518,7 +3518,7 @@
     "good_for": "A free desktop app that turns a plain-English description into a working web app on your own computer, using the AI model you choose. No sign-up is needed to download it.",
     "watch_out": "You bring your own AI access, such as an API key (a paid access code from an AI company), a ChatGPT subscription or a free local model. The free plan's built-in agent mode is limited to 20 messages a day; the fuller Pro Agent mode with its own AI credits comes with Pro at $20/month.",
     "link": "https://www.dyad.sh/",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-22",
     "watch_out_source": "https://www.dyad.sh/pro"
   },
   {
@@ -3536,7 +3536,7 @@
     "good_for": "Free web tools to remove backgrounds, erase unwanted objects, upscale pictures 2x, relight photos and remove text.",
     "watch_out": "The free plan allows 20 uses per 24 hours on background removal, upscaling, cleanup and relight, and 50 on text remover. Text-to-image, extending photos (Uncrop) and background replacement need Pro at $15/month, which also adds high-resolution output and 16x upscaling.",
     "link": "https://clipdrop.co/",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-22",
     "watch_out_source": "https://clipdrop.co/pricing"
   },
   {
@@ -3548,13 +3548,13 @@
     ],
     "open_weights": false,
     "free_tier": true,
-    "price_from": "Free (Plus $2.49/month, or $1.99/month billed yearly)",
+    "price_from": "Free (Plus $2.49/month; $1.99/month billed yearly)",
     "skill_level": "easy",
     "runs_on_your_computer": false,
     "good_for": "Edit photos and make AI images in your web browser. The Plus plan removes ads, allows unlimited saves and includes 80 AI credits each month.",
     "watch_out": "The free version shows ads. Plus removes them and adds 80 monthly AI credits, which cover about 80 fast AI images or about 16 higher-quality ones. Unlimited fast image generations (fair use applies) need the Ultra plan, which starts at $24.99/month.",
     "link": "https://pixlr.com/",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-22",
     "watch_out_source": "https://pixlr.com/pricing/"
   },
   {
@@ -3567,13 +3567,13 @@
     ],
     "open_weights": false,
     "free_tier": false,
-    "price_from": "$13/month (Basic)",
+    "price_from": "$13/month (Basic; $9/month billed annually)",
     "skill_level": "easy",
     "runs_on_your_computer": false,
     "good_for": "Turn text or pictures into short AI videos and images. The Basic plan includes character-to-video, talking avatars, 4K video upscaling and watermark-free results.",
     "watch_out": "Basic includes 600 credits a month, which the page says is about 85 videos or 150 images. Unlimited \"Relax\" generations on supported models start with the Standard plan at $42/month.",
     "link": "https://www.domoai.app/",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-22",
     "watch_out_source": "https://www.domoai.app/pricing"
   },
   {
@@ -3590,9 +3590,9 @@
     "skill_level": "medium",
     "runs_on_your_computer": false,
     "good_for": "One subscription for AI image, video, music and voice generation with many leading models, pro editing tools, a shared canvas for workflows called Spaces, and a stock library with a commercial AI license.",
-    "watch_out": "Monthly Premium includes 20,000 credits a month. Plus at $45/month ($33.75/month billed annually) gives 45,000 credits a month and adds Relax mode, which makes pictures and videos on selected models without using credits, though it can be slower. Prices exclude VAT and local taxes.",
+    "watch_out": "Monthly Premium includes 20,000 credits a month. Plus at $45/month ($33.75/month billed annually) gives 45,000 credits a month, and Pro at $110/month ($82.50/month billed annually) gives 112,500. Every plan lists Relax mode, which makes pictures and videos on selected models without using credits. Prices exclude VAT and local taxes.",
     "link": "https://www.magnific.com/pricing",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-22",
     "watch_out_source": "https://www.magnific.com/pricing"
   },
   {
@@ -3628,7 +3628,7 @@
     "good_for": "Make talking videos from a photo or one of 100+ stock avatars by typing a script. Lite includes 10 minutes of video a month and fast processing.",
     "watch_out": "Lite videos carry a D-ID watermark, and the commercial use license starts on Pro at $29/month. A free 14-day trial gives 3 minutes of video.",
     "link": "https://www.d-id.com/",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-22",
     "watch_out_source": "https://www.d-id.com/pricing/studio/"
   },
   {
@@ -3682,7 +3682,7 @@
     "good_for": "Lightricks' downloadable AI video models (the newest is LTX-2.5) that make video with synchronized sound from text or pictures, and also work inside the free ComfyUI tool.",
     "watch_out": "Setup is done from the command line and the model download is roughly 66 GiB. You must accept the model terms on Hugging Face to download it. The code is open source, but the models have their own license, so read its terms before business use.",
     "link": "https://github.com/Lightricks/LTX-2",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-22",
     "watch_out_source": "https://github.com/Lightricks/LTX-2"
   },
   {
@@ -3701,7 +3701,7 @@
     "good_for": "An open-source research assistant you run yourself: it searches the web and your own documents with the AI model you choose, then writes a report with citations.",
     "watch_out": "Setup means installing Docker (a free tool that runs apps in sealed boxes) and pasting a command from the README, which also starts a local AI model and a private search tool. Web searches still go out to the internet, and if you connect a cloud AI model instead of a local one, your questions go to that provider.",
     "link": "https://github.com/LearningCircuit/local-deep-research",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-22",
     "watch_out_source": "https://github.com/LearningCircuit/local-deep-research"
   },
   {
@@ -3755,7 +3755,7 @@
     "good_for": "A free music model you play like an instrument on your Mac: hold a note or chord and it generates a matching ensemble, or type a description to make a playable sound. It comes as standalone apps and a plugin for music software.",
     "watch_out": "Real-time playing needs an Apple Silicon Mac. The small model runs on any, including MacBook Air; the larger one needs an M3 Pro or M2 Max or better. Model files download on first launch (about 450MB small, 2.5GB base).",
     "link": "https://magenta.withgoogle.com/mrt2",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-22",
     "watch_out_source": "https://magenta.withgoogle.com/mrt2"
   },
   {
@@ -3773,7 +3773,7 @@
     "good_for": "An open-source AI coding workspace where you pick the AI model for each prompt, from 22+ providers, and build complete web apps in your browser.",
     "watch_out": "You add your own AI provider keys (paid access codes from AI companies) or a local model. Ready-made desktop installers for Windows, Mac (Apple Silicon only) and Linux are on the releases page; otherwise it is a developer setup with Node.js and pnpm or Docker. One part it relies on (WebContainers) has separate commercial terms for large business use. The makers say they now only do bug fixes and upkeep, with no new features planned.",
     "link": "https://github.com/stackblitz-labs/bolt.diy",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-22",
     "watch_out_source": "https://github.com/stackblitz-labs/bolt.diy"
   },
   {
