@@ -1,0 +1,367 @@
+[
+  {
+    "id": "flux",
+    "name": "Flux",
+    "company": "Black Forest Labs",
+    "categories": [
+      "image"
+    ],
+    "open_weights": true,
+    "free_tier": true,
+    "price_from": "Free (open weights); usage-based API pricing",
+    "skill_level": "medium",
+    "runs_on_your_computer": true,
+    "good_for": "It makes very detailed pictures from a short written description, like posters, art, or product mockups.",
+    "watch_out": "Setting it up on your own computer takes some technical steps and a strong graphics card.",
+    "link": "https://bfl.ai",
+    "last_checked": "2026-12-23",
+    "watch_out_source": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"
+  },
+  {
+    "id": "elevenlabs",
+    "name": "ElevenLabs",
+    "company": "ElevenLabs",
+    "categories": [
+      "voice"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "$6/month ($5/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "It turns your written words into natural-sounding spoken audio, great for videos, podcasts, or audiobooks.",
+    "watch_out": "The free plan is small, so you will hit the monthly limit quickly if you make lots of audio.",
+    "link": "https://elevenlabs.io/pricing",
+    "last_checked": "2026-12-23",
+    "watch_out_source": "https://elevenlabs.io/pricing"
+  },
+  {
+    "id": "viggle",
+    "name": "Viggle",
+    "company": "WarpEngine Canada Inc.",
+    "categories": [
+      "video"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (Pro $9.99/month; $7.99/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Swap any character into trending clips, or turn a phone video into motion for your own character, to make memes and short social videos. The free plan gives free credits that refresh every day.",
+    "watch_out": "Free allows one video at a time and keeps your files for 7 days. Pro at $9.99/month adds 80 credits a month, no watermark and permanent storage; using every model, including Seedance, needs the Pro Plus plan at $19.99/month.",
+    "link": "https://viggle.ai/",
+    "last_checked": "2026-12-23",
+    "watch_out_source": "https://viggle.ai/pricing"
+  },
+  {
+    "id": "klangio",
+    "name": "Klangio",
+    "company": "Klangio GmbH",
+    "categories": [
+      "music"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (Pro $19.99/month; $8.33/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Turn recordings into sheet music: upload audio or a YouTube link and get notes, tabs or MIDI. The free plan transcribes demos of up to 30 seconds.",
+    "watch_out": "Pro allows 50 transcriptions a month of up to 15 minutes each, with PDF, MIDI, Guitar Pro and MusicXML downloads. The Ultimate plan ($29.99/month, or $12.50/month billed annually) adds the plugin for music software and every transcription mode.",
+    "link": "https://klang.io/",
+    "last_checked": "2026-12-23",
+    "watch_out_source": "https://klang.io/pricing/"
+  },
+  {
+    "id": "google-flow",
+    "name": "Google Flow",
+    "company": "Google LLC",
+    "categories": [
+      "video",
+      "image"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (paid plans from $4.99/month via Google AI Plus)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Google's AI studio for making videos and images: text to video, frames to video and image generation with models such as Veo and Nano Banana, free to try with a Google account.",
+    "watch_out": "You must be 18 or older. The free plan gives 50 credits a day. 1080p video upscaling and higher limits start with Google AI Plus at $4.99/month; prices vary by market.",
+    "link": "https://flow.google.com/about",
+    "last_checked": "2026-12-23",
+    "watch_out_source": "https://flow.google.com/about"
+  },
+  {
+    "id": "base44",
+    "name": "Base44",
+    "company": "Wix.com Ltd.",
+    "categories": [
+      "code"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (Starter $20/month; $16/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Describe the app you want in plain language and Base44 builds it with a database, sign-in and a visual editor. The free plan allows up to 5 apps.",
+    "watch_out": "Free includes 25 message credits a month. Starter at $20/month gives 100 message credits and lets you connect your own domain.",
+    "link": "https://base44.com/",
+    "last_checked": "2026-12-23",
+    "watch_out_source": "https://base44.com/pricing"
+  },
+  {
+    "id": "chatbox",
+    "name": "Chatbox AI",
+    "company": "Mediocre, LLC",
+    "categories": [
+      "chat"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (Lite plan $3.99/month; $3.50/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": true,
+    "good_for": "One app on desktop, mobile and the web for chatting with GPT, Claude, Gemini, Grok, DeepSeek and more, either with your own API keys (paid access codes from the AI companies) or with Chatbox's own plans.",
+    "watch_out": "The free plan gives 10,000 compute points a day, standard models only, and Work Mode (the agent feature) as a trial only. The advanced models need the Pro plan at $19.99/month on monthly billing; Lite at $3.99/month gives a bigger point allowance.",
+    "link": "https://chatboxai.app/en",
+    "last_checked": "2026-12-23",
+    "watch_out_source": "https://chatboxai.app/en/pricing"
+  },
+  {
+    "id": "lobehub",
+    "name": "LobeHub",
+    "company": "LobeHub LLC",
+    "categories": [
+      "chat",
+      "agents"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (Plus plan $20/month; $18/month billed yearly)",
+    "skill_level": "easy",
+    "runs_on_your_computer": true,
+    "good_for": "Chat with many AI models and organise your own team of AI agents in one place. The free plan gives one-time trial credits, and there are desktop apps for Mac, Windows and Linux plus iPhone and Android apps.",
+    "watch_out": "The free plan covers standard models only, with one-time trial credits (about 50 agent tasks) and 15 MB of file storage. Advanced models need a paid plan, starting with Plus at $20/month on monthly billing.",
+    "link": "https://lobehub.com/",
+    "last_checked": "2026-12-23",
+    "watch_out_source": "https://lobehub.com/pricing"
+  },
+  {
+    "id": "anara",
+    "name": "Anara",
+    "company": "Anara Labs, Inc.",
+    "categories": [
+      "search"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (Plus plan $10/month; $8/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "Search the scientific literature, then ask questions across your own uploaded papers and files and get answers that point to the exact passage they came from.",
+    "watch_out": "The free plan has limited AI usage and uploads (20MB or 120 pages per upload). Deep Search for multi-step research needs the Max 5x plan at $100/month on monthly billing.",
+    "watch_out_source": "https://anara.com/pricing",
+    "link": "https://anara.com/",
+    "last_checked": "2026-12-23"
+  },
+  {
+    "id": "brave-search",
+    "name": "Brave Search (Ask Brave)",
+    "company": "Brave Software, Inc.",
+    "categories": [
+      "search"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (ad-free Search Premium $3/month; $2.50/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "A private search engine built on its own index. It puts AI answers that cite their sources at the top of results, and Ask Brave gives a chat-style answer with supporting websites and videos, then lets you ask follow-up questions.",
+    "watch_out": "Free searches show private ads. Search Premium, the paid ad-free option, is only available in the Brave browser.",
+    "watch_out_source": "https://search.brave.com/help/premium",
+    "link": "https://search.brave.com/",
+    "last_checked": "2026-12-23"
+  },
+  {
+    "id": "ecosia",
+    "name": "Ecosia",
+    "company": "Ecosia GmbH",
+    "categories": [
+      "search",
+      "chat"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "Free (AI Chat Starter plan $7.99/month, Pro plan $14.99/month)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "A search engine that uses all its profits for climate action and has an AI Chat tab next to web results. Ecosia says its small AI models give accurate answers from reliable sources and that your chats are never used to train AI models.",
+    "watch_out": "The free plan asks you to create an Ecosia account and has daily limits on file uploads and Think longer mode. Unlimited AI Chat messages need the Starter plan at $7.99/month.",
+    "watch_out_source": "https://www.ecosia.org/pricing",
+    "link": "https://www.ecosia.org/",
+    "last_checked": "2026-12-23"
+  },
+  {
+    "id": "suno",
+    "name": "Suno",
+    "company": "Suno",
+    "categories": [
+      "music"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "$10/month ($8/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "It turns a few words about a style or theme into a full song with music and singing.",
+    "watch_out": "Songs made on the free plan cannot be used for business or sold.",
+    "link": "https://suno.com/pricing",
+    "last_checked": "2026-12-23",
+    "watch_out_source": "https://suno.com/pricing"
+  },
+  {
+    "id": "runway",
+    "name": "Runway",
+    "company": "Runway",
+    "categories": [
+      "video"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "$15/month ($12/month billed annually)",
+    "skill_level": "easy",
+    "runs_on_your_computer": false,
+    "good_for": "It turns your words or photos into short video clips for ads, social posts, or creative projects.",
+    "watch_out": "You spend credits for each second of video, so longer videos use them up fast.",
+    "link": "https://runway.com/pricing",
+    "last_checked": "2026-12-23",
+    "watch_out_source": "https://runway.com/pricing"
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor",
+    "company": "Anysphere",
+    "categories": [
+      "code",
+      "agents"
+    ],
+    "open_weights": false,
+    "free_tier": true,
+    "price_from": "$8/month",
+    "skill_level": "easy",
+    "runs_on_your_computer": true,
+    "good_for": "It is an app where an AI assistant helps you write, fix, and explain code right in your editor.",
+    "watch_out": "Cursor is now sold as Grok Build, and its pricing page sends you to Grok's site. The free plan has limited requests, and on the $30 Premium plan and above, other companies' models are billed separately.",
+    "link": "https://cursor.com/pricing",
+    "last_checked": "2026-12-23",
+    "watch_out_source": "https://grok.com/pricing"
+  },
+  {
+    "categories": [
+      "voice"
+    ],
+    "company": "OpenAI",
+    "free_tier": true,
+    "good_for": "It turns spoken audio into written text, great for transcribing meetings, lectures, or video subtitles. It understands dozens of languages.",
+    "id": "whisper",
+    "last_checked": "2026-12-23",
+    "link": "https://github.com/openai/whisper",
+    "name": "Whisper",
+    "open_weights": true,
+    "price_from": "Free",
+    "runs_on_your_computer": true,
+    "skill_level": "medium",
+    "watch_out": "You have to install it yourself with some command-line steps, and it needs a decent computer to run well.",
+    "watch_out_source": "https://github.com/openai/whisper"
+  },
+  {
+    "categories": [
+      "video"
+    ],
+    "company": "Google",
+    "free_tier": true,
+    "good_for": "Google's top video maker; it turns words or photos into sharp, cinematic video clips, even with matching sound.",
+    "id": "veo",
+    "last_checked": "2026-12-23",
+    "link": "https://flow.google.com/about",
+    "name": "Veo",
+    "open_weights": false,
+    "price_from": "$4.99/month (Google AI Plus)",
+    "runs_on_your_computer": false,
+    "skill_level": "medium",
+    "watch_out": "The free plan gives you 50 Google Flow credits a day, and each video uses credits; the cheapest paid plan (Google AI Plus) costs $4.99 a month, and prices may vary by country.",
+    "watch_out_source": "https://flow.google.com/about"
+  },
+  {
+    "categories": [
+      "video"
+    ],
+    "company": "Pika Labs",
+    "free_tier": false,
+    "good_for": "It turns your words or photos into short, fun video clips with playful effects like melting or exploding objects.",
+    "id": "pika",
+    "last_checked": "2026-12-23",
+    "link": "https://pika.art",
+    "name": "Pika",
+    "open_weights": false,
+    "price_from": "$10/month ($8/month billed annually)",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "The free plan works through credit packs and has no commercial license. The cheapest paid plan (Starter) costs $10 a month, or $8 a month if you pay for a year.",
+    "watch_out_source": "https://pika.art/pricing"
+  },
+  {
+    "categories": [
+      "video"
+    ],
+    "company": "Kuaishou",
+    "free_tier": true,
+    "good_for": "It turns words or photos into smooth, realistic-looking video clips, and the free Basic plan lets you try it.",
+    "id": "kling",
+    "last_checked": "2026-12-23",
+    "link": "https://kling.ai/app/membership/membership-plan",
+    "name": "Kling",
+    "open_weights": false,
+    "price_from": "$10/month",
+    "runs_on_your_computer": false,
+    "skill_level": "easy",
+    "watch_out": "The free Basic plan has a watermark and no commercial use; paid plans start at $10 a month.",
+    "watch_out_source": "https://kling.ai/app/membership/membership-plan"
+  },
+  {
+    "categories": [
+      "code",
+      "agents"
+    ],
+    "company": "Cognition",
+    "free_tier": true,
+    "good_for": "An AI software engineer that can plan, write, and test code for whole projects on its own in the cloud.",
+    "id": "devin",
+    "last_checked": "2026-12-23",
+    "link": "https://devin.ai",
+    "name": "Devin",
+    "open_weights": false,
+    "price_from": "Free (Pro plan $20/month)",
+    "runs_on_your_computer": false,
+    "skill_level": "medium",
+    "watch_out": "The free plan only gives you a light quota; the $20 Pro plan has higher limits, and extra use is charged at API prices, so heavy use can cost more than $20.",
+    "watch_out_source": "https://devin.ai/pricing"
+  },
+  {
+    "categories": [
+      "code"
+    ],
+    "company": "GitHub",
+    "free_tier": true,
+    "good_for": "It suggests code as you type right inside your editor, and it can explain code and help fix bugs.",
+    "id": "github-copilot",
+    "last_checked": "2026-12-23",
+    "link": "https://github.com/features/copilot",
+    "name": "GitHub Copilot",
+    "open_weights": false,
+    "price_from": "Free (Pro plan $10/month)",
+    "runs_on_your_computer": true,
+    "skill_level": "easy",
+    "watch_out": "The free plan only includes a limited number of completions and chats each month.",
+    "watch_out_source": "https://github.com/features/copilot/plans"
+  }
+]
