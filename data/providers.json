@@ -1971,7 +1971,7 @@
     "good_for": "Splitting a song into karaoke (no vocals) and acapella (isolated vocals) tracks; also key, BPM, pitch and cutter tools",
     "watch_out": "Free use is capped at 10 minutes of audio a day and 8-minute files; a membership raises that to 300 minutes a day (500 on the yearly plan) and 25-minute files",
     "link": "https://vocalremover.org",
-    "last_checked": "2026-12-15",
+    "last_checked": "2026-12-29",
     "watch_out_source": "https://vocalremover.org/next/pricing"
   },
   {
@@ -1989,7 +1989,7 @@
     "good_for": "Search API built for AI agents — fast results with source citations",
     "watch_out": "Tavily is built for developers: you get an API key and connect it to your own app. The free plan gives 1,000 credits a month with no credit card, and extra use on Pay As You Go costs $0.008 per credit.",
     "link": "https://www.tavily.com/",
-    "last_checked": "2026-12-15",
+    "last_checked": "2026-12-29",
     "watch_out_source": "https://www.tavily.com/pricing"
   },
   {
@@ -2008,7 +2008,7 @@
     "good_for": "A free, open-source AI assistant on your own computer (desktop app or command line) that does tasks for you - coding, research, writing and automation",
     "watch_out": "You connect your own AI model - a local model on your computer, an API key, or an existing Claude or ChatGPT subscription - and that model's costs are separate from goose",
     "link": "https://goose-docs.ai",
-    "last_checked": "2026-12-15",
+    "last_checked": "2026-12-29",
     "watch_out_source": "https://goose-docs.ai/docs/getting-started/providers"
   },
   {
@@ -2027,7 +2027,7 @@
     "good_for": "Agentic AI code review on pull requests — rules system, pre-PR checks, analytics",
     "watch_out": "$30/month buys 2,000 credits (about 19 reviews a month); extra reviews cost $0.015 per credit, up to a limit you set. 14-day free trial, no card needed; no permanent free plan, but qualified open-source projects can apply for free access",
     "link": "https://www.qodo.ai",
-    "last_checked": "2026-12-15",
+    "last_checked": "2026-12-29",
     "watch_out_source": "https://www.qodo.ai/pricing/"
   },
   {
@@ -2045,7 +2045,7 @@
     "good_for": "An app that quietly remembers what you work on across your computer so you can ask AI about it later - recaps, meeting prep, finding past work",
     "watch_out": "No free plan (the 7-day trial needs a card); it builds its memory by capturing across your apps and websites, so check its privacy settings",
     "link": "https://pieces.app",
-    "last_checked": "2026-12-15",
+    "last_checked": "2026-12-29",
     "watch_out_source": "https://pieces.app/pricing"
   },
   {
@@ -2064,7 +2064,7 @@
     "good_for": "Trying thousands of AI models (images, video, speech, music, chat) from one account, in a browser playground or through code",
     "watch_out": "Built for developers and billed per use, so running models costs money. Some select models run free at first, then you are asked to set up billing.",
     "link": "https://replicate.com",
-    "last_checked": "2026-12-15",
+    "last_checked": "2026-12-29",
     "watch_out_source": "https://replicate.com/docs/topics/billing"
   },
   {
@@ -2101,7 +2101,7 @@
     "good_for": "AI text-to-music with commercial licensing and distribution to Spotify, Apple Music and YouTube Music",
     "watch_out": "The Personal plan gives you 2,500 credits a month, and the free plan is for non-commercial use only, with 1 download per day.",
     "link": "https://www.loudly.com/music/pricing",
-    "last_checked": "2026-12-15",
+    "last_checked": "2026-12-29",
     "watch_out_source": "https://www.loudly.com/music/pricing"
   },
   {
@@ -2119,7 +2119,7 @@
     "good_for": "Making and releasing original AI songs with full commercial rights, even with no music experience",
     "watch_out": "The free plan lets you save 25 songs but has no downloads and no commercial use, while the Creator plan includes 25 WAV downloads per month.",
     "link": "https://boomy.com/pricing",
-    "last_checked": "2026-12-15",
+    "last_checked": "2026-12-29",
     "watch_out_source": "https://boomy.com/pricing"
   },
   {
@@ -2155,7 +2155,7 @@
     "good_for": "AI search with an AI writer, instant summarizer and document analysis",
     "watch_out": "iAsk calls itself a free AI search engine. Its pricing page now just sends you to the home page, so we could not confirm what the Pro plan costs.",
     "link": "https://iask.ai/",
-    "last_checked": "2026-12-15",
+    "last_checked": "2026-12-29",
     "watch_out_source": "https://iask.ai/"
   },
   {
@@ -2174,7 +2174,7 @@
     "good_for": "Generating and editing images with multiple AI models (Flux, GPT Image, Nano Banana); video generation on Pro",
     "watch_out": "Basic: 1,000 credits/month; free-plan images are public with no commercial use",
     "link": "https://www.recraft.ai/pricing",
-    "last_checked": "2026-12-15",
+    "last_checked": "2026-12-29",
     "watch_out_source": "https://www.recraft.ai/pricing"
   },
   {
@@ -2258,7 +2258,7 @@
     "free_tier": true,
     "good_for": "Ad-free conversational answers and visual search results with a privacy-first, no-tracking positioning.",
     "id": "andi",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-29",
     "link": "https://andisearch.com",
     "name": "Andi",
     "open_weights": false,
@@ -2294,7 +2294,7 @@
     "free_tier": true,
     "good_for": "Evidence-backed answers and AI summaries drawn directly from peer-reviewed papers, with more usage on the paid plans.",
     "id": "consensus",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-29",
     "link": "https://consensus.app",
     "name": "Consensus",
     "open_weights": false,
@@ -2312,7 +2312,7 @@
     "free_tier": true,
     "good_for": "Self-hosted autonomous deep-research agents that aggregate 20+ web sources into cited reports on your own machine.",
     "id": "gpt-researcher",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-29",
     "link": "https://github.com/assafelovic/gpt-researcher",
     "name": "GPT Researcher",
     "open_weights": false,
@@ -2331,7 +2331,7 @@
     "free_tier": false,
     "good_for": "AI singing voices from your melody and lyrics, voice cloning, and AI instruments that work alongside music-making software.",
     "id": "ace-studio",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-29",
     "link": "https://acestudio.ai/",
     "name": "ACE Studio",
     "open_weights": false,
@@ -2349,7 +2349,7 @@
     "free_tier": true,
     "good_for": "Natural-sounding text-to-speech and voice cloning from as little as 10 seconds of audio, in 30+ languages; the company also shares downloadable models you can run yourself.",
     "id": "fish-audio",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-29",
     "link": "https://fish.audio/plan/",
     "name": "Fish Audio",
     "open_weights": true,
@@ -2385,14 +2385,14 @@
     "free_tier": true,
     "good_for": "Free, expressive text-to-speech you can run yourself, with emotion tags (like laughing or sighing) and voice cloning from a short sample.",
     "id": "orpheus-tts",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-29",
     "link": "https://github.com/canopyai/Orpheus-TTS",
     "name": "Orpheus TTS",
     "open_weights": true,
     "price_from": "Free",
     "runs_on_your_computer": true,
     "skill_level": "hard",
-    "watch_out": "There is no app to click: you install it with Python commands and run it as code. The main models are English; other languages are only a research preview.",
+    "watch_out": "There is no app to click: you install it with Python commands and run it as code. The main models are English; other languages are only a research preview. The project has not been updated since December 2025.",
     "watch_out_source": "https://github.com/canopyai/Orpheus-TTS"
   },
   {
@@ -2439,14 +2439,14 @@
     "free_tier": true,
     "good_for": "Running open Stable Diffusion checkpoints locally: txt2img, img2img, inpainting, LoRAs, extensions.",
     "id": "automatic1111",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-29",
     "link": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
     "name": "AUTOMATIC1111 Stable Diffusion WebUI",
     "open_weights": true,
     "price_from": "Free",
     "runs_on_your_computer": true,
     "skill_level": "hard",
-    "watch_out": "You must install Python and git first; the guide lists support for 4GB video cards (some reports of 2GB working).",
+    "watch_out": "You must install Python and git first; the guide lists support for 4GB video cards (some reports of 2GB working). The main version has not been updated since July 2024.",
     "watch_out_source": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
   },
   {
@@ -2457,7 +2457,7 @@
     "free_tier": true,
     "good_for": "Simple, offline text-to-image on your own computer: type a description, fix parts of a picture, or add a style.",
     "id": "fooocus",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-29",
     "link": "https://github.com/lllyasviel/Fooocus",
     "name": "Fooocus",
     "open_weights": true,
@@ -2475,7 +2475,7 @@
     "free_tier": true,
     "good_for": "AI product photography: background removal/replacement, AI backgrounds, marketing assets.",
     "id": "photoroom",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-29",
     "link": "https://www.photoroom.com/pricing",
     "name": "Photoroom",
     "open_weights": false,
@@ -2493,7 +2493,7 @@
     "free_tier": true,
     "good_for": "Breeding and remixing character portraits/art with gene sliders (Splicer, Collage, Composer).",
     "id": "artbreeder",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-29",
     "link": "https://www.artbreeder.com/pricing",
     "name": "Artbreeder",
     "open_weights": false,
