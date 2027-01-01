@@ -2083,7 +2083,7 @@
     "good_for": "Generating original songs, background music, soundscapes and AI music videos from text prompts",
     "watch_out": "You must sign in to see prices. Free accounts get free song creations every day. Premier is the plan with WAV and MIDI exports and 12-stem splitting.",
     "link": "https://www.mureka.ai/subscribe",
-    "last_checked": "2026-12-19",
+    "last_checked": "2027-01-01",
     "watch_out_source": "https://www.mureka.ai/subscribe"
   },
   {
@@ -2609,7 +2609,7 @@
     "good_for": "Open-source AI helpers that write and fix software for you, either installed free on your own computer or used on the OpenHands website",
     "watch_out": "Built for software developers. The free version is open source: you run it yourself on your own computer or a shared server, and you bring your own AI key, so you pay for the AI yourself. The paid Teams plan is $500 a month and includes 10 users.",
     "link": "https://www.openhands.dev/",
-    "last_checked": "2026-12-18",
+    "last_checked": "2027-01-01",
     "watch_out_source": "https://www.openhands.dev/pricing"
   },
   {
@@ -2627,7 +2627,7 @@
     "good_for": "Asking questions and getting AI answers with links to the sources; paid plans add deep research and top AI models",
     "watch_out": "The free plan gives 25 credits a day and only Komo's fast and budget AI models. Deep research, people search and top models like GPT, Claude and Gemini need Komo Pro ($20/month for 2,000 credits)",
     "link": "https://komo.ai/",
-    "last_checked": "2026-12-18",
+    "last_checked": "2027-01-01",
     "watch_out_source": "https://komo.ai/pricing"
   },
   {
@@ -2663,9 +2663,9 @@
     "skill_level": "medium",
     "runs_on_your_computer": true,
     "good_for": "An open source AI coding helper for the terminal, a desktop app or your code editor. Connect almost any AI model, including ones on your own computer.",
-    "watch_out": "Some of the free models are listed as available for a limited time. The $10/month Go plan has usage limits: a 5-hour limit, a weekly limit and a monthly allowance that all your paid models share.",
+    "watch_out": "The $10/month Go plan has usage limits: a 5-hour limit, a weekly limit and a monthly allowance that all your paid models share. If you reach a limit, you can keep using the free models.",
     "link": "https://opencode.ai/",
-    "last_checked": "2026-12-18",
+    "last_checked": "2027-01-01",
     "watch_out_source": "https://opencode.ai/docs/console/go/"
   },
   {
@@ -2721,7 +2721,7 @@
     "good_for": "An AI coding helper that plugs into popular code editors and works with models from OpenAI, Anthropic and Google, or your own keys.",
     "watch_out": "There is no free plan, only a 7-day trial that also ends after 5,000 credits, whichever comes first. Pro includes 30,000 credits a month, and extra credits are sold as top-ups.",
     "link": "https://zencoder.ai/",
-    "last_checked": "2026-12-18",
+    "last_checked": "2027-01-01",
     "watch_out_source": "https://zencoder.ai/pricing"
   },
   {
@@ -2794,7 +2794,7 @@
     "good_for": "Turns a blog post, link or script into a short social video with AI help. Built mainly for business use.",
     "watch_out": "The free plan allows 5 videos a month, up to 2 minutes each, with a Lumen5 branded outro. The Basic plan removes the branding.",
     "link": "https://lumen5.com/",
-    "last_checked": "2026-12-18",
+    "last_checked": "2027-01-01",
     "watch_out_source": "https://lumen5.com/pricing/"
   },
   {
@@ -2812,7 +2812,7 @@
     "good_for": "An AI search engine that answers with sources from the web, Reddit, X, YouTube and academic papers. The code is open source.",
     "watch_out": "The free plan gives 20 credits a month on basic AI models, and a search costs 1 credit. Pro gives 1,500 credits a month and unlimited use of 1-credit models; bigger models cost more, up to 14 credits a search.",
     "link": "https://scira.ai/",
-    "last_checked": "2026-12-18",
+    "last_checked": "2027-01-01",
     "watch_out_source": "https://scira.ai/pricing"
   },
   {
@@ -2830,7 +2830,7 @@
     "good_for": "An AI research helper that finds papers, answers questions about them with citations and helps write literature reviews.",
     "watch_out": "The free plan gives 1,500 AI credits a month, with limited AI searches and a limited reference manager. Plus gives 12,500 credits.",
     "link": "https://paperguide.ai/",
-    "last_checked": "2026-12-18",
+    "last_checked": "2027-01-01",
     "watch_out_source": "https://paperguide.ai/pricing/"
   },
   {
@@ -2866,7 +2866,7 @@
     "good_for": "A free desktop app for Windows and Mac (Linux is coming next) that splits a song into vocals and instruments using AI models, for karaoke tracks and remixing.",
     "watch_out": "It runs entirely on your own computer. Pick the installer that matches your graphics card; with no supported card it runs on the processor instead. On a Mac, macOS stops it the first time you open it because the app is not signed with Apple yet.",
     "link": "https://ultimatevocalremover.com/",
-    "last_checked": "2026-12-19",
+    "last_checked": "2027-01-01",
     "watch_out_source": "https://github.com/Anjok07/ultimatevocalremovergui"
   },
   {
@@ -2882,9 +2882,9 @@
     "skill_level": "hard",
     "runs_on_your_computer": true,
     "good_for": "A free tool from Deezer that splits a song into 2, 4 or 5 parts such as vocals, drums and bass, using ready-trained AI models.",
-    "watch_out": "It is a Python command-line tool with no app window, so it suits people comfortable installing software.",
+    "watch_out": "It is a Python command-line tool with no app window, so it suits people comfortable installing software. Its code has not changed since April 2025, so do not expect new features.",
     "link": "https://github.com/deezer/spleeter",
-    "last_checked": "2026-12-19",
+    "last_checked": "2027-01-01",
     "watch_out_source": "https://github.com/deezer/spleeter"
   },
   {
@@ -2902,7 +2902,7 @@
     "good_for": "An open music model that turns your lyrics and a style description into a full song with vocals and backing music. The model files are free to download and run on your own computer.",
     "watch_out": "Running it yourself needs a Linux computer with an NVIDIA graphics card with 24 GB of memory. Companies need a separate commercial license for the model files.",
     "link": "https://github.com/multimodal-art-projection/YuE",
-    "last_checked": "2026-12-19",
+    "last_checked": "2027-01-01",
     "watch_out_source": "https://github.com/multimodal-art-projection/YuE"
   },
   {
@@ -2918,9 +2918,9 @@
     "skill_level": "hard",
     "runs_on_your_computer": true,
     "good_for": "An open model that writes full-length songs with vocals that follow your lyrics. The model files are free to download and run on your own computer.",
-    "watch_out": "Running it yourself takes command-line steps and Python, so it suits technical users. You can try it free in your web browser on its Hugging Face demo page.",
+    "watch_out": "Running it yourself takes command-line steps and Python, so it suits technical users. You can try it free in your web browser on its Hugging Face demo page. The project has not been updated since November 2025.",
     "link": "https://github.com/ASLP-lab/DiffRhythm2",
-    "last_checked": "2026-12-19",
+    "last_checked": "2027-01-01",
     "watch_out_source": "https://github.com/ASLP-lab/DiffRhythm2"
   },
   {
@@ -2938,7 +2938,7 @@
     "good_for": "Type a song name and it splits the song into vocals, drums, bass and everything else, plus an instrumental. Handy for making karaoke tracks.",
     "watch_out": "Splitting a song takes several minutes. You download the app and it runs on your own computer.",
     "link": "https://www.stemroller.com/",
-    "last_checked": "2026-12-19",
+    "last_checked": "2027-01-01",
     "watch_out_source": "https://github.com/stemrollerapp/stemroller"
   },
   {
@@ -2957,7 +2957,7 @@
     "good_for": "Make AI cover songs: pick a voice from a library of 60,000+ voices, add your track and it sings it in that voice. It also has a voice changer and text to speech.",
     "watch_out": "Many voices imitate real singers and characters, so check you are allowed to share what you make.",
     "link": "https://www.jammable.com/",
-    "last_checked": "2026-12-19",
+    "last_checked": "2027-01-01",
     "watch_out_source": "https://www.jammable.com/terms"
   },
   {
@@ -2975,7 +2975,7 @@
     "good_for": "Speak instead of typing: press a key, talk, and your words are typed into any app. Works on Mac, Windows, Linux, iPhone, iPad and Android in 100+ languages.",
     "watch_out": "The free plan has a weekly limit on how much you can dictate. Pro removes the limit.",
     "link": "https://wisprflow.ai/",
-    "last_checked": "2026-12-19",
+    "last_checked": "2027-01-01",
     "watch_out_source": "https://wisprflow.ai/pricing"
   },
   {
@@ -2991,9 +2991,9 @@
     "skill_level": "hard",
     "runs_on_your_computer": true,
     "good_for": "A small, fast open text-to-speech model that reads text aloud in a natural voice. Light enough to run on an ordinary computer.",
-    "watch_out": "It is a model, not an app, so you need some Python skills or a tool built on top of it. Check the model page for which languages and voices it covers.",
+    "watch_out": "It is a model, not an app, so you need some Python skills or a tool built on top of it. Check the model page for which languages and voices it covers. The model has not been updated since April 2025.",
     "link": "https://huggingface.co/hexgrad/Kokoro-82M",
-    "last_checked": "2026-12-19",
+    "last_checked": "2027-01-01",
     "watch_out_source": "https://huggingface.co/hexgrad/Kokoro-82M"
   },
   {
@@ -3011,7 +3011,7 @@
     "good_for": "A fast text-to-speech engine that runs fully on your own computer, with many free downloadable voices. Good for reading text aloud without sending it to the cloud.",
     "watch_out": "You install it from the command line, so it suits technical users. The project says it is looking for new maintainers.",
     "link": "https://github.com/OHF-Voice/piper1-gpl",
-    "last_checked": "2026-12-19",
+    "last_checked": "2027-01-01",
     "watch_out_source": "https://github.com/OHF-Voice/piper1-gpl"
   },
   {
@@ -3027,9 +3027,9 @@
     "skill_level": "hard",
     "runs_on_your_computer": true,
     "good_for": "An open text-to-speech model that can copy the sound of a voice from a short sample recording. Runs on your own computer.",
-    "watch_out": "The code is MIT licensed but the voice model files are licensed for non-commercial use only. Only copy voices you have permission to use. Setup needs Python.",
+    "watch_out": "The code is MIT licensed but the voice model files are licensed for non-commercial use only. Setup needs Python.",
     "link": "https://github.com/SWivid/F5-TTS",
-    "last_checked": "2026-12-19",
+    "last_checked": "2027-01-01",
     "watch_out_source": "https://github.com/SWivid/F5-TTS"
   },
   {
@@ -3045,9 +3045,9 @@
     "skill_level": "hard",
     "runs_on_your_computer": true,
     "good_for": "An open model that turns a script with two speakers into natural-sounding spoken dialogue, and can start speaking before the whole text is in.",
-    "watch_out": "It only supports English and up to 2 minutes of audio at a time. Voices change from one try to the next unless you give it a voice sample. Setup needs a command line, and the guide is written for computers with an NVIDIA graphics card.",
+    "watch_out": "It only supports English and up to 2 minutes of audio at a time. Voices change from one try to the next unless you give it a voice sample. Setup needs a command line, and the guide is written for computers with an NVIDIA graphics card. The project has not been updated since November 2025.",
     "link": "https://github.com/nari-labs/dia2",
-    "last_checked": "2026-12-19",
+    "last_checked": "2027-01-01",
     "watch_out_source": "https://github.com/nari-labs/dia2"
   },
   {
